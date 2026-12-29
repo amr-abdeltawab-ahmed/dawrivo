@@ -2,6 +2,8 @@
 
 **كل دور له حكاية.** Arabic party games for family and friends around one screen.
 
+**[Play it live: dawrivo.amrabdeltawab.com](https://dawrivo.amrabdeltawab.com)**
+
 Dawrivo is for an evening at home: split into teams, pass one phone, laptop or TV around, and take turns at seven games in Egyptian Arabic. It runs entirely in the browser, with no accounts and no server.
 
 ![The home stage with the seven games](.github/images/home.png)
