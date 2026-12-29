@@ -10,8 +10,21 @@
         "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'",
         "X-Content-Type-Options": "nosniff",
         "Referrer-Policy": "strict-origin-when-cross-origin",
-        "Permissions-Policy": "fullscreen=(self), screen-wake-lock=(self), camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+        "Permissions-Policy": "fullscreen=(self), screen-wake-lock=(self), camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+      },
+      "continue": true
+    },
+    {
+      "src": "/(?!assets/).*",
+      "headers": {
         "Cache-Control": "no-cache"
+      },
+      "continue": true
+    },
+    {
+      "src": "/assets/.*",
+      "headers": {
+        "Cache-Control": "public, max-age=31536000, immutable"
       },
       "continue": true
     },
@@ -20,21 +33,14 @@
     },
     {
       "src": "/assets/.*",
-      "status": 404
+      "status": 404,
+      "headers": {
+        "Cache-Control": "no-cache"
+      }
     },
     {
       "src": "/.*",
       "dest": "/index.html"
-    },
-    {
-      "handle": "hit"
-    },
-    {
-      "src": "/assets/.*",
-      "headers": {
-        "Cache-Control": "public, max-age=31536000, immutable"
-      },
-      "continue": true
     }
   ]
 }
