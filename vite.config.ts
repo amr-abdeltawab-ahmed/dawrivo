@@ -23,6 +23,8 @@ const preloadFonts: Plugin = {
 
 export default defineConfig({
   plugins: [react(), tailwindcss(), preloadFonts],
+  // Vercel sets VERCEL while it builds.
+  define: { 'import.meta.env.ON_VERCEL': JSON.stringify(!!process.env.VERCEL) },
   // The pictures stay files: inlined they would weigh on the first load.
   build: { assetsInlineLimit: (file) => (file.endsWith('.svg') ? false : undefined) },
   resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
