@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useRef } from 'react'
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 import { focusMain } from '@/components/focus'
 import Curtain from '@/components/stage/Curtain'
 import { useShortcuts } from '@/hooks/useShortcuts'
@@ -54,6 +55,7 @@ export default function App() {
         )}
         <Route path="*" element={<NotFound />} />
       </Routes>
+      <SpeedInsights />
     </BrowserRouter>
   )
 }
