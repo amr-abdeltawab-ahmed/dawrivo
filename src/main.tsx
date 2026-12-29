@@ -23,6 +23,8 @@ function start() {
     </StrictMode>,
   )
   window.addEventListener('load', () => setTimeout(preloadAll, 1000), { once: true })
+  // A blocked or missing script must never disturb the game.
+  if (import.meta.env.ON_VERCEL) import('@/lib/vercel').catch(() => {})
 }
 
 // A page opened by its address is fetched first. If that fails, the app shows the error itself.

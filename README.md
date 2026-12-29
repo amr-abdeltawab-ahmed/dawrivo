@@ -107,6 +107,8 @@ Caddy gets and renews the HTTPS certificate. Keep the `caddy_data` volume, which
 
 **Vercel.** Import the repository, choose Node.js 24, and set the environment variable `ENABLE_EXPERIMENTAL_COREPACK` to `1`. `vercel.json` has the rest.
 
+Builds made by Vercel, the live site included, use Vercel Web Analytics and Speed Insights to count visits and measure loading speed. Every other build, Docker included, leaves them out.
+
 ## License
 
 MIT, see [LICENSE](LICENSE). The bundled fonts are under the SIL Open Font License: see [third-party.txt](public/third-party.txt).
