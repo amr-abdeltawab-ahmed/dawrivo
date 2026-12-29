@@ -1,5 +1,6 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
+import { Analytics } from '@vercel/analytics/react'
 import App from '@/App'
 import ErrorBoundary from '@/components/ErrorBoundary'
 import { preload, preloadAll } from '@/pages/routes'
@@ -20,6 +21,7 @@ function start() {
       <ErrorBoundary>
         <App />
       </ErrorBoundary>
+      <Analytics />
     </StrictMode>,
   )
   window.addEventListener('load', () => setTimeout(preloadAll, 1000), { once: true })
