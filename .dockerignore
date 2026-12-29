@@ -1,0 +1,21 @@
+.git
+.github
+node_modules
+dist
+docs
+coverage
+playwright-report
+test-results
+.vercel
+**/*.tsbuildinfo
+**/*.local
+**/*:Zone.Identifier
+*.md
+.env*
+# The design prototype
+*.html
+design
+!index.html
+muse-content-reference
+*.zip
+new-data

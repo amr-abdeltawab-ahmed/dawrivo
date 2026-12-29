@@ -1,0 +1,442 @@
+/* Classes come from src only, not from docs or the prototype. */
+@import 'tailwindcss' source('./');
+/* A phone on its side. */
+@custom-variant short (@media (height <= 500px));
+/* TV mode: a turn has to fit a screen that shows about 48 rem of height. */
+@custom-variant tv (html.tv &);
+/* A finger and nothing else. */
+@custom-variant touch (@media (hover: none) and (pointer: coarse));
+
+/* ----------------------------------------------------------------- fonts */
+/* Only the Arabic and Latin files; ranges copied from the Fontsource packages. */
+@font-face {
+  font-family: 'Alexandria Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 800;
+  src: url('@fontsource-variable/alexandria/files/alexandria-arabic-wght-normal.woff2') format('woff2-variations');
+  unicode-range:
+    U+D, U+20, U+A0, U+60C, U+615, U+61B, U+61F, U+621-63A, U+640-656, U+658, U+660-671, U+679, U+67E, U+686, U+688,
+    U+691, U+698, U+6A1, U+6A4, U+6A9, U+6AF, U+6BA, U+6BE, U+6C1-6C3, U+6CC, U+6D2-6D4, U+6F0-6F9, U+2010, U+FB51,
+    U+FB57-FB59, U+FB67-FB69, U+FB6B-FB6D, U+FB7B-FB7D, U+FB89, U+FB8B, U+FB8D, U+FB8F-FB91, U+FB93-FB95, U+FB9F,
+    U+FBA7-FBA9, U+FBAB-FBAD, U+FBAF, U+FBB1-FBB9, U+FBBD-FBBE, U+FBFD-FBFF, U+FC64-FC65, U+FC67, U+FC6A-FC6B, U+FC6D,
+    U+FC70-FC71, U+FC73, U+FC76-FC77, U+FC79, U+FC8A-FC8B, U+FC8D, U+FC91-FC92, U+FC94, U+FD0D-FD10, U+FD29-FD2C,
+    U+FD3E-FD3F, U+FDF2, U+FE82, U+FE84, U+FE86, U+FE88, U+FE8A-FE8C, U+FE8E, U+FE90-FE92, U+FE94, U+FE96-FE98,
+    U+FE9A-FE9C, U+FE9E-FEA0, U+FEA2-FEA4, U+FEA6-FEA8, U+FEAA, U+FEAC, U+FEAE, U+FEB0, U+FEB2-FEB4, U+FEB6-FEB8,
+    U+FEBA-FEBC, U+FEBE-FEC0, U+FEC2-FEC4, U+FEC6-FEC8, U+FECA-FECC, U+FECE-FED0, U+FED2-FED4, U+FED6-FED8, U+FEDA-FEDC,
+    U+FEDE-FEE0, U+FEE2-FEE4, U+FEE6-FEE8, U+FEEA-FEEC, U+FEEE, U+FEF0, U+FEF2-FEFC;
+}
+@font-face {
+  font-family: 'Alexandria Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 800;
+  src: url('@fontsource-variable/alexandria/files/alexandria-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range:
+    U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+1FA-1FB, U+22A-22D, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-30A,
+    U+323, U+327, U+1E08-1E09, U+1E2E-1E2F, U+1E4C-1E4F, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7,
+    U+1ECC-1ECD, U+1ED0-1ED9, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033,
+    U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+@font-face {
+  font-family: 'Rakkas';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url('@fontsource/rakkas/files/rakkas-arabic-400-normal.woff2') format('woff2');
+  unicode-range:
+    U+0, U+D, U+20, U+A0, U+60C, U+615, U+61B, U+61F, U+621-63A, U+640-658, U+660-671, U+679, U+67E, U+686, U+688,
+    U+691, U+698, U+6A1, U+6A4, U+6A9, U+6AF, U+6BA, U+6BE, U+6C1-6C3, U+6CC, U+6D2-6D4, U+6D8, U+6ED, U+6F0-6F9,
+    U+FB51, U+FB57-FB59, U+FB67-FB69, U+FB6B-FB6D, U+FB7B-FB7D, U+FB89, U+FB8B, U+FB8D, U+FB8F-FB91, U+FB93-FB95,
+    U+FB9F, U+FBA7-FBA9, U+FBAB-FBAD, U+FBAF, U+FBB1-FBB9, U+FBBD-FBBE, U+FBC1, U+FBFD-FBFF, U+FC03-FC04, U+FC09-FC0A,
+    U+FC0F-FC10, U+FC13-FC14, U+FC31-FC32, U+FC35-FC36, U+FC3C-FC3E, U+FC42, U+FC4F-FC50, U+FC9B, U+FCA0, U+FCA5,
+    U+FCC4-FCC6, U+FCC8-FCCC, U+FCD6, U+FCDE, U+FCE0, U+FCE2, U+FCE4, U+FCE6, U+FCEF, U+FCF1, U+FD3E-FD3F, U+FDF2,
+    U+FE82, U+FE84, U+FE86, U+FE88, U+FE8A-FE8C, U+FE8E, U+FE90-FE92, U+FE94, U+FE96-FE98, U+FE9A-FE9C, U+FE9E-FEA0,
+    U+FEA2-FEA4, U+FEA6-FEA8, U+FEAA, U+FEAC, U+FEAE, U+FEB0, U+FEB2-FEB4, U+FEB6-FEB8, U+FEBA-FEBC, U+FEBE-FEC0,
+    U+FEC2-FEC4, U+FEC6-FEC8, U+FECA-FECC, U+FECE-FED0, U+FED2-FED4, U+FED6-FED8, U+FEDA-FEDC, U+FEDE-FEE0, U+FEE2-FEE4,
+    U+FEE6-FEE8, U+FEEA-FEEC, U+FEEE, U+FEF0, U+FEF2-FEFC;
+}
+@font-face {
+  font-family: 'Rakkas';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url('@fontsource/rakkas/files/rakkas-latin-400-normal.woff2') format('woff2');
+  unicode-range:
+    U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014,
+    U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215;
+}
+
+/* ---------------------------------------------------------------- tokens */
+/* static: every role stays available as a variable, used by a class yet or not. */
+@theme static {
+  --color-stage: #12060a;
+  --color-stage-mid: #2a0a12;
+  --color-stage-glow: #5c0f1d;
+  --color-ink: #fff3e2;
+  --color-ink-soft: #ffe6d2;
+  --color-gold: #ffd261;
+  --color-gold-bright: #ffd56b;
+  --color-gold-light: #ffe59a;
+  --color-gold-mid: #f5b431;
+  --color-gold-low: #e89a1c;
+  --color-gold-edge: #8f4d0b;
+  --color-gold-ink: #33100a;
+  --color-velvet-shadow: #3d0711;
+  --color-velvet: #8c1023;
+  --color-velvet-light: #c41c35;
+  --color-velvet-deep: #780d1d;
+  --color-team-red: #ff5a69;
+  --color-team-red-deep: #5c101c;
+  --color-team-teal: #2fd6c8;
+  --color-team-teal-deep: #0c4a4a;
+  --color-team-amber: #ffc247;
+  --color-team-amber-deep: #5f3a0a;
+  --color-team-lime: #b9e35a;
+  --color-team-lime-deep: #38480f;
+  --color-team-blue: #6fb4ff;
+  --color-team-blue-deep: #16396b;
+  --color-team-orchid: #e59cff;
+  --color-team-orchid-deep: #4c1a60;
+  --color-right: #ffd261;
+  --color-wrong: #8a0f20;
+  --color-wrong-ring: #ff9aa3;
+  --color-time-low: #ff5a69;
+  --color-time-low-soft: #ff8d97;
+  --color-focus: #fff3c9;
+  --radius-button: 1rem;
+  --radius-panel: 1.1rem;
+  --radius-card: 1.4rem;
+  --radius-sign: 2rem;
+  --font-display: 'Rakkas', serif;
+  --font-sans: 'Alexandria Variable', 'Segoe UI', Tahoma, sans-serif;
+  --breakpoint-*: initial;
+  --breakpoint-sm: 640px;
+  --breakpoint-lg: 1020px;
+}
+
+/* ------------------------------------------------------------------ base */
+@layer base {
+  /* The prototype's clamp(15px, .4vw + 10.6px, 42px), kept relative to the browser's text size. */
+  html {
+    font-size: clamp(93.75%, 0.4vw + 66.25%, 262.5%);
+    background: var(--color-stage);
+    color-scheme: dark;
+  }
+  /* TV mode: bigger type and targets for a far sofa. */
+  html.tv {
+    font-size: clamp(17px, min(1.34vw, 2.1vh), 58px);
+  }
+  button {
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  button:disabled {
+    cursor: default;
+  }
+  body {
+    min-height: 100dvh;
+    margin: 0;
+    background: radial-gradient(
+      70rem 40rem at 50% -6rem,
+      var(--color-stage-glow) 0%,
+      var(--color-stage-mid) 46%,
+      var(--color-stage) 100%
+    );
+    color: var(--color-ink);
+    line-height: 1.6;
+  }
+  :focus-visible {
+    outline: 0.22rem solid var(--color-focus);
+    outline-offset: 0.2rem;
+  }
+  /* Read from across the room. */
+  html.tv :focus-visible {
+    outline-width: 0.35rem;
+  }
+  /* A heading focused by the app is not a control, so it gets no ring. */
+  [tabindex='-1']:focus-visible {
+    outline: none;
+  }
+}
+
+/* ------------------------------------------------------------ components */
+@layer components {
+  /* Shared size of gold and ghost buttons; utilities override it. */
+  .btn {
+    display: inline-flex;
+    min-height: 3rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding-inline: 1.25rem;
+  }
+  /* TV mode keeps everything clear of the edges a television may crop. */
+  html.tv .safe {
+    padding-inline: max(1.5rem, 3.5vw);
+    padding-block: 2vh;
+  }
+  /*
+   * A button that lifts under the pointer must keep the strip it left, or a pointer resting on its
+   * lower edge makes it jump up and down for ever.
+   */
+  .ans,
+  .gold {
+    position: relative;
+  }
+  .ans:enabled:hover::after,
+  .gold:enabled:hover::after,
+  a.gold:hover::after {
+    content: '';
+    position: absolute;
+    inset: 100% 0 -0.25rem;
+  }
+  .velvet {
+    background:
+      linear-gradient(180deg, rgba(18, 6, 10, 0.1), rgba(18, 6, 10, 0.72)),
+      repeating-linear-gradient(90deg, #3d0711 0, #8c1023 1rem, #c41c35 1.7rem, #780d1d 2.5rem, #3d0711 3.4rem);
+  }
+  .bulbs {
+    position: relative;
+    isolation: isolate;
+    background: #4a0a14;
+  }
+  .bulbs::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background: radial-gradient(circle, #fff6d6 0 16%, #ffc94d 30%, rgba(255, 160, 40, 0.28) 46%, transparent 62%) 0 0 /
+      1.15rem 1.15rem round;
+    animation: blink 1.4s steps(2) infinite;
+    will-change: opacity;
+  }
+  .gold {
+    border: 0;
+    border-radius: var(--radius-button);
+    background: linear-gradient(180deg, #ffe59a, #f5b431 62%, #e89a1c);
+    color: #33100a;
+    font-weight: 800;
+    box-shadow:
+      0 0.36rem 0 #8f4d0b,
+      0 0.9rem 2rem rgba(245, 180, 49, 0.28);
+    transition: transform 0.12s;
+  }
+  .gold:hover {
+    filter: brightness(1.08);
+    transform: translateY(-0.12rem);
+  }
+  .gold:active {
+    transform: translateY(0.3rem);
+    box-shadow: 0 0.06rem 0 #8f4d0b;
+  }
+  .ghost {
+    border: 0.09rem solid rgba(255, 213, 107, 0.42);
+    border-radius: var(--radius-button);
+    background: rgba(40, 10, 16, 0.72);
+    /* The prototype's buttons without their own size use the browser's 13.33px. */
+    font-size: 0.83rem;
+    font-weight: 700;
+  }
+  .ghost:hover {
+    background: #5a0f1c;
+    border-color: #ffd56b;
+  }
+  /* A spotlight with soft edges from a mask, not a blur, so swaying it costs no repaint. */
+  .beam {
+    --half: 12deg;
+    position: absolute;
+    top: -4rem;
+    width: 24rem;
+    height: 52rem;
+    background: linear-gradient(180deg, rgba(255, 226, 150, 0.36), rgba(255, 200, 90, 0) 82%);
+    mask-image: conic-gradient(
+      from calc(179deg - var(--half)) at 50% -4.52rem,
+      transparent,
+      #000 2deg calc(var(--half) * 2),
+      transparent calc(var(--half) * 2 + 2deg)
+    );
+    pointer-events: none;
+    animation: sway 7s ease-in-out infinite alternate;
+    will-change: transform;
+  }
+  @media (width < 640px) {
+    .beam {
+      --half: 7deg;
+      width: 14rem;
+    }
+  }
+
+  /* Home game cards. */
+  .card {
+    position: relative;
+    display: flex;
+    min-height: 19.5rem;
+    flex-direction: column;
+    justify-content: flex-end;
+    overflow: hidden;
+    border-radius: var(--radius-card);
+    box-shadow:
+      0 1.2rem 2.4rem rgba(0, 0, 0, 0.5),
+      inset 0 0 0 0.1rem rgba(255, 226, 160, 0.22);
+    transition: transform 0.35s cubic-bezier(0.2, 1.5, 0.4, 1);
+  }
+  /* Its list item is what is hovered, so the lift cannot move the card away from the pointer. */
+  li:hover > .card {
+    transform: translateY(-0.6rem) rotate(-0.8deg);
+    box-shadow:
+      0 1.8rem 3.4rem rgba(0, 0, 0, 0.6),
+      0 0 3rem rgba(255, 190, 70, 0.32),
+      inset 0 0 0 0.16rem #ffd56b;
+  }
+  .card > svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s cubic-bezier(0.2, 1.4, 0.4, 1);
+  }
+  li:hover > .card > svg {
+    transform: scale(1.06);
+  }
+  @media (width < 640px) {
+    .card {
+      min-height: 17.6rem;
+    }
+    .card.wide {
+      min-height: 14rem;
+    }
+    .card:not(.wide) > svg {
+      height: auto;
+      aspect-ratio: 280 / 320;
+    }
+  }
+
+  /* Answer and judge buttons. */
+  .ans {
+    border-radius: var(--radius-panel);
+    transition: transform 0.16s;
+  }
+  .ans:enabled:hover {
+    transform: translateY(-0.2rem);
+    filter: brightness(1.14);
+  }
+  .ans:enabled:active {
+    transform: scale(0.97);
+  }
+
+  .pop {
+    animation: pop 0.5s cubic-bezier(0.2, 1.5, 0.4, 1);
+  }
+
+  /* Curtain halves: closed for a quarter of the time, then they open. */
+  .curtain {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    z-index: 50;
+    width: 51%;
+    pointer-events: none;
+    transform: scaleX(0);
+    animation: curtain 1.15s cubic-bezier(0.7, 0, 0.2, 1);
+  }
+
+  /* A native range; --fill is how much of the track is lit, from the right. */
+  .slider {
+    width: 100%;
+    height: 3rem;
+    margin: 0;
+    appearance: none;
+    background: transparent;
+    cursor: pointer;
+  }
+  .slider:disabled {
+    cursor: default;
+  }
+  .slider::-webkit-slider-runnable-track {
+    height: 0.75rem;
+    border-radius: 1rem;
+    background: linear-gradient(to left, #ffd261 var(--fill), rgba(255, 243, 226, 0.14) var(--fill));
+  }
+  .slider::-webkit-slider-thumb {
+    width: 1.66rem;
+    height: 1.66rem;
+    margin-top: -0.455rem;
+    appearance: none;
+    border: 0.22rem solid #8f4d0b;
+    border-radius: 50%;
+    background: #fff3e2;
+  }
+  .slider::-moz-range-track {
+    height: 0.75rem;
+    border-radius: 1rem;
+    background: linear-gradient(to left, #ffd261 var(--fill), rgba(255, 243, 226, 0.14) var(--fill));
+  }
+  .slider::-moz-range-thumb {
+    width: 1.2rem;
+    height: 1.2rem;
+    border: 0.22rem solid #8f4d0b;
+    border-radius: 50%;
+    background: #fff3e2;
+  }
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0.72;
+  }
+}
+@keyframes sway {
+  from {
+    transform: rotate(-7deg);
+  }
+  to {
+    transform: rotate(7deg);
+  }
+}
+
+@keyframes curtain {
+  from,
+  25% {
+    transform: scaleX(1);
+  }
+}
+@keyframes pop {
+  from {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+}
+@keyframes fall {
+  from {
+    transform: translateY(-110vh) rotate(-540deg);
+  }
+}
+@keyframes rise {
+  from {
+    transform: translateY(100%);
+  }
+}
+@keyframes throb {
+  50% {
+    transform: scale(1.07);
+  }
+}
+
+/* The in-app motion switch does what the system preference does. */
+.calm,
+.calm *,
+.calm *::before,
+.calm *::after {
+  animation: none !important;
+  transition: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

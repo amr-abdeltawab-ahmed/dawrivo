@@ -1,0 +1,3266 @@
+[
+  {
+    "id": "speed-m-meals",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٥ أكلات بتبدأ بحرف الميم"
+  },
+  {
+    "id": "speed-governorates",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٧ محافظات مصرية من غير ما تقف"
+  },
+  {
+    "id": "speed-countdown",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "عدّ من ٢٠ لـ ١ بالعكس من غير غلطة"
+  },
+  {
+    "id": "speed-kitchen",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٥ حاجات بتلاقيها في أي مطبخ مصري"
+  },
+  {
+    "id": "speed-metro",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٥ محطات مترو في القاهرة"
+  },
+  {
+    "id": "speed-four-legs",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٦ حيوانات بأربع رجلين"
+  },
+  {
+    "id": "speed-girls-s",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٥ أسامي بنات بتبدأ بحرف السين"
+  },
+  {
+    "id": "speed-days-backwards",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قول أيام الأسبوع بالعكس مرتين"
+  },
+  {
+    "id": "speed-red-things",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٥ حاجات لونها أحمر حواليك"
+  },
+  {
+    "id": "speed-cheese",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ أنواع جبنة"
+  },
+  {
+    "id": "speed-street-games",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٥ ألعاب كنت بتلعبها في الشارع"
+  },
+  {
+    "id": "speed-arab-africa",
+    "level": 3,
+    "category": "معلومات",
+    "challenge": "قول ٦ دول عربية في أفريقيا"
+  },
+  {
+    "id": "speed-sweets",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٥ حلويات شرقية"
+  },
+  {
+    "id": "speed-fruits-summer",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٥ فواكه بتطلع في الصيف"
+  },
+  {
+    "id": "speed-vegetables",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٦ أنواع خضار"
+  },
+  {
+    "id": "speed-breakfast",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٥ حاجات بتتاكل على الفطار"
+  },
+  {
+    "id": "speed-drinks",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٥ مشروبات من غير المية"
+  },
+  {
+    "id": "speed-soups",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ أنواع شوربة"
+  },
+  {
+    "id": "speed-spices",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٥ بهارات من المطبخ"
+  },
+  {
+    "id": "speed-fish",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ أنواع سمك"
+  },
+  {
+    "id": "speed-rice-dishes",
+    "level": 3,
+    "category": "أكل",
+    "challenge": "قول ٤ أكلات فيها رز من غير ما تقول «رز»"
+  },
+  {
+    "id": "speed-capitals",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٥ عواصم عربية"
+  },
+  {
+    "id": "speed-planets",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٥ كواكب"
+  },
+  {
+    "id": "speed-arab-asia",
+    "level": 3,
+    "category": "معلومات",
+    "challenge": "قول ٥ دول عربية في آسيا"
+  },
+  {
+    "id": "speed-egypt-cities",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٥ مدن مصرية على البحر"
+  },
+  {
+    "id": "speed-sea-animals",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٥ حيوانات بتعيش في البحر"
+  },
+  {
+    "id": "speed-birds",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٥ أنواع طيور"
+  },
+  {
+    "id": "speed-europe",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٥ دول في أوروبا"
+  },
+  {
+    "id": "speed-pharaohs",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ أسامي ملوك وملكات من الفراعنة"
+  },
+  {
+    "id": "speed-body-parts",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٦ أعضاء أو أجزاء في الوش"
+  },
+  {
+    "id": "speed-even",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "عدّ الأرقام الزوجية من ٢ لـ ٢٠"
+  },
+  {
+    "id": "speed-tens",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "عدّ بالعشرات بالعكس من ١٠٠ لـ ١٠"
+  },
+  {
+    "id": "speed-three-table",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قول جدول التلاتة لحد ٣٠"
+  },
+  {
+    "id": "speed-months-back",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "قول شهور السنة من ديسمبر لـ يناير"
+  },
+  {
+    "id": "speed-letters",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "قول الحروف من الراء للألف بالعكس"
+  },
+  {
+    "id": "speed-clap",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "قول أيام الأسبوع وسقّف مع كل يوم"
+  },
+  {
+    "id": "speed-tongue",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قول «خيط حرير على حيط خليل» ٥ مرات ورا بعض"
+  },
+  {
+    "id": "speed-five-table",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "قول جدول الخمسة لحد ٥٠"
+  },
+  {
+    "id": "speed-sevens",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "اطرح ٧ من ٥٠، وكمّل طرح خمس مرات"
+  },
+  {
+    "id": "speed-odd-back",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "قول الأرقام الفردية من ١٩ لـ ١ بالعكس"
+  },
+  {
+    "id": "speed-school-bag",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٥ حاجات في شنطة المدرسة"
+  },
+  {
+    "id": "speed-bathroom",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٥ حاجات في الحمام"
+  },
+  {
+    "id": "speed-jobs",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٦ مهن"
+  },
+  {
+    "id": "speed-transport",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٥ وسايل مواصلات"
+  },
+  {
+    "id": "speed-wedding-things",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٥ حاجات بتشوفها في الفرح"
+  },
+  {
+    "id": "speed-beach-bag",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٥ حاجات بتاخدها معاك المصيف"
+  },
+  {
+    "id": "speed-ramadan-things",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٥ حاجات بتفكّرك برمضان"
+  },
+  {
+    "id": "speed-electric",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٥ أجهزة كهربا في البيت"
+  },
+  {
+    "id": "speed-colors",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٧ ألوان"
+  },
+  {
+    "id": "speed-sports",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٦ رياضات"
+  },
+  {
+    "id": "speed-round-things",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٥ حاجات شكلها دايرة"
+  },
+  {
+    "id": "speed-animals-l",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ حيوانات أساميهم بتبدأ بحرف الفاء"
+  },
+  {
+    "id": "speed-boys-m",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٥ أسامي ولاد بتبدأ بحرف الميم"
+  },
+  {
+    "id": "speed-word-ta",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٥ كلمات بتبدأ بحرف التا"
+  },
+  {
+    "id": "speed-rhyme-ar",
+    "level": 3,
+    "category": "كلمات",
+    "challenge": "قول ٤ كلمات على وزن «فانوس»"
+  },
+  {
+    "id": "speed-opposites",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٥ كلمات وعكسها"
+  },
+  {
+    "id": "speed-country-a",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ دول بتبدأ بحرف الألف"
+  },
+  {
+    "id": "speed-food-b",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٤ أكلات بتبدأ بحرف الباء"
+  },
+  {
+    "id": "speed-last-letter",
+    "level": 3,
+    "category": "كلمات",
+    "challenge": "قول ٥ كلمات، كل واحدة تبدأ بآخر حرف في اللي قبلها"
+  },
+  {
+    "id": "speed-bedroom",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٥ حاجات في أوضة النوم"
+  },
+  {
+    "id": "speed-tea-additions",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "سمّي ٣ حاجات بنحطها في الشاي"
+  },
+  {
+    "id": "speed-knife-cut-food",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ أكلات بتتقطع بالسكينة على الترابيزة"
+  },
+  {
+    "id": "speed-pantry-staples",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "هات ٣ حاجات بنخزنها في دولاب المطبخ"
+  },
+  {
+    "id": "speed-sprinkle-on-food",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ حاجات بنرشها على الأكل قبل ما ناكله"
+  },
+  {
+    "id": "speed-salad-veg",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ خضار بيتحط في السلطة"
+  },
+  {
+    "id": "speed-white-food",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "سمّي ٣ أكلات لونها أبيض"
+  },
+  {
+    "id": "speed-home-juice-fruit",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "سمّي ٣ فواكه بنعملها عصير في البيت"
+  },
+  {
+    "id": "speed-sweet-taste",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ حاجات طعمها حلو في المطبخ"
+  },
+  {
+    "id": "speed-pan-food",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ أكلات بتتعمل في الطاسة"
+  },
+  {
+    "id": "speed-red-orange-veg",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "سمّي ٤ خضار لونه أحمر أو برتقالي"
+  },
+  {
+    "id": "speed-salty-kitchen",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "هات ٤ حاجات في المطبخ طعمها مالح"
+  },
+  {
+    "id": "speed-no-peel-fruit",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ فواكه بتتاكل من غير تقشير"
+  },
+  {
+    "id": "speed-cheese-on-top",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "هات ٤ أكلات بنحط عليها جبنة"
+  },
+  {
+    "id": "speed-oven-hot",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ حاجات بتطلع سخنة من الفرن"
+  },
+  {
+    "id": "speed-stale-bread-food",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٣ أكلات بتتعمل من العيش البايت"
+  },
+  {
+    "id": "speed-from-milk",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ حاجات بنعملها من اللبن"
+  },
+  {
+    "id": "speed-veg-colors",
+    "level": 3,
+    "category": "أكل",
+    "challenge": "قول ٥ خضار، كل واحد لونه مختلف"
+  },
+  {
+    "id": "speed-cold-fridge",
+    "level": 3,
+    "category": "أكل",
+    "challenge": "سمّي ٦ حاجات في التلاجة بتتاكل باردة"
+  },
+  {
+    "id": "speed-veg-fruit-swap",
+    "level": 3,
+    "category": "أكل",
+    "challenge": "قول ٣ خضار و٣ فواكه بالتبادل"
+  },
+  {
+    "id": "speed-no-meem-food",
+    "level": 3,
+    "category": "أكل",
+    "challenge": "قول ٥ أكلات أساميها من غير حرف الميم"
+  },
+  {
+    "id": "speed-senses-three",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ من حواس الإنسان"
+  },
+  {
+    "id": "speed-door-parts",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "سمّي ٣ أجزاء في باب الشقة"
+  },
+  {
+    "id": "speed-float-things",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ حاجات بتطفو على وش المية"
+  },
+  {
+    "id": "speed-sink-things",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ حاجات بتغوص في المية"
+  },
+  {
+    "id": "speed-measure-time",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "سمّي ٣ حاجات بنعرف بيها الوقت"
+  },
+  {
+    "id": "speed-mixed-colors",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ ألوان بنعملها بخلط لونين"
+  },
+  {
+    "id": "speed-home-four-legs",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ حاجات في البيت ليها أربع رجلين"
+  },
+  {
+    "id": "speed-dissolves-hot",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ حاجات بتذوب في المية السخنة"
+  },
+  {
+    "id": "speed-battery-home",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "سمّي ٤ حاجات في البيت بتشتغل بالبطارية"
+  },
+  {
+    "id": "speed-clothes-materials",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ خامات بنعمل منها هدوم"
+  },
+  {
+    "id": "speed-wood-home",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "سمّي ٤ حاجات في البيت بتتعمل من الخشب"
+  },
+  {
+    "id": "speed-glass-things",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ حاجات بتتعمل من الإزاز"
+  },
+  {
+    "id": "speed-finger-names",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول أسامي صوابع الإيد الخمسة"
+  },
+  {
+    "id": "speed-directions",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول الاتجاهات الأصلية الأربعة"
+  },
+  {
+    "id": "speed-melts-when-hot",
+    "level": 3,
+    "category": "معلومات",
+    "challenge": "سمّي ٥ حاجات بتسيح لما تسخن"
+  },
+  {
+    "id": "speed-long-months",
+    "level": 3,
+    "category": "معلومات",
+    "challenge": "سمّي ٥ شهور فيها ٣١ يوم"
+  },
+  {
+    "id": "speed-kitchen-materials",
+    "level": 3,
+    "category": "معلومات",
+    "challenge": "قول ٥ خامات مختلفة لحاجات في المطبخ"
+  },
+  {
+    "id": "speed-clap-even",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "عدّ من ١ لـ ١٠ وسقّف مع الزوجي بس"
+  },
+  {
+    "id": "speed-kitchen-sounds",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "قلّد صوت ٣ حاجات في المطبخ"
+  },
+  {
+    "id": "speed-square-around",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "قول ٣ حاجات حواليك شكلها مربع"
+  },
+  {
+    "id": "speed-touch-fingers",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "عدّ صوابع إيديك وانت بتلمس كل صباع"
+  },
+  {
+    "id": "speed-swap-three-clap",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "عدّ من ١ لـ ٥ وسقّف بدل رقم ٣"
+  },
+  {
+    "id": "speed-count-by-six",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "عدّ بالستات من ٦ لـ ٣٠"
+  },
+  {
+    "id": "speed-ba-around",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قول ٤ حاجات حواليك بتبدأ بحرف البا"
+  },
+  {
+    "id": "speed-right-left",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قول حاجتين على يمينك وحاجتين على شمالك"
+  },
+  {
+    "id": "speed-fabric-around",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قول ٤ حاجات حواليك مصنوعة من قماش"
+  },
+  {
+    "id": "speed-even-becomes-home",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "عدّ من ١ لـ ١٠ وبدّل الزوجي بكلمة «بيت»"
+  },
+  {
+    "id": "speed-count-by-nine",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "عدّ بالتسعات من ٩ لـ ٥٤"
+  },
+  {
+    "id": "speed-around-colors",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "قول ٦ حاجات حواليك، كل واحدة لونها مختلف"
+  },
+  {
+    "id": "speed-kitchen-reverse",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "سمّي ٥ حاجات في المطبخ وكررهم بالعكس"
+  },
+  {
+    "id": "speed-ta-home-things",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "سمّي ٥ حاجات في البيت بتبدأ بحرف التا"
+  },
+  {
+    "id": "speed-wash-dishes",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ حاجات بنغسل بيها المواعين"
+  },
+  {
+    "id": "speed-sit-on",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "سمّي ٣ حاجات بنقعد عليها في البيت"
+  },
+  {
+    "id": "speed-bedding",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ حاجات بنتغطى بيها واحنا نايمين"
+  },
+  {
+    "id": "speed-floor-clean",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ حاجات بننضف بيها الأرض"
+  },
+  {
+    "id": "speed-store-clothes",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "سمّي ٣ حاجات بنحط فيها الهدوم"
+  },
+  {
+    "id": "speed-drink-in",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ حاجات بنشرب فيها"
+  },
+  {
+    "id": "speed-eat-with",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ أدوات بناكل بيها"
+  },
+  {
+    "id": "speed-wall-things",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "سمّي ٣ حاجات بتتعلق على الحيطة"
+  },
+  {
+    "id": "speed-washer-load",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات بتتغسل في الغسالة"
+  },
+  {
+    "id": "speed-open-close",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات في البيت بتتفتح وتتقفل"
+  },
+  {
+    "id": "speed-kitchen-lids",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "سمّي ٤ حاجات في المطبخ ليها غطا"
+  },
+  {
+    "id": "speed-heats-home",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات في البيت بتسخّن"
+  },
+  {
+    "id": "speed-living-room",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٥ حاجات في الصالة"
+  },
+  {
+    "id": "speed-power-cut",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات بنعملها لما النور يقطع في البيت"
+  },
+  {
+    "id": "speed-repair-tools",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ أدوات بنصلح بيها حاجات في البيت"
+  },
+  {
+    "id": "speed-write-on",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات بنكتب عليها في البيت"
+  },
+  {
+    "id": "speed-home-doors",
+    "level": 3,
+    "category": "حياتنا",
+    "challenge": "قول ٦ حاجات في البيت ليها باب"
+  },
+  {
+    "id": "speed-kitchen-living-swap",
+    "level": 3,
+    "category": "حياتنا",
+    "challenge": "قول ٣ حاجات من المطبخ و٣ من الصالة بالتبادل"
+  },
+  {
+    "id": "speed-before-sleep",
+    "level": 3,
+    "category": "حياتنا",
+    "challenge": "قول ٥ حاجات بنعملها قبل ما ننام"
+  },
+  {
+    "id": "speed-kitchen-drawer",
+    "level": 3,
+    "category": "حياتنا",
+    "challenge": "سمّي ٦ حاجات بنلاقيها في درج المطبخ"
+  },
+  {
+    "id": "speed-opposite-three",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول عكس الكلمات دي: سخن، كبير، سريع"
+  },
+  {
+    "id": "speed-plural-three",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول جمع الكلمات دي: كتاب، باب، كرسي"
+  },
+  {
+    "id": "speed-singular-three",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول مفرد الكلمات دي: معالق، أطباق، كبايات"
+  },
+  {
+    "id": "speed-kitchen-verbs",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ أفعال بنعملها في المطبخ"
+  },
+  {
+    "id": "speed-food-adjectives",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "سمّي ٣ صفات بنوصف بيها الأكل"
+  },
+  {
+    "id": "speed-ba-ending",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ كلمات لحاجات في البيت آخرها حرف البا"
+  },
+  {
+    "id": "speed-cleaning-verbs",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ أفعال بنعملها واحنا بننضف البيت"
+  },
+  {
+    "id": "speed-room-adjectives",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "سمّي ٣ صفات بنوصف بيها الأوضة"
+  },
+  {
+    "id": "speed-plural-four",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول جمع الكلمات دي: قلم، شباك، مفتاح، سرير"
+  },
+  {
+    "id": "speed-singular-four",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول مفرد الكلمات دي: كراسي، أبواب، شبابيك، مفاتيح"
+  },
+  {
+    "id": "speed-opposite-four",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول عكس الكلمات دي: فوق، يمين، نضيف، صاحي"
+  },
+  {
+    "id": "speed-rhyme-bab",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ كلمات بتقفي مع كلمة «باب»"
+  },
+  {
+    "id": "speed-ta-verbs",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ أفعال بتبدأ بحرف التا"
+  },
+  {
+    "id": "speed-ra-ending",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ كلمات آخرها حرف الرا"
+  },
+  {
+    "id": "speed-ain-words",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ كلمات فيها حرف العين"
+  },
+  {
+    "id": "speed-two-word-things",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ حاجات أساميها من كلمتين"
+  },
+  {
+    "id": "speed-no-noon-home",
+    "level": 3,
+    "category": "كلمات",
+    "challenge": "قول ٥ كلمات من حاجات البيت من غير حرف النون"
+  },
+  {
+    "id": "speed-sheen-ra-words",
+    "level": 3,
+    "category": "كلمات",
+    "challenge": "سمّي ٥ كلمات فيها حرف الشين وحرف الرا"
+  },
+  {
+    "id": "speed-same-start-end",
+    "level": 3,
+    "category": "كلمات",
+    "challenge": "قول ٥ كلمات بتبدأ وتنتهي بنفس الحرف"
+  },
+  {
+    "id": "speed-green-fruits",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ فواكه لونها أخضر من بره"
+  },
+  {
+    "id": "speed-round-veggies",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "سمّي ٣ خضار شكلها مدوّر"
+  },
+  {
+    "id": "speed-red-fruits",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "هات ٣ فواكه لونها أحمر"
+  },
+  {
+    "id": "speed-sour-fruits",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ فواكه طعمها حامض"
+  },
+  {
+    "id": "speed-underground-veg",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "سمّي ٣ خضار بتتزرع تحت الأرض"
+  },
+  {
+    "id": "speed-nuts",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ أنواع مكسرات"
+  },
+  {
+    "id": "speed-big-seed-fruits",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "هات ٣ فواكه فيها بذرة واحدة كبيرة"
+  },
+  {
+    "id": "speed-tree-sweets",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ حاجات حلوة بتطلع على الشجر"
+  },
+  {
+    "id": "speed-fragrant-fruits",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ فواكه ريحتها حلوة وقوية"
+  },
+  {
+    "id": "speed-long-veggies",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "سمّي ٤ خضار شكلها طويل"
+  },
+  {
+    "id": "speed-boiled-veggies",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "هات ٤ خضار بتتسلق قبل ما تتاكل"
+  },
+  {
+    "id": "speed-green-herbs",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ أعشاب خضرا بتتحط على الأكل"
+  },
+  {
+    "id": "speed-thick-skin-fruit",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "سمّي ٤ فواكه قشرتها تخينة"
+  },
+  {
+    "id": "speed-pale-veggies",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ خضار لونها أبيض أو بيج"
+  },
+  {
+    "id": "speed-winter-fruits",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "هات ٤ فواكه بتطلع في الشتا"
+  },
+  {
+    "id": "speed-seafood",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ حاجات من البحر بتتاكل غير السمك"
+  },
+  {
+    "id": "speed-leafy-veg",
+    "level": 3,
+    "category": "أكل",
+    "challenge": "سمّي ٥ خضار بناكل ورقها"
+  },
+  {
+    "id": "speed-dried-fruits",
+    "level": 3,
+    "category": "أكل",
+    "challenge": "قول ٥ فواكه مجففة"
+  },
+  {
+    "id": "speed-nile-crops",
+    "level": 3,
+    "category": "أكل",
+    "challenge": "هات ٥ محاصيل بتتاكل وبتتزرع في مصر"
+  },
+  {
+    "id": "speed-fruit-inside-out",
+    "level": 3,
+    "category": "أكل",
+    "challenge": "قول ٥ فواكه لونها من جوه غير من بره"
+  },
+  {
+    "id": "speed-sky-not-birds",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ حاجات بتطير في السما ومش طيور"
+  },
+  {
+    "id": "speed-flying-animals",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "سمّي ٣ حيوانات بتطير"
+  },
+  {
+    "id": "speed-desert-things",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ حاجات بتلاقيها في الصحرا"
+  },
+  {
+    "id": "speed-famous-lakes",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "هات ٣ بحيرات مشهورة"
+  },
+  {
+    "id": "speed-sky-falls",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ حاجات بتنزل من السما"
+  },
+  {
+    "id": "speed-snow-animals",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "سمّي ٣ حيوانات بتعيش في التلج"
+  },
+  {
+    "id": "speed-famous-islands",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ جزر مشهورة"
+  },
+  {
+    "id": "speed-forest-things",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "هات ٣ حاجات بتلاقيها في الغابة"
+  },
+  {
+    "id": "speed-storm-sky",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ حاجات بتحصل في السما وقت العاصفة"
+  },
+  {
+    "id": "speed-long-tail",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "سمّي ٤ حيوانات ليها ديل طويل"
+  },
+  {
+    "id": "speed-nocturnal",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ حيوانات بتصحى بالليل وتنام بالنهار"
+  },
+  {
+    "id": "speed-meat-eaters",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "هات ٤ حيوانات بتاكل لحمة"
+  },
+  {
+    "id": "speed-green-flag",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ دول علمها فيه لون أخضر"
+  },
+  {
+    "id": "speed-red-sea-countries",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "سمّي ٤ دول على البحر الأحمر"
+  },
+  {
+    "id": "speed-big-seas",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ بحار ومحيطات كبيرة"
+  },
+  {
+    "id": "speed-nile-countries",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "هات ٤ دول بيعدي فيها نهر النيل"
+  },
+  {
+    "id": "speed-six-continents",
+    "level": 3,
+    "category": "معلومات",
+    "challenge": "قول ٦ قارات من غير ما تقف"
+  },
+  {
+    "id": "speed-star-flag",
+    "level": 3,
+    "category": "معلومات",
+    "challenge": "قول ٥ دول علمها فيه نجمة"
+  },
+  {
+    "id": "speed-desert-animals",
+    "level": 3,
+    "category": "معلومات",
+    "challenge": "هات ٦ حيوانات بتعيش في الصحرا"
+  },
+  {
+    "id": "speed-imitate-three",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "قلّد صوت ٣ حيوانات من غير ما تقول أساميهم"
+  },
+  {
+    "id": "speed-nature-sounds",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "قلّد صوت المطر والرعد والهوا ورا بعض"
+  },
+  {
+    "id": "speed-animal-walks",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "قلّد مشية ٣ حيوانات مختلفة"
+  },
+  {
+    "id": "speed-loud-animals",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "سمّي ٣ حيوانات صوتها عالي"
+  },
+  {
+    "id": "speed-nature-opposites",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "قول عكس ٣ كلمات: ليل، صيف، شرق"
+  },
+  {
+    "id": "speed-fast-nature",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "هات ٣ حاجات في الطبيعة بتتحرك بسرعة"
+  },
+  {
+    "id": "speed-sunset-colors",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "قول ٣ ألوان بتشوفها في السما وقت الغروب"
+  },
+  {
+    "id": "speed-spring-changes",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قول ٤ حاجات بتتغير لما ييجي الربيع"
+  },
+  {
+    "id": "speed-size-order",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "سمّي ٤ حيوانات ورتّبهم من الأصغر للأكبر"
+  },
+  {
+    "id": "speed-speed-order",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "رتّب ٤ حيوانات من الأسرع للأبطأ"
+  },
+  {
+    "id": "speed-specific-sounds",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قلّد صوت الديك والبطة والقطة والكلب"
+  },
+  {
+    "id": "speed-no-meem-animals",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قول ٤ حيوانات أساميها ما فيهاش حرف الميم"
+  },
+  {
+    "id": "speed-sea-words-no-sea",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "هات ٤ كلمات عن البحر من غير ما تقول «بحر»"
+  },
+  {
+    "id": "speed-garden-sounds",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "سمّي ٤ أصوات ممكن تسمعها في الجنينة"
+  },
+  {
+    "id": "speed-sky-distance-order",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قول ٤ حاجات في السما ورتّبها من الأقرب للأبعد"
+  },
+  {
+    "id": "speed-garden-reverse",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "قول ٥ حاجات في الجنينة وبعدين قولهم بالعكس"
+  },
+  {
+    "id": "speed-nature-color-pairs",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "قول ٦ ألوان من الطبيعة وكل لون وحاجة منه"
+  },
+  {
+    "id": "speed-desert-no-sand",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "قول ٥ كلمات عن الصحرا من غير ما تقول «رمل»"
+  },
+  {
+    "id": "speed-no-raa-animals",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "سمّي ٥ حيوانات أساميها ما فيهاش حرف الراء"
+  },
+  {
+    "id": "speed-rainy-day",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ حاجات بتعملها لما الدنيا تمطر"
+  },
+  {
+    "id": "speed-pet-animals",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "سمّي ٣ حيوانات أليفة بتتربى في البيت"
+  },
+  {
+    "id": "speed-garden-sights",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ حاجات بتشوفها في أي جنينة"
+  },
+  {
+    "id": "speed-hot-day",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "هات ٣ حاجات بتعملها في يوم حر قوي"
+  },
+  {
+    "id": "speed-balcony-plants",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "سمّي ٣ حاجات ممكن تزرعها في البلكونة"
+  },
+  {
+    "id": "speed-morning-sounds",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ أصوات بتسمعها الصبح بدري"
+  },
+  {
+    "id": "speed-warm-in-winter",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "هات ٣ حاجات بتعملها عشان تدفى في الشتا"
+  },
+  {
+    "id": "speed-corniche-sights",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "سمّي ٣ حاجات بتشوفها وانت ماشي على الكورنيش"
+  },
+  {
+    "id": "speed-cat-food",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات بياكلها القط"
+  },
+  {
+    "id": "speed-garden-tools",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "سمّي ٤ أدوات بتستخدمها في الزرع والجنينة"
+  },
+  {
+    "id": "speed-garden-activities",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات بتعملها مع العيلة في الجنينة"
+  },
+  {
+    "id": "speed-cool-home",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "هات ٤ حاجات بتخلي البيت أبرد في الصيف"
+  },
+  {
+    "id": "speed-window-nature",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "سمّي ٤ حاجات من الطبيعة بتشوفها من شباكك"
+  },
+  {
+    "id": "speed-street-animals",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "سمّي ٤ حيوانات ممكن تشوفها في الشارع"
+  },
+  {
+    "id": "speed-fishing-gear",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "هات ٤ حاجات بتاخدها وانت رايح تصطاد"
+  },
+  {
+    "id": "speed-nile-boat",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات بتعملها وانت راكب مركب في النيل"
+  },
+  {
+    "id": "speed-save-water",
+    "level": 3,
+    "category": "حياتنا",
+    "challenge": "قول ٥ حاجات بتعملها عشان تحافظ على المية"
+  },
+  {
+    "id": "speed-reuse-things",
+    "level": 3,
+    "category": "حياتنا",
+    "challenge": "سمّي ٥ حاجات ممكن تعيد استخدامها في البيت"
+  },
+  {
+    "id": "speed-zoo-sights",
+    "level": 3,
+    "category": "حياتنا",
+    "challenge": "هات ٦ حاجات بتشوفها في حديقة الحيوان"
+  },
+  {
+    "id": "speed-nature-jobs",
+    "level": 3,
+    "category": "حياتنا",
+    "challenge": "قول ٥ مهن شغلها مع الطبيعة والحيوانات"
+  },
+  {
+    "id": "speed-tree-names",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ أسامي شجر"
+  },
+  {
+    "id": "speed-flower-names",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "سمّي ٣ أنواع ورد وزهور"
+  },
+  {
+    "id": "speed-plural-nature",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول جمع ٣ كلمات: شجرة، وردة، نجمة"
+  },
+  {
+    "id": "speed-seen-nature",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "هات ٣ كلمات من الطبيعة بتبدأ بحرف السين"
+  },
+  {
+    "id": "speed-short-animal-names",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ حيوانات أساميها من ٣ حروف"
+  },
+  {
+    "id": "speed-rhyme-qamar",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ كلمات على وزن «قمر»"
+  },
+  {
+    "id": "speed-singular-nature",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "هات مفرد ٣ كلمات: نجوم، أنهار، جبال"
+  },
+  {
+    "id": "speed-animal-sound-words",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ كلمات بتوصف صوت حيوان"
+  },
+  {
+    "id": "speed-ain-animals",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ حيوانات أساميها بتبدأ بحرف العين"
+  },
+  {
+    "id": "speed-seen-animals",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "هات ٤ حيوانات أساميها بتبدأ بحرف السين"
+  },
+  {
+    "id": "speed-ain-foods",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ أكلات بتبدأ بحرف العين"
+  },
+  {
+    "id": "speed-nature-sound-words",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ كلمات لأصوات من الطبيعة"
+  },
+  {
+    "id": "speed-animal-homes",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ بيوت أو أماكن بتنام فيها حيوانات"
+  },
+  {
+    "id": "speed-rhyme-shams",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ كلمات بتقفي مع كلمة «شمس»"
+  },
+  {
+    "id": "speed-baby-and-mother",
+    "level": 3,
+    "category": "كلمات",
+    "challenge": "قول ٥ صغار حيوانات واسم أم كل واحد"
+  },
+  {
+    "id": "speed-school-gate-sweets",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "سمّي ٣ حلويات بتتباع قدام المدرسة"
+  },
+  {
+    "id": "speed-fusha-sandwiches",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ سندوتشات تنفع للفسحة"
+  },
+  {
+    "id": "speed-lunchbox-sweets",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ حاجات حلوة بتتحط في اللانش بوكس"
+  },
+  {
+    "id": "speed-potato-foods",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "سمّي ٣ أكلات بتتعمل بالبطاطس"
+  },
+  {
+    "id": "speed-no-cheese-fillings",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ حشوات لسندوتشات المدرسة من غير جبنة"
+  },
+  {
+    "id": "speed-winter-school-foods",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ أكلات سخنة بتدفي في الشتا"
+  },
+  {
+    "id": "speed-fork-foods",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ حاجات بتتاكل بالشوكة"
+  },
+  {
+    "id": "speed-chocolate-sweets",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "سمّي ٤ حاجات حلوة بتتعمل بالشوكولاتة"
+  },
+  {
+    "id": "speed-one-bite-foods",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ أكلات صغيرة تتاكل في لقمة واحدة"
+  },
+  {
+    "id": "speed-colorful-fillings",
+    "level": 3,
+    "category": "أكل",
+    "challenge": "قول ٥ حشوات سندوتشات، كل واحدة بلون مختلف"
+  },
+  {
+    "id": "speed-no-oven-sweets",
+    "level": 3,
+    "category": "أكل",
+    "challenge": "قول ٥ حلويات بتتعمل في البيت من غير فرن"
+  },
+  {
+    "id": "speed-hands-only-foods",
+    "level": 3,
+    "category": "أكل",
+    "challenge": "سمّي ٥ أكلات بتتاكل بالإيد من غير معلقة ولا شوكة"
+  },
+  {
+    "id": "speed-school-subjects",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ مواد بتدرسها في المدرسة"
+  },
+  {
+    "id": "speed-famous-olympics",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ ألعاب أولمبية مشهورة"
+  },
+  {
+    "id": "speed-art-class-tools",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ حاجات بتستخدمها في حصة الرسم"
+  },
+  {
+    "id": "speed-water-sports",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "هات ٣ رياضات بتتلعب في المية"
+  },
+  {
+    "id": "speed-football-positions",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ مراكز للاعيبة في كرة القدم"
+  },
+  {
+    "id": "speed-writing-tools",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ حاجات بتكتب بيها في الكراسة"
+  },
+  {
+    "id": "speed-racket-games",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ ألعاب بتتلعب بمضرب"
+  },
+  {
+    "id": "speed-team-sports",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ رياضات جماعية غير كرة القدم"
+  },
+  {
+    "id": "speed-measuring-tools",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ أدوات قياس بتستخدمها في المدرسة"
+  },
+  {
+    "id": "speed-football-pitch",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ حاجات موجودة في ملعب كورة"
+  },
+  {
+    "id": "speed-solo-no-ball",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "هات ٤ رياضات فردية من غير كورة"
+  },
+  {
+    "id": "speed-referee-tools",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ حاجات الحكم بيستخدمها في الماتش"
+  },
+  {
+    "id": "speed-school-languages",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "سمّي ٤ لغات ممكن تدرسها في المدرسة"
+  },
+  {
+    "id": "speed-school-instruments",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "سمّي ٤ آلات موسيقية ممكن تشوفها في المدرسة"
+  },
+  {
+    "id": "speed-science-lab-tools",
+    "level": 3,
+    "category": "معلومات",
+    "challenge": "سمّي ٥ أدوات بتستخدم في تجارب العلوم"
+  },
+  {
+    "id": "speed-player-bag",
+    "level": 3,
+    "category": "معلومات",
+    "challenge": "قول ٥ حاجات لازم تبقى في شنطة لاعب كورة"
+  },
+  {
+    "id": "speed-cards-dice-games",
+    "level": 3,
+    "category": "معلومات",
+    "challenge": "قول ٥ ألعاب ترابيزة بتتلعب بورق أو زهر"
+  },
+  {
+    "id": "speed-two-table",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "قول جدول الاتنين لحد ١٢"
+  },
+  {
+    "id": "speed-clap-threes",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "عدّ من ١ لـ ٩ وسقّف عند مضاعفات التلاتة"
+  },
+  {
+    "id": "speed-spell-madrasa-back",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "قول كلمة «مدرسة» حرف حرف من الآخر للأول"
+  },
+  {
+    "id": "speed-letters-alef-khaa",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "قول الحروف من الألف للخاء بترتيبها"
+  },
+  {
+    "id": "speed-between-fifty-sixty",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "قول ٣ أرقام أكبر من ٥٠ وأصغر من ٦٠"
+  },
+  {
+    "id": "speed-skip-eighteen",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "عدّ من ١٥ لـ ٢٥ وتخطّى رقم ١٨"
+  },
+  {
+    "id": "speed-four-table",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قول جدول الأربعة لحد ٢٤"
+  },
+  {
+    "id": "speed-down-by-fours",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "عدّ تنازلي من ٣٠ لـ ٦ بقفزات أربعة"
+  },
+  {
+    "id": "speed-growing-pattern",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "كمّل النمط: ١، ٢، ٤، ٧، ١١، وقول الرقمين اللي بعده"
+  },
+  {
+    "id": "speed-clap-multiples-four",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "عدّ من ١ لـ ٢٠ وسقّف عند مضاعفات الأربعة بس"
+  },
+  {
+    "id": "speed-letters-ain-kaf",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قول الحروف من العين للكاف بترتيبها"
+  },
+  {
+    "id": "speed-even-seventies",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قول ٤ أرقام زوجية بين ٧٠ و٨٠"
+  },
+  {
+    "id": "speed-seasons-from-spring",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قول فصول السنة بترتيبها بدءًا من الربيع"
+  },
+  {
+    "id": "speed-seven-table",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "قول جدول السبعة لحد ٤٢"
+  },
+  {
+    "id": "speed-down-by-eights",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "عدّ تنازلي من ٥٠ لـ ١٠ بقفزات تمانية"
+  },
+  {
+    "id": "speed-fibonacci-pattern",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "كمّل النمط: ٢، ٣، ٥، ٨، ١٣، وقول الرقمين اللي بعده"
+  },
+  {
+    "id": "speed-spell-maktaba-back",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "قول كلمة «مكتبة» حرف حرف بالعكس وبعدين قولها صح"
+  },
+  {
+    "id": "speed-before-school",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ حاجات بتعملها قبل ما تروح المدرسة"
+  },
+  {
+    "id": "speed-during-fusha",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "سمّي ٣ حاجات بتعملها في الفسحة"
+  },
+  {
+    "id": "speed-home-games-friends",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ ألعاب بتلعبها مع صحابك في البيت"
+  },
+  {
+    "id": "speed-school-trip-things",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ حاجات بتاخدها معاك في رحلة مدرسة"
+  },
+  {
+    "id": "speed-first-holiday-day",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "هات ٣ حاجات بتعملها أول يوم إجازة"
+  },
+  {
+    "id": "speed-famous-kids-toys",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ لعب أطفال مشهورة"
+  },
+  {
+    "id": "speed-classroom-things",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "سمّي ٣ حاجات بتشوفها في فصل المدرسة"
+  },
+  {
+    "id": "speed-after-school",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ حاجات بتعملها بعد ما ترجع من المدرسة"
+  },
+  {
+    "id": "speed-friday-family",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات بتعملها يوم الجمعة مع العيلة"
+  },
+  {
+    "id": "speed-club-with-friends",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات بتعملها مع صحابك في النادي"
+  },
+  {
+    "id": "speed-before-match",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات بتجهزها قبل ماتش كورة مع صحابك"
+  },
+  {
+    "id": "speed-first-school-day",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات بتحصل في أول يوم مدرسة"
+  },
+  {
+    "id": "speed-summer-places",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "سمّي ٤ أماكن بتروحها في الإجازة الصيفية"
+  },
+  {
+    "id": "speed-while-studying",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات بتعملها وانت بتذاكر في البيت"
+  },
+  {
+    "id": "speed-morning-assembly",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات بتسمعها في طابور الصباح"
+  },
+  {
+    "id": "speed-sports-clothes",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "هات ٤ حاجات بتلبسها وانت رايح تلعب رياضة"
+  },
+  {
+    "id": "speed-arrive-to-play",
+    "level": 3,
+    "category": "حياتنا",
+    "challenge": "قول ٥ حاجات بتعملها من ما توصل الملعب لحد ما تلعب"
+  },
+  {
+    "id": "speed-no-tools-kids-games",
+    "level": 3,
+    "category": "حياتنا",
+    "challenge": "سمّي ٥ ألعاب طفولة بتتلعب من غير أي أدوات"
+  },
+  {
+    "id": "speed-camping-prep",
+    "level": 3,
+    "category": "حياتنا",
+    "challenge": "قول ٥ حاجات بتجهزها قبل ما تنام في خيمة مع صحابك"
+  },
+  {
+    "id": "speed-pe-class-events",
+    "level": 3,
+    "category": "حياتنا",
+    "challenge": "قول ٥ حاجات بتحصل في حصة الألعاب في المدرسة"
+  },
+  {
+    "id": "speed-meem-class-words",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ كلمات بتبدأ بحرف الميم وكلها من الفصل"
+  },
+  {
+    "id": "speed-ends-with-ab",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "هات ٣ كلمات بتخلص بصوت «اب»"
+  },
+  {
+    "id": "speed-no-alef-words",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ كلمات من غير حرف الألف"
+  },
+  {
+    "id": "speed-longer-words-three",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "سمّي ٣ كلمات، كل واحدة أطول من اللي قبلها"
+  },
+  {
+    "id": "speed-noon-in-middle",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ كلمات فيها حرف النون في النص"
+  },
+  {
+    "id": "speed-ends-taa-marbuta",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ كلمات بتخلص بتاء مربوطة"
+  },
+  {
+    "id": "speed-noon-animals",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ كلمات بتبدأ بحرف النون وكلها حيوانات"
+  },
+  {
+    "id": "speed-one-letter-line",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول جملة من ٤ كلمات بتبدأ كلها بنفس الحرف"
+  },
+  {
+    "id": "speed-school-no-meem",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "هات ٤ كلمات من المدرسة من غير حرف الميم"
+  },
+  {
+    "id": "speed-ends-with-oon",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ كلمات بتخلص بصوت «ون»"
+  },
+  {
+    "id": "speed-meem-to-noon",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "سمّي ٤ كلمات بتبدأ بالميم وبتخلص بالنون"
+  },
+  {
+    "id": "speed-wazn-madrasa",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "هات ٤ كلمات على وزن «مدرسة»"
+  },
+  {
+    "id": "speed-two-letter-words",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ كلمات بتتكون من حرفين بس"
+  },
+  {
+    "id": "speed-noon-home-things",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "سمّي ٤ كلمات بتبدأ بحرف النون وكلها من البيت"
+  },
+  {
+    "id": "speed-sports-no-alef",
+    "level": 3,
+    "category": "كلمات",
+    "challenge": "هات ٥ كلمات عن الرياضة من غير حرف الألف"
+  },
+  {
+    "id": "speed-ends-eer-adjectives",
+    "level": 3,
+    "category": "كلمات",
+    "challenge": "قول ٥ صفات بتخلص بصوت «ير»"
+  },
+  {
+    "id": "speed-meem-jobs",
+    "level": 3,
+    "category": "كلمات",
+    "challenge": "سمّي ٥ كلمات بتبدأ بالميم وكلها مهن"
+  },
+  {
+    "id": "speed-street-standing",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ أكلات بتتاكل في الشارع وانت واقف"
+  },
+  {
+    "id": "speed-market-raw",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "سمّي ٣ حاجات من السوق بتتاكل نية"
+  },
+  {
+    "id": "speed-feast-table",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ حاجات على سفرة العزومة"
+  },
+  {
+    "id": "speed-popular-foods",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ أكلات شعبية مشهورة في مصر"
+  },
+  {
+    "id": "speed-bakery-buys",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "سمّي ٣ حاجات بتشتريها من الفرن"
+  },
+  {
+    "id": "speed-foul-toppings",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "سمّي ٣ حاجات بتتحط على الفول"
+  },
+  {
+    "id": "speed-guest-drinks",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ مشروبات بتتقدم للضيوف"
+  },
+  {
+    "id": "speed-butcher-buys",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ حاجات بتشتريها من عند الجزار"
+  },
+  {
+    "id": "speed-one-pot",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "سمّي ٤ أكلات بتتعمل في حلة واحدة"
+  },
+  {
+    "id": "speed-tea-visit",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ حاجات بتتاكل مع الشاي في زيارة"
+  },
+  {
+    "id": "speed-grocery-buys",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٥ حاجات بتشتريها من البقالة"
+  },
+  {
+    "id": "speed-grilled-out",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "سمّي ٤ أكلات مشوية بتتاكل برة البيت"
+  },
+  {
+    "id": "speed-trip-food",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ أكلات سهلة تتاخد في رحلة"
+  },
+  {
+    "id": "speed-no-fire-foods",
+    "level": 3,
+    "category": "أكل",
+    "challenge": "قول ٥ أكلات بتتعمل من غير نار"
+  },
+  {
+    "id": "speed-green-market",
+    "level": 3,
+    "category": "أكل",
+    "challenge": "سمّي ٥ حاجات من السوق لونها أخضر"
+  },
+  {
+    "id": "speed-egg-dishes",
+    "level": 3,
+    "category": "أكل",
+    "challenge": "قول ٥ أكلات بتتعمل بالبيض"
+  },
+  {
+    "id": "speed-inland-cities",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ مدن مصرية مش على البحر"
+  },
+  {
+    "id": "speed-cairo-places",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "سمّي ٣ أماكن مشهورة تزورها في القاهرة"
+  },
+  {
+    "id": "speed-airport-cities",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ مدن مصرية فيها مطار"
+  },
+  {
+    "id": "speed-famous-rivers",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "سمّي ٣ أنهار مشهورة في العالم"
+  },
+  {
+    "id": "speed-egypt-landmarks",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "هات ٣ معالم أثرية مشهورة في مصر"
+  },
+  {
+    "id": "speed-riyal-lands",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ دول عربية عملتها الريال"
+  },
+  {
+    "id": "speed-water-ride",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ حاجات بتمشي في المية وبتشيل ناس"
+  },
+  {
+    "id": "speed-euro-lands",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ دول عملتها اليورو"
+  },
+  {
+    "id": "speed-non-capital",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "سمّي ٤ مدن عربية مش عواصم"
+  },
+  {
+    "id": "speed-luxor-aswan",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ أماكن أثرية في الأقصر وأسوان"
+  },
+  {
+    "id": "speed-no-motor-ride",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ وسايل مواصلات من غير موتور"
+  },
+  {
+    "id": "speed-mediterranean",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ دول على البحر المتوسط"
+  },
+  {
+    "id": "speed-upper-egypt",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "سمّي ٤ محافظات في الصعيد"
+  },
+  {
+    "id": "speed-euro-capitals",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "هات ٤ عواصم أوروبية"
+  },
+  {
+    "id": "speed-foreign-money",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ عملات أجنبية مشهورة"
+  },
+  {
+    "id": "speed-dinar-five",
+    "level": 3,
+    "category": "معلومات",
+    "challenge": "قول ٥ دول عربية عملتها الدينار"
+  },
+  {
+    "id": "speed-nile-cities",
+    "level": 3,
+    "category": "معلومات",
+    "challenge": "سمّي ٥ مدن مصرية على النيل"
+  },
+  {
+    "id": "speed-island-lands",
+    "level": 3,
+    "category": "معلومات",
+    "challenge": "قول ٥ دول عبارة عن جزر"
+  },
+  {
+    "id": "speed-shopping-reverse",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "قول ٣ حاجات هتشتريها وبعدين قولهم بالعكس"
+  },
+  {
+    "id": "speed-cities-reverse",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قول ٤ مدن وبعدين قولهم بالعكس"
+  },
+  {
+    "id": "speed-five-becomes",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "عدّ من ١ لـ ٢٠ وبدّل مضاعفات ٥ بكلمة «سوق»"
+  },
+  {
+    "id": "speed-gift-steps",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قول ٤ خطوات وانت بتشتري هدية لحد"
+  },
+  {
+    "id": "speed-shopping-eyes",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "قول ٥ حاجات هتشتريها وكررهم وانت مغمض"
+  },
+  {
+    "id": "speed-threes-back",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "عدّ بالتلاتات من ٣ لـ ٣٠ وبعدين ارجع بالعكس"
+  },
+  {
+    "id": "speed-trip-five-steps",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "قول ٥ خطوات لرحلة من الصحيان لحد الوصول"
+  },
+  {
+    "id": "speed-weekly-market",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ حاجات بتشتريها من السوق كل أسبوع"
+  },
+  {
+    "id": "speed-morning-places",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "سمّي ٣ أماكن بتروحها الصبح بدري"
+  },
+  {
+    "id": "speed-birthday-things",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ حاجات بتلاقيها في عيد ميلاد"
+  },
+  {
+    "id": "speed-visit-gifts",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ حاجات بتاخدها وانت رايح زيارة"
+  },
+  {
+    "id": "speed-uniform-jobs",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ مهن أصحابها لابسين يونيفورم"
+  },
+  {
+    "id": "speed-night-places",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ أماكن بتروحها بالليل مع العيلة"
+  },
+  {
+    "id": "speed-before-feast",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "هات ٣ حاجات بتشتريها قبل العزومة"
+  },
+  {
+    "id": "speed-night-jobs",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ مهن أصحابها بيشتغلوا بالليل"
+  },
+  {
+    "id": "speed-before-travel",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "سمّي ٤ حاجات بتعملها قبل ما تسافر"
+  },
+  {
+    "id": "speed-winter-wear",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات بتلبسها وانت مسافر في الشتا"
+  },
+  {
+    "id": "speed-train-station",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات بتشوفها في محطة القطر"
+  },
+  {
+    "id": "speed-pharmacy-buys",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات بتشتريها من الصيدلية"
+  },
+  {
+    "id": "speed-kid-gifts",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "سمّي ٤ هدايا تنفع لعيد ميلاد طفل"
+  },
+  {
+    "id": "speed-guests-arrive",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات بتعملها لما يجيلك ضيوف"
+  },
+  {
+    "id": "speed-clothes-buys",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات بتشتريها من محل الهدوم"
+  },
+  {
+    "id": "speed-airport-jobs",
+    "level": 3,
+    "category": "حياتنا",
+    "challenge": "قول ٥ مهن بتقابلها في المطار"
+  },
+  {
+    "id": "speed-market-nonfood",
+    "level": 3,
+    "category": "حياتنا",
+    "challenge": "سمّي ٥ حاجات من السوق ومش بتتاكل"
+  },
+  {
+    "id": "speed-leaving-checks",
+    "level": 3,
+    "category": "حياتنا",
+    "challenge": "قول ٦ حاجات تتأكد منها قبل ما تخرج"
+  },
+  {
+    "id": "speed-souk-sights",
+    "level": 3,
+    "category": "حياتنا",
+    "challenge": "قول ٥ حاجات بتشوفها في السوق الشعبي"
+  },
+  {
+    "id": "speed-market-words",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ كلمات بتقولها وانت بتشتري من السوق"
+  },
+  {
+    "id": "speed-welcome-words",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "سمّي ٣ كلمات ترحيب بالضيوف"
+  },
+  {
+    "id": "speed-farewell-words",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ كلمات بتقولها وانت بتودّع مسافر"
+  },
+  {
+    "id": "speed-polite-daily",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ كلمات مهذبة بتقولها كل يوم"
+  },
+  {
+    "id": "speed-k-food-words",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "سمّي ٣ أكلات بتبدأ بحرف الكاف"
+  },
+  {
+    "id": "speed-rhyme-leil",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ كلمات على وزن «ليل»"
+  },
+  {
+    "id": "speed-station-words",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "هات ٣ كلمات بتسمعها في محطة القطر"
+  },
+  {
+    "id": "speed-bargain-words",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ كلمات بتقولها للبائع عشان تفاصل"
+  },
+  {
+    "id": "speed-k-home-words",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ حاجات في البيت بتبدأ بحرف الكاف"
+  },
+  {
+    "id": "speed-rhyme-souk",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ كلمات على وزن «سوق»"
+  },
+  {
+    "id": "speed-sorry-words",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "سمّي ٤ كلمات بتقولها وانت بتعتذر لحد"
+  },
+  {
+    "id": "speed-plane-words",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٥ كلمات ليها علاقة بالطيارة"
+  },
+  {
+    "id": "speed-r-food-words",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ أكلات بتبدأ بحرف الراء"
+  },
+  {
+    "id": "speed-rhyme-noor",
+    "level": 3,
+    "category": "كلمات",
+    "challenge": "قول ٥ كلمات على وزن «نور»"
+  },
+  {
+    "id": "speed-crunchy-foods",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ أكلات بتقرمش وانت بتاكلها"
+  },
+  {
+    "id": "speed-soft-on-teeth",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "سمّي ٣ أكلات طرية على سنانك"
+  },
+  {
+    "id": "speed-melts-in-mouth",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ حاجات حلوة بتدوب في البق"
+  },
+  {
+    "id": "speed-dark-drinks",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "هات ٣ مشروبات لونها غامق"
+  },
+  {
+    "id": "speed-needs-chewing",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ أكلات محتاجة مضغ كتير"
+  },
+  {
+    "id": "speed-sticky-fingers",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "سمّي ٣ أكلات بتلزق في صوابعك"
+  },
+  {
+    "id": "speed-sour-face",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "هات ٣ أكلات بتكرمش وشك من حموضتها"
+  },
+  {
+    "id": "speed-spicy-tongue",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ أكلات بتحس بحرارتها على لسانك"
+  },
+  {
+    "id": "speed-creamy-texture",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "سمّي ٤ أكلات قوامها ناعم وكريمي"
+  },
+  {
+    "id": "speed-colors-tongue",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٣ حاجات بتسيب لون على لسانك"
+  },
+  {
+    "id": "speed-foamy-drinks",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "هات ٤ مشروبات بيبقى على وشها رغوة"
+  },
+  {
+    "id": "speed-crumbly-foods",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "سمّي ٤ أكلات بتتفتت في إيدك بسرعة"
+  },
+  {
+    "id": "speed-juicy-fruits",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ فواكه عصيرها بينقط وانت بتاكلها"
+  },
+  {
+    "id": "speed-sweet-sour-swap",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "هات حاجتين طعمهم حلو وحاجتين حامض بالتبادل"
+  },
+  {
+    "id": "speed-string-instruments",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "سمّي ٣ آلات موسيقية فيها أوتار"
+  },
+  {
+    "id": "speed-phone-screen",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ حاجات بتشوفها على شاشة التلفون"
+  },
+  {
+    "id": "speed-primary-colors",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "هات ٣ ألوان أساسية بنخلط منها ألوان تانية"
+  },
+  {
+    "id": "speed-wind-instruments",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "سمّي ٣ آلات موسيقية بننفخ فيها"
+  },
+  {
+    "id": "speed-computer-needs",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ حاجات الكمبيوتر بيحتاجها عشان يشتغل"
+  },
+  {
+    "id": "speed-draw-surfaces",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "هات ٣ خامات بنرسم عليها غير الورق"
+  },
+  {
+    "id": "speed-percussion",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ آلات إيقاعية بنخبط عليها بإيدينا"
+  },
+  {
+    "id": "speed-computer-outside",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "سمّي ٤ أجزاء في الكمبيوتر بتشوفها من بره"
+  },
+  {
+    "id": "speed-visual-arts",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ أنواع فن بنشوفها بعينينا"
+  },
+  {
+    "id": "speed-phone-not-calls",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "سمّي ٤ حاجات بنعملها بالتلفون غير المكالمات"
+  },
+  {
+    "id": "speed-warm-colors",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٣ ألوان دافية"
+  },
+  {
+    "id": "speed-face-three",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "قلّد ٣ تعبيرات وش: فرحان، متفاجئ، نعسان"
+  },
+  {
+    "id": "speed-shoulder-cross",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "المس كتفك اليمين بإيدك الشمال وبعدين العكس ٣ مرات"
+  },
+  {
+    "id": "speed-instrument-sounds",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "قلّد صوت ٣ آلات موسيقية من غير ما تقول أساميها"
+  },
+  {
+    "id": "speed-arms-swap",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "ارفع إيدك اليمين وحط الشمال على راسك وبدّل ٣ مرات"
+  },
+  {
+    "id": "speed-phone-sounds-three",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "سمّي ٣ أصوات بتسمعها من تلفونك وقلّد كل صوت"
+  },
+  {
+    "id": "speed-clap-shoulder",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "سقّف مرتين والمس كتفك مرة، وكرر ٣ مرات"
+  },
+  {
+    "id": "speed-head-directions",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "حرّك راسك يمين وشمال وفوق وتحت بالترتيب مرتين"
+  },
+  {
+    "id": "speed-mime-feelings",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "مثّل ٤ مشاعر من غير كلام: فرح، خوف، دهشة، تعب"
+  },
+  {
+    "id": "speed-cross-ear-shoulder",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "المس ودنك الشمال باليمين وكتفك اليمين بالشمال"
+  },
+  {
+    "id": "speed-count-close-fingers",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "عدّ لحد ١٠ وانت بتقفل صباع مع كل رقم"
+  },
+  {
+    "id": "speed-head-right-left",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قول يمين شمال شمال يمين وحرّك راسك معاها مرتين"
+  },
+  {
+    "id": "speed-clap-table-head",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "كرر ٣ مرات: سقّف، اخبط الترابيزة، المس راسك"
+  },
+  {
+    "id": "speed-shoulders-sequence",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "حرّك كتف يمين وبعدين شمال وبعدين الاتنين ٣ مرات"
+  },
+  {
+    "id": "speed-name-clap-letters",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قول اسمك وانت بتسقّف مع كل حرف فيه"
+  },
+  {
+    "id": "speed-five-move-sequence",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "اعمل: سقّف، المس كتفك، غمّض، اخبط رجلك، ارفع إيدك"
+  },
+  {
+    "id": "speed-room-decor",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ حاجات بنزين بيها أوضتنا في البيت"
+  },
+  {
+    "id": "speed-song-actions",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "سمّي ٣ حاجات بتعملها لما تسمع أغنية بتحبها"
+  },
+  {
+    "id": "speed-music-devices",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ أدوات بنسمع بيها مزيكا في البيت"
+  },
+  {
+    "id": "speed-calm-down",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "هات ٣ حاجات بتعملها عشان تهدى لما تبقى مضغوط"
+  },
+  {
+    "id": "speed-while-drawing",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "سمّي ٤ حاجات بتعملها وانت بترسم أو بتلون"
+  },
+  {
+    "id": "speed-charging-room",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "هات ٤ حاجات بتشحنها بالكهربا في أوضتك"
+  },
+  {
+    "id": "speed-loud-words",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ كلمات بتوصف صوت عالي"
+  },
+  {
+    "id": "speed-happy-feelings",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "سمّي ٣ كلمات مشاعر حلوة بنحسها"
+  },
+  {
+    "id": "speed-hand-verbs",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ أفعال بتعملها بإيدك"
+  },
+  {
+    "id": "speed-phone-words",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "هات ٣ كلمات ليها علاقة بالتلفون"
+  },
+  {
+    "id": "speed-color-adjectives",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ صفات بنوصف بيها الألوان"
+  },
+  {
+    "id": "speed-eye-verbs",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "سمّي ٣ أفعال بتعملها بعينيك"
+  },
+  {
+    "id": "speed-leg-verbs",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "سمّي ٤ أفعال بتعملها برجليك"
+  },
+  {
+    "id": "speed-sound-adjectives",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ صفات بتوصف صوت آلة موسيقية"
+  },
+  {
+    "id": "speed-drawing-words",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ كلمات ليها علاقة بالرسم والتلوين"
+  },
+  {
+    "id": "speed-feelings-opposites",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "سمّي ٤ كلمات مشاعر وقول عكس كل واحدة"
+  },
+  {
+    "id": "speed-mouth-verbs",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ أفعال بتعملها ببقك غير الأكل"
+  },
+  {
+    "id": "speed-body-plurals",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "هات جمع الكلمات دي: عين، ودن، إيد، رجل"
+  },
+  {
+    "id": "speed-short-feelings",
+    "level": 3,
+    "category": "كلمات",
+    "challenge": "قول ٥ كلمات مشاعر من حرفين أو تلاتة"
+  },
+  {
+    "id": "speed-body-verbs-six",
+    "level": 3,
+    "category": "كلمات",
+    "challenge": "سمّي ٦ أفعال، كل واحد بعضو مختلف في الجسم"
+  },
+  {
+    "id": "speed-foul-foods",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "سمّي ٣ أكلات مصرية أساسها الفول"
+  },
+  {
+    "id": "speed-taameya-sandwich",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ حاجات بتتحط في سندوتش الطعمية"
+  },
+  {
+    "id": "speed-cold-folk-drinks",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ مشروبات شعبية بتتشرب ساقعة"
+  },
+  {
+    "id": "speed-meatless-egyptian",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "سمّي ٣ أكلات مصرية من غير لحمة ولا فراخ"
+  },
+  {
+    "id": "speed-pickles-side",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ أنواع مخلل بيتحط جنب الأكل"
+  },
+  {
+    "id": "speed-koshary-top",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "قول ٣ حاجات بتتحط على الكشري من فوق"
+  },
+  {
+    "id": "speed-eggplant-foods",
+    "level": 1,
+    "category": "أكل",
+    "challenge": "هات ٣ أكلات مصرية بتتعمل بالباذنجان"
+  },
+  {
+    "id": "speed-hot-winter-folk",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "سمّي ٤ مشروبات شعبية سخنة لليالي الشتا"
+  },
+  {
+    "id": "speed-tomato-cooked",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ أكلات مصرية فيها طماطم مطبوخة"
+  },
+  {
+    "id": "speed-mahshi-types",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ أنواع محشي مشهورة في مصر"
+  },
+  {
+    "id": "speed-syrup-sweets",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "هات ٤ حلويات مصرية بتتعمل بالشربات"
+  },
+  {
+    "id": "speed-breakfast-no-egg",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ أكلات فطار مصري من غير بيض"
+  },
+  {
+    "id": "speed-green-egyptian",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "سمّي ٤ أكلات مصرية لونها أخضر"
+  },
+  {
+    "id": "speed-tagine-foods",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٤ أكلات مصرية بتتقدم في طاجن"
+  },
+  {
+    "id": "speed-date-sweets",
+    "level": 2,
+    "category": "أكل",
+    "challenge": "قول ٣ حاجات حلوة بتتعمل من البلح أو العجوة"
+  },
+  {
+    "id": "speed-one-word-foods",
+    "level": 3,
+    "category": "أكل",
+    "challenge": "قول ٥ أكلات مصرية أساميها من كلمة واحدة"
+  },
+  {
+    "id": "speed-legume-foods",
+    "level": 3,
+    "category": "أكل",
+    "challenge": "قول ٥ أكلات مصرية بتتعمل من البقول"
+  },
+  {
+    "id": "speed-nile-cairo-marks",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "سمّي ٣ معالم في القاهرة على النيل"
+  },
+  {
+    "id": "speed-old-home-heritage",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ حاجات تراثية في بيت مصري قديم"
+  },
+  {
+    "id": "speed-old-clothes",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "هات ٣ حاجات من اللبس المصري القديم"
+  },
+  {
+    "id": "speed-rope-chalk-games",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ ألعاب شعبية بالحبل أو الطباشير"
+  },
+  {
+    "id": "speed-winter-months",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "سمّي ٣ شهور الشتا في مصر"
+  },
+  {
+    "id": "speed-hot-weather-wear",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "قول ٣ حاجات بنلبسها في عز الحر"
+  },
+  {
+    "id": "speed-time-units",
+    "level": 1,
+    "category": "معلومات",
+    "challenge": "هات ٣ وحدات بنقيس بيها الوقت"
+  },
+  {
+    "id": "speed-old-cairo-marks",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ معالم في القاهرة القديمة"
+  },
+  {
+    "id": "speed-palm-frond-things",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "سمّي ٤ حاجات بتتعمل من سعف النخل"
+  },
+  {
+    "id": "speed-singing-folk-games",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ ألعاب شعبية الأطفال بيغنوا وهم بيلعبوها"
+  },
+  {
+    "id": "speed-thirty-day-months",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "هات ٤ شهور فيها ٣٠ يوم"
+  },
+  {
+    "id": "speed-copper-heritage",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "سمّي ٤ حاجات تراثية بتتعمل من النحاس"
+  },
+  {
+    "id": "speed-old-palaces",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ قصور تاريخية مشهورة في مصر"
+  },
+  {
+    "id": "speed-old-lighting",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "قول ٤ حاجات قديمة كانت بتنوّر قبل الكهربا"
+  },
+  {
+    "id": "speed-night-signs",
+    "level": 2,
+    "category": "معلومات",
+    "challenge": "هات ٤ علامات بتدل إن الليل جه خلاص"
+  },
+  {
+    "id": "speed-landmarks-outside",
+    "level": 3,
+    "category": "معلومات",
+    "challenge": "سمّي ٥ معالم أثرية مصرية بره القاهرة والجيزة"
+  },
+  {
+    "id": "speed-craft-and-material",
+    "level": 3,
+    "category": "معلومات",
+    "challenge": "قول ٣ حرف يدوية وخامة كل واحدة"
+  },
+  {
+    "id": "speed-months-jun-to-nov",
+    "level": 3,
+    "category": "معلومات",
+    "challenge": "قول شهور السنة من يونيو لنوفمبر بترتيبها"
+  },
+  {
+    "id": "speed-clay-heritage",
+    "level": 3,
+    "category": "معلومات",
+    "challenge": "هات ٥ حاجات تراثية بتتعمل من الفخار"
+  },
+  {
+    "id": "speed-sum-then-add",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "قول ناتج ٧+٥ وبعدين زوّد ٣ على الناتج"
+  },
+  {
+    "id": "speed-teens-forward-back",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "عدّ من ١١ لـ ١٥ وبعدين ارجع بالعكس"
+  },
+  {
+    "id": "speed-ends-with-zero",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "سمّي ٣ أرقام من رقمين وآخرها صفر"
+  },
+  {
+    "id": "speed-day-parts-order",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "رتّب من بدري لمتأخر: المغرب، الفجر، الضهر"
+  },
+  {
+    "id": "speed-sum-to-fifteen",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "قول ٣ أرقام مجموعهم ١٥ بالظبط"
+  },
+  {
+    "id": "speed-months-order-three",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "رتّب الشهور: مايو، يناير، مارس، بترتيب السنة"
+  },
+  {
+    "id": "speed-contains-five",
+    "level": 1,
+    "category": "تركيز",
+    "challenge": "هات ٣ أرقام فيها رقم ٥"
+  },
+  {
+    "id": "speed-times-then-minus",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قول ناتج ٨×٣ وبعدين اطرح ٤ من الناتج"
+  },
+  {
+    "id": "speed-digits-sum-nine",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "سمّي ٤ أرقام من رقمين مجموع أرقامهم ٩"
+  },
+  {
+    "id": "speed-div-three-not-two",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قول ٤ أرقام بتتقسم على ٣ ومش على ٢"
+  },
+  {
+    "id": "speed-weight-order",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "رتّب: كيلو، جرام، طن، من الأخف للأتقل"
+  },
+  {
+    "id": "speed-over-forty-five-end",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "قول ٤ أرقام أكبر من ٤٠ وآخرها ٥"
+  },
+  {
+    "id": "speed-div-five-not-ten",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "سمّي ٤ أرقام بتتقسم على ٥ ومش على ١٠"
+  },
+  {
+    "id": "speed-months-then-reverse",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "سمّي ٤ شهور ورا بعض وبعدين قولهم بالعكس"
+  },
+  {
+    "id": "speed-add-then-divide",
+    "level": 2,
+    "category": "تركيز",
+    "challenge": "هات ناتج ١٥+٩ وبعدين اقسم الناتج على ٣"
+  },
+  {
+    "id": "speed-long-sum-chain",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "قول ناتج ٦×٧، اطرح ١٢، وبعدين زوّد ٥"
+  },
+  {
+    "id": "speed-div-four-six",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "سمّي ٥ أرقام بتتقسم على ٤ وعلى ٦"
+  },
+  {
+    "id": "speed-digits-sum-twelve",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "قول ٥ أرقام من رقمين مجموع أرقامهم ١٢"
+  },
+  {
+    "id": "speed-months-order-five",
+    "level": 3,
+    "category": "تركيز",
+    "challenge": "رتّب الشهور: أكتوبر، فبراير، يونيو، أبريل، أغسطس"
+  },
+  {
+    "id": "speed-tea-tray-things",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ حاجات بتتحط على صينية الشاي"
+  },
+  {
+    "id": "speed-egyptian-roof",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "سمّي ٣ حاجات بنشوفها على سطح بيت مصري"
+  },
+  {
+    "id": "speed-prep-for-winter",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ حاجات بنجهزها في البيت قبل الشتا"
+  },
+  {
+    "id": "speed-visit-elders",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ حاجات بنعملها لما نزور قرايبنا الكبار"
+  },
+  {
+    "id": "speed-family-evening",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "سمّي ٣ حاجات بنعملها في سهرة عائلية في البيت"
+  },
+  {
+    "id": "speed-baladi-oven-front",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "قول ٣ حاجات بنشوفها قدام فرن بلدي"
+  },
+  {
+    "id": "speed-cold-home-wear",
+    "level": 1,
+    "category": "حياتنا",
+    "challenge": "هات ٣ حاجات بنلبسها في البيت في عز البرد"
+  },
+  {
+    "id": "speed-balcony-sights",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات بنشوفها في بلكونة بيت مصري"
+  },
+  {
+    "id": "speed-old-home-no-power",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "هات ٤ حاجات كانت بتتعمل في البيت من غير كهربا"
+  },
+  {
+    "id": "speed-neighbors-customs",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "قول ٤ حاجات حلوة بنعملها مع جيراننا"
+  },
+  {
+    "id": "speed-tablia-things",
+    "level": 2,
+    "category": "حياتنا",
+    "challenge": "سمّي ٤ حاجات بتتحط على الطبلية وقت الأكل"
+  },
+  {
+    "id": "speed-day-off-sequence",
+    "level": 3,
+    "category": "حياتنا",
+    "challenge": "سمّي ٥ حاجات بنعملها في يوم إجازة من الصبح لليل"
+  },
+  {
+    "id": "speed-old-alley-sights",
+    "level": 3,
+    "category": "حياتنا",
+    "challenge": "قول ٥ حاجات بنشوفها في حارة مصرية قديمة"
+  },
+  {
+    "id": "speed-hot-weather-words",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ كلمات مصرية بنوصف بيها الجو الحر"
+  },
+  {
+    "id": "speed-winter-rain-words",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "سمّي ٣ كلمات ليها علاقة بالشتا والمطر"
+  },
+  {
+    "id": "speed-haa-home-words",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ كلمات بتبدأ بحرف الحا وكلها من البيت"
+  },
+  {
+    "id": "speed-family-nicknames",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ كلمات مصرية بننده بيها على قرايبنا"
+  },
+  {
+    "id": "speed-day-parts-words",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "سمّي ٣ كلمات عن أجزاء اليوم"
+  },
+  {
+    "id": "speed-tea-order-words",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "قول ٣ كلمات بنقولها واحنا بنطلب الشاي"
+  },
+  {
+    "id": "speed-nile-water-words",
+    "level": 1,
+    "category": "كلمات",
+    "challenge": "هات ٣ كلمات ليها علاقة بالنيل والمية"
+  },
+  {
+    "id": "speed-hurry-words",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ كلمات مصرية معناها بسرعة أو على طول"
+  },
+  {
+    "id": "speed-old-home-tools",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "سمّي ٤ كلمات قديمة لأدوات في البيت المصري"
+  },
+  {
+    "id": "speed-haa-food-words",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ كلمات بتبدأ بحرف الحا وكلها عن الأكل"
+  },
+  {
+    "id": "speed-dal-home-words",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "هات ٤ كلمات بتبدأ بحرف الدال وكلها من البيت"
+  },
+  {
+    "id": "speed-rhyme-tablia",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ كلمات بتقفي مع كلمة «طبلية»"
+  },
+  {
+    "id": "speed-short-time-words",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "سمّي ٤ كلمات معناها وقت قصير أوي"
+  },
+  {
+    "id": "speed-seasons-no-names",
+    "level": 2,
+    "category": "كلمات",
+    "challenge": "قول ٤ كلمات عن الفصول من غير ما تقول أساميهم"
+  },
+  {
+    "id": "speed-two-meaning-words",
+    "level": 3,
+    "category": "كلمات",
+    "challenge": "قول ٥ كلمات ليها معنيين مختلفين"
+  },
+  {
+    "id": "speed-time-without-hour",
+    "level": 3,
+    "category": "كلمات",
+    "challenge": "هات ٥ كلمات عن الوقت من غير ما تقول «ساعة»"
+  }
+]

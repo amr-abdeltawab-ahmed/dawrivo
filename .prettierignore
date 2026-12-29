@@ -1,0 +1,9 @@
+pnpm-lock.yaml
+dist/
+docs/
+README.md
+# The design prototype
+/*.html
+/design/
+!/index.html
+/new-data/

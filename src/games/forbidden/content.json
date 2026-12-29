@@ -1,0 +1,4888 @@
+[
+  {
+    "id": "forbidden-koshary",
+    "level": 1,
+    "category": "أكل",
+    "word": "كشري",
+    "banned": ["عدس", "رز", "صلصة", "مكرونة"]
+  },
+  {
+    "id": "forbidden-sham-el-nessim",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "شم النسيم",
+    "banned": ["فسيخ", "بيض", "ربيع", "جنينة"]
+  },
+  {
+    "id": "forbidden-mesaharaty",
+    "level": 3,
+    "category": "ناس",
+    "word": "مسحراتي",
+    "banned": ["رمضان", "طبلة", "ليل", "يصحّي"]
+  },
+  {
+    "id": "forbidden-tuktuk",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "توك توك",
+    "banned": ["عجل", "مشوار", "شارع", "سواق"]
+  },
+  {
+    "id": "forbidden-wedding",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "فرح",
+    "banned": ["عروسة", "عريس", "زفة", "كوشة"]
+  },
+  {
+    "id": "forbidden-north-coast",
+    "level": 1,
+    "category": "أماكن",
+    "word": "الساحل",
+    "banned": ["بحر", "صيف", "شاليه", "مصيف"]
+  },
+  {
+    "id": "forbidden-ahwa",
+    "level": 2,
+    "category": "أماكن",
+    "word": "قهوة بلدي",
+    "banned": ["شاي", "طاولة", "كراسي", "ماتش"]
+  },
+  {
+    "id": "forbidden-exam",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "امتحان",
+    "banned": ["مدرسة", "ورقة", "أسئلة", "نجاح"]
+  },
+  {
+    "id": "forbidden-traffic",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "زحمة",
+    "banned": ["عربيات", "شارع", "كوبري", "متأخر"]
+  },
+  {
+    "id": "forbidden-eidiya",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "عيدية",
+    "banned": ["خالو", "فلوس", "أطفال", "جديدة"]
+  },
+  {
+    "id": "forbidden-doorman",
+    "level": 2,
+    "category": "ناس",
+    "word": "بوّاب",
+    "banned": ["عمارة", "سلّم", "حراسة", "مفتاح"]
+  },
+  {
+    "id": "forbidden-remote",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "ريموت",
+    "banned": ["تلفزيون", "قناة", "زرار", "بطارية"]
+  },
+  {
+    "id": "forbidden-molokhia",
+    "level": 1,
+    "category": "أكل",
+    "word": "ملوخية",
+    "banned": ["خضرا", "تقلية", "أرانب", "طشة"]
+  },
+  {
+    "id": "forbidden-ful",
+    "level": 1,
+    "category": "أكل",
+    "word": "فول",
+    "banned": ["فطار", "مدمس", "عيش", "عربية"]
+  },
+  {
+    "id": "forbidden-fattah",
+    "level": 3,
+    "category": "أكل",
+    "word": "فتّة",
+    "banned": ["رز", "عيش", "لحمة", "العيد"]
+  },
+  {
+    "id": "forbidden-basbousa",
+    "level": 1,
+    "category": "أكل",
+    "word": "بسبوسة",
+    "banned": ["حلو", "سميد", "شربات", "صينية"]
+  },
+  {
+    "id": "forbidden-mahshi",
+    "level": 1,
+    "category": "أكل",
+    "word": "محشي",
+    "banned": ["ورق عنب", "كرنب", "رز", "حلة"]
+  },
+  {
+    "id": "forbidden-konafa",
+    "level": 2,
+    "category": "أكل",
+    "word": "كنافة",
+    "banned": ["قطايف", "رمضان", "سمنة", "مكسرات"]
+  },
+  {
+    "id": "forbidden-mango",
+    "level": 1,
+    "category": "أكل",
+    "word": "مانجة",
+    "banned": ["فاكهة", "صيف", "عصير", "صفرا"]
+  },
+  {
+    "id": "forbidden-feseekh",
+    "level": 3,
+    "category": "أكل",
+    "word": "فسيخ",
+    "banned": ["سمك", "ريحة", "ملح", "رنجة"]
+  },
+  {
+    "id": "forbidden-ramadan",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "رمضان",
+    "banned": ["صيام", "فطار", "فانوس", "هلال"]
+  },
+  {
+    "id": "forbidden-sebou",
+    "level": 3,
+    "category": "مناسبات",
+    "word": "سبوع",
+    "banned": ["مولود", "هون", "غربال", "ملح"]
+  },
+  {
+    "id": "forbidden-birthday",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "عيد ميلاد",
+    "banned": ["تورتة", "شمع", "هدية", "سنة"]
+  },
+  {
+    "id": "forbidden-graduation",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "تخرّج",
+    "banned": ["جامعة", "شهادة", "كلية", "قبعة"]
+  },
+  {
+    "id": "forbidden-moulid",
+    "level": 3,
+    "category": "مناسبات",
+    "word": "مولد",
+    "banned": ["حلاوة", "زحمة", "مراجيح", "عروسة"]
+  },
+  {
+    "id": "forbidden-school-start",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "أول يوم دراسة",
+    "banned": ["أجازة", "شنطة", "فصل", "أصحاب"]
+  },
+  {
+    "id": "forbidden-engagement",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "خطوبة",
+    "banned": ["دبلة", "شبكة", "عريس", "جواز"]
+  },
+  {
+    "id": "forbidden-grandma",
+    "level": 1,
+    "category": "ناس",
+    "word": "تيتة",
+    "banned": ["جدة", "ماما", "حواديت", "طبيخ"]
+  },
+  {
+    "id": "forbidden-teacher",
+    "level": 1,
+    "category": "ناس",
+    "word": "مدرّس",
+    "banned": ["شرح", "فصل", "طلبة", "سبورة"]
+  },
+  {
+    "id": "forbidden-barber",
+    "level": 1,
+    "category": "ناس",
+    "word": "حلاق",
+    "banned": ["شعر", "مقص", "دقن", "كرسي"]
+  },
+  {
+    "id": "forbidden-postman",
+    "level": 3,
+    "category": "ناس",
+    "word": "ساعي البريد",
+    "banned": ["جواب", "رسايل", "عجلة", "طابع"]
+  },
+  {
+    "id": "forbidden-baker",
+    "level": 2,
+    "category": "ناس",
+    "word": "فرّان",
+    "banned": ["عيش", "دقيق", "طابونة", "عجين"]
+  },
+  {
+    "id": "forbidden-doctor",
+    "level": 1,
+    "category": "ناس",
+    "word": "دكتور",
+    "banned": ["عيادة", "مستشفى", "كشف", "سماعة"]
+  },
+  {
+    "id": "forbidden-pilot",
+    "level": 2,
+    "category": "ناس",
+    "word": "طيّار",
+    "banned": ["سفر", "سما", "كابتن", "رحلة"]
+  },
+  {
+    "id": "forbidden-carpenter",
+    "level": 2,
+    "category": "ناس",
+    "word": "نجّار",
+    "banned": ["خشب", "مسمار", "شاكوش", "موبيليا"]
+  },
+  {
+    "id": "forbidden-photographer",
+    "level": 3,
+    "category": "ناس",
+    "word": "مصوّراتي",
+    "banned": ["كاميرا", "فرح", "ابتسامة", "استوديو"]
+  },
+  {
+    "id": "forbidden-fridge",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "تلاجة",
+    "banned": ["برد", "أكل", "فريزر", "مطبخ"]
+  },
+  {
+    "id": "forbidden-washing",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "غسالة",
+    "banned": ["هدوم", "صابون", "مية", "نشر"]
+  },
+  {
+    "id": "forbidden-mobile",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "موبايل",
+    "banned": ["تليفون", "شاشة", "شاحن", "مكالمة"]
+  },
+  {
+    "id": "forbidden-balcony",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "بلكونة",
+    "banned": ["شباك", "غسيل", "شارع", "دور"]
+  },
+  {
+    "id": "forbidden-elevator",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "أسانسير",
+    "banned": ["سلم", "دور", "زرار", "باب"]
+  },
+  {
+    "id": "forbidden-umbrella",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "شمسية",
+    "banned": ["مطر", "صيف", "إيد", "ضل"]
+  },
+  {
+    "id": "forbidden-glasses",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "نضارة",
+    "banned": ["عين", "قراية", "إزاز", "شمس"]
+  },
+  {
+    "id": "forbidden-alarm",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "منبّه",
+    "banned": ["صحيان", "صبح", "ساعة", "رنة"]
+  },
+  {
+    "id": "forbidden-pillow",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "مخدة",
+    "banned": ["نوم", "راس", "سرير", "ريش"]
+  },
+  {
+    "id": "forbidden-lemonade",
+    "level": 1,
+    "category": "أكل",
+    "word": "ليمونادة",
+    "banned": ["عصير", "سكر", "ساقعة", "صيف"]
+  },
+  {
+    "id": "forbidden-pyramids",
+    "level": 1,
+    "category": "أماكن",
+    "word": "الأهرامات",
+    "banned": ["فرعون", "جيزة", "خوفو", "أبو الهول"]
+  },
+  {
+    "id": "forbidden-corniche",
+    "level": 1,
+    "category": "أماكن",
+    "word": "الكورنيش",
+    "banned": ["نيل", "بحر", "تمشية", "درة"]
+  },
+  {
+    "id": "forbidden-library",
+    "level": 3,
+    "category": "أماكن",
+    "word": "المكتبة",
+    "banned": ["رفوف", "قراية", "هدوء", "استعارة"]
+  },
+  {
+    "id": "forbidden-zoo",
+    "level": 1,
+    "category": "أماكن",
+    "word": "جنينة الحيوانات",
+    "banned": ["أسد", "قرد", "قفص", "فسحة"]
+  },
+  {
+    "id": "forbidden-souq",
+    "level": 2,
+    "category": "أماكن",
+    "word": "السوق",
+    "banned": ["خضار", "بياع", "شرا", "فصال"]
+  },
+  {
+    "id": "forbidden-metro",
+    "level": 1,
+    "category": "أماكن",
+    "word": "المترو",
+    "banned": ["محطة", "تذكرة", "قطر", "نفق"]
+  },
+  {
+    "id": "forbidden-airport",
+    "level": 2,
+    "category": "أماكن",
+    "word": "المطار",
+    "banned": ["رحلة", "سفر", "شنطة", "جواز"]
+  },
+  {
+    "id": "forbidden-beach",
+    "level": 1,
+    "category": "أماكن",
+    "word": "الشط",
+    "banned": ["رملة", "موج", "عوم", "شمسية"]
+  },
+  {
+    "id": "forbidden-cinema",
+    "level": 1,
+    "category": "أماكن",
+    "word": "السينما",
+    "banned": ["فيلم", "تذكرة", "فشار", "شاشة"]
+  },
+  {
+    "id": "forbidden-village",
+    "level": 2,
+    "category": "أماكن",
+    "word": "الريف",
+    "banned": ["فلاح", "غيط", "زرع", "بلد"]
+  },
+  {
+    "id": "forbidden-farm",
+    "level": 2,
+    "category": "أماكن",
+    "word": "مزرعة",
+    "banned": ["حيوانات", "غيط", "فلاح", "بقرة"]
+  },
+  {
+    "id": "forbidden-museum",
+    "level": 2,
+    "category": "أماكن",
+    "word": "المتحف",
+    "banned": ["آثار", "تماثيل", "تذكرة", "فرجة"]
+  },
+  {
+    "id": "forbidden-tinsmith",
+    "level": 3,
+    "category": "ناس",
+    "word": "سمكري",
+    "banned": ["صاج", "لحام", "عربية", "خبط"]
+  },
+  {
+    "id": "forbidden-picnic",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "رحلة",
+    "banned": ["سفر", "أتوبيس", "أكل", "فسحة"]
+  },
+  {
+    "id": "forbidden-fan",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "مروحة",
+    "banned": ["هوا", "حر", "سقف", "ريش"]
+  },
+  {
+    "id": "forbidden-rice-vermicelli",
+    "level": 1,
+    "category": "أكل",
+    "word": "رز بشعيرية",
+    "banned": ["سمنة", "حلة", "أبيض", "فراخ"]
+  },
+  {
+    "id": "forbidden-pasta",
+    "level": 1,
+    "category": "أكل",
+    "word": "مكرونة",
+    "banned": ["صلصة", "طماطم", "سلق", "جبنة"]
+  },
+  {
+    "id": "forbidden-fried-eggs",
+    "level": 1,
+    "category": "أكل",
+    "word": "بيض مقلي",
+    "banned": ["طاسة", "سمنة", "فطار", "صفار"]
+  },
+  {
+    "id": "forbidden-cottage-cheese",
+    "level": 1,
+    "category": "أكل",
+    "word": "جبنة قريش",
+    "banned": ["لبن", "أبيض", "فلاحي", "دايت"]
+  },
+  {
+    "id": "forbidden-baladi-salad",
+    "level": 1,
+    "category": "أكل",
+    "word": "سلطة بلدي",
+    "banned": ["طماطم", "خيار", "بصل", "ليمون"]
+  },
+  {
+    "id": "forbidden-lentil-soup",
+    "level": 1,
+    "category": "أكل",
+    "word": "شوربة عدس",
+    "banned": ["أصفر", "شتا", "ليمون", "بصل"]
+  },
+  {
+    "id": "forbidden-fried-chicken",
+    "level": 1,
+    "category": "أكل",
+    "word": "فراخ محمرة",
+    "banned": ["سمنة", "حلة", "جلد", "رز"]
+  },
+  {
+    "id": "forbidden-mashed-potato",
+    "level": 1,
+    "category": "أكل",
+    "word": "بطاطس مهروسة",
+    "banned": ["زبدة", "لبن", "ملح", "طرية"]
+  },
+  {
+    "id": "forbidden-okra",
+    "level": 2,
+    "category": "أكل",
+    "word": "بامية",
+    "banned": ["طماطم", "توم", "لحمة", "رز"]
+  },
+  {
+    "id": "forbidden-mesaqaa",
+    "level": 2,
+    "category": "أكل",
+    "word": "مسقعة",
+    "banned": ["بتنجان", "صلصة", "لحمة", "فرن"]
+  },
+  {
+    "id": "forbidden-zucchini-bash",
+    "level": 2,
+    "category": "أكل",
+    "word": "كوسة بالبشاميل",
+    "banned": ["فرن", "لحمة", "لبن", "صينية"]
+  },
+  {
+    "id": "forbidden-meat-onion",
+    "level": 2,
+    "category": "أكل",
+    "word": "لحمة بالبصل",
+    "banned": ["طاجن", "فرن", "عيش", "سمنة"]
+  },
+  {
+    "id": "forbidden-egga",
+    "level": 2,
+    "category": "أكل",
+    "word": "عجة",
+    "banned": ["بيض", "بقدونس", "طاسة", "بصل"]
+  },
+  {
+    "id": "forbidden-besara",
+    "level": 2,
+    "category": "أكل",
+    "word": "بصارة",
+    "banned": ["مدشوش", "بصل", "توم", "خضرا"]
+  },
+  {
+    "id": "forbidden-veggie-soup",
+    "level": 2,
+    "category": "أكل",
+    "word": "شوربة خضار",
+    "banned": ["جزر", "كوسة", "بطاطس", "فراخ"]
+  },
+  {
+    "id": "forbidden-weika",
+    "level": 3,
+    "category": "أكل",
+    "word": "ويكا",
+    "banned": ["بامية", "صعيدي", "توم", "شوربة"]
+  },
+  {
+    "id": "forbidden-kishk",
+    "level": 3,
+    "category": "أكل",
+    "word": "كشك",
+    "banned": ["لبن", "رز", "بصل", "فراخ"]
+  },
+  {
+    "id": "forbidden-shamsi-bread",
+    "level": 3,
+    "category": "أكل",
+    "word": "عيش شمسي",
+    "banned": ["صعيدي", "دقيق", "فرن", "تخمير"]
+  },
+  {
+    "id": "forbidden-freekeh",
+    "level": 3,
+    "category": "أكل",
+    "word": "فريك",
+    "banned": ["قمح", "أخضر", "حمام", "شوربة"]
+  },
+  {
+    "id": "forbidden-azouma",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "عزومة",
+    "banned": ["ضيوف", "أكل", "سفرة", "دعوة"]
+  },
+  {
+    "id": "forbidden-home-visit",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "زيارة",
+    "banned": ["ضيوف", "شاي", "قعدة", "سلام"]
+  },
+  {
+    "id": "forbidden-friends-gather",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "لمة الصحاب",
+    "banned": ["ضحك", "أكل", "قعدة", "ذكريات"]
+  },
+  {
+    "id": "forbidden-thursday-night",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "ليلة الخميس",
+    "banned": ["فيلم", "فشار", "سهر", "إجازة"]
+  },
+  {
+    "id": "forbidden-friday",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "يوم الجمعة",
+    "banned": ["إجازة", "غدا", "عيلة", "راحة"]
+  },
+  {
+    "id": "forbidden-mobaraka",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "مباركة",
+    "banned": ["زيارة", "هدية", "فرحة", "ضيوف"]
+  },
+  {
+    "id": "forbidden-new-home",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "بيت جديد",
+    "banned": ["عفش", "نقل", "مفتاح", "دهان"]
+  },
+  {
+    "id": "forbidden-farewell",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "توديع مسافر",
+    "banned": ["شنطة", "حضن", "دموع", "محطة"]
+  },
+  {
+    "id": "forbidden-moving-day",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "العِزال",
+    "banned": ["عفش", "كراتين", "عربية", "نقل"]
+  },
+  {
+    "id": "forbidden-eid-cleaning",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "تنضيفة العيد",
+    "banned": ["مية", "صابون", "ستاير", "سجاد"]
+  },
+  {
+    "id": "forbidden-mawsem",
+    "level": 3,
+    "category": "مناسبات",
+    "word": "موسم",
+    "banned": ["هدايا", "عروسة", "أهل", "زيارة"]
+  },
+  {
+    "id": "forbidden-gabr-khater",
+    "level": 3,
+    "category": "مناسبات",
+    "word": "جبر خاطر",
+    "banned": ["كلمة", "طيبة", "زيارة", "مواساة"]
+  },
+  {
+    "id": "forbidden-mama",
+    "level": 1,
+    "category": "ناس",
+    "word": "ماما",
+    "banned": ["حضن", "أكل", "حنان", "بيت"]
+  },
+  {
+    "id": "forbidden-baba",
+    "level": 1,
+    "category": "ناس",
+    "word": "بابا",
+    "banned": ["شغل", "مصروف", "حضن", "بيت"]
+  },
+  {
+    "id": "forbidden-big-brother",
+    "level": 1,
+    "category": "ناس",
+    "word": "الأخ الكبير",
+    "banned": ["سند", "قدوة", "حماية", "نصيحة"]
+  },
+  {
+    "id": "forbidden-little-sister",
+    "level": 1,
+    "category": "ناس",
+    "word": "الأخت الصغيرة",
+    "banned": ["دلع", "لعب", "شعر", "ضحك"]
+  },
+  {
+    "id": "forbidden-paternal-aunt",
+    "level": 1,
+    "category": "ناس",
+    "word": "عمتي",
+    "banned": ["بابا", "أخت", "قرايب", "زيارة"]
+  },
+  {
+    "id": "forbidden-our-neighbor",
+    "level": 1,
+    "category": "ناس",
+    "word": "جارنا",
+    "banned": ["قصاد", "شقة", "عمارة", "سلم"]
+  },
+  {
+    "id": "forbidden-cousin",
+    "level": 1,
+    "category": "ناس",
+    "word": "ابن خالتي",
+    "banned": ["ماما", "أخت", "قرايب", "عيلة"]
+  },
+  {
+    "id": "forbidden-landlord",
+    "level": 1,
+    "category": "ناس",
+    "word": "صاحب البيت",
+    "banned": ["إيجار", "شقة", "مفتاح", "عقد"]
+  },
+  {
+    "id": "forbidden-mother-in-law",
+    "level": 2,
+    "category": "ناس",
+    "word": "حماتي",
+    "banned": ["جوزي", "مراتي", "أم", "زيارة"]
+  },
+  {
+    "id": "forbidden-homemaker",
+    "level": 2,
+    "category": "ناس",
+    "word": "ست البيت",
+    "banned": ["طبخ", "تنضيف", "عيال", "تدبير"]
+  },
+  {
+    "id": "forbidden-the-kids",
+    "level": 2,
+    "category": "ناس",
+    "word": "العيال",
+    "banned": ["لعب", "دوشة", "صغيرين", "ضحك"]
+  },
+  {
+    "id": "forbidden-surprise-guest",
+    "level": 2,
+    "category": "ناس",
+    "word": "ضيف مفاجئ",
+    "banned": ["جرس", "باب", "شاي", "ترحيب"]
+  },
+  {
+    "id": "forbidden-house-cleaner",
+    "level": 2,
+    "category": "ناس",
+    "word": "عاملة النضافة",
+    "banned": ["مسح", "مية", "مقشة", "بيت"]
+  },
+  {
+    "id": "forbidden-sister-in-law",
+    "level": 2,
+    "category": "ناس",
+    "word": "مرات أخويا",
+    "banned": ["عروسة", "عيلة", "جواز", "زيارة"]
+  },
+  {
+    "id": "forbidden-family-elder",
+    "level": 3,
+    "category": "ناس",
+    "word": "كبير العيلة",
+    "banned": ["رأي", "حكمة", "لمة", "احترام"]
+  },
+  {
+    "id": "forbidden-kitchen",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "مطبخ",
+    "banned": ["بوتاجاز", "حوض", "أكل", "حلة"]
+  },
+  {
+    "id": "forbidden-bedroom",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "أوضة النوم",
+    "banned": ["سرير", "دولاب", "مخدة", "هدوء"]
+  },
+  {
+    "id": "forbidden-bathroom",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "حمّام",
+    "banned": ["دش", "حوض", "مراية", "مية"]
+  },
+  {
+    "id": "forbidden-dining-table",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "سفرة",
+    "banned": ["أكل", "كراسي", "ترابيزة", "ضيوف"]
+  },
+  {
+    "id": "forbidden-sofa",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "كنبة",
+    "banned": ["قعدة", "صالون", "مخدات", "راحة"]
+  },
+  {
+    "id": "forbidden-bed",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "سرير",
+    "banned": ["نوم", "مرتبة", "ملاية", "بطانية"]
+  },
+  {
+    "id": "forbidden-wardrobe",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "دولاب",
+    "banned": ["هدوم", "شماعة", "أدراج", "خشب"]
+  },
+  {
+    "id": "forbidden-stove",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "بوتاجاز",
+    "banned": ["نار", "عيون", "فرن", "طبخ"]
+  },
+  {
+    "id": "forbidden-salon-room",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "صالون",
+    "banned": ["ضيوف", "كنب", "قعدة", "استقبال"]
+  },
+  {
+    "id": "forbidden-kids-room",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "أوضة العيال",
+    "banned": ["لعب", "سراير", "مكتب", "ألوان"]
+  },
+  {
+    "id": "forbidden-sink",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "حوض",
+    "banned": ["مية", "حنفية", "غسيل", "صابون"]
+  },
+  {
+    "id": "forbidden-faucet",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "حنفية",
+    "banned": ["مية", "حوض", "تنقيط", "محبس"]
+  },
+  {
+    "id": "forbidden-curtain",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "ستارة",
+    "banned": ["شباك", "قماش", "نور", "خصوصية"]
+  },
+  {
+    "id": "forbidden-carpet",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "سجادة",
+    "banned": ["أرض", "صوف", "نقشة", "صالون"]
+  },
+  {
+    "id": "forbidden-chandelier",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "نجفة",
+    "banned": ["نور", "سقف", "كريستال", "لمبات"]
+  },
+  {
+    "id": "forbidden-mirror",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "مراية",
+    "banned": ["وش", "انعكاس", "حمام", "تسريحة"]
+  },
+  {
+    "id": "forbidden-china-cabinet",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "نيش",
+    "banned": ["كاسات", "صيني", "ضيوف", "إزاز"]
+  },
+  {
+    "id": "forbidden-tablia",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "طبلية",
+    "banned": ["أكل", "خشب", "قعدة", "أرض"]
+  },
+  {
+    "id": "forbidden-kalman-jug",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "كولمان",
+    "banned": ["مية", "ساقعة", "حنفية", "بلاستيك"]
+  },
+  {
+    "id": "forbidden-drying-rack",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "منشر",
+    "banned": ["غسيل", "هدوم", "بلكونة", "شمس"]
+  },
+  {
+    "id": "forbidden-pharmacy",
+    "level": 1,
+    "category": "أماكن",
+    "word": "صيدلية",
+    "banned": ["دوا", "روشتة", "علاج", "دكتور"]
+  },
+  {
+    "id": "forbidden-gas-station",
+    "level": 1,
+    "category": "أماكن",
+    "word": "محطة البنزين",
+    "banned": ["عربية", "تفويل", "وقود", "طريق"]
+  },
+  {
+    "id": "forbidden-laundry-shop",
+    "level": 1,
+    "category": "أماكن",
+    "word": "مغسلة",
+    "banned": ["هدوم", "صابون", "مكوة", "تنضيف"]
+  },
+  {
+    "id": "forbidden-our-street",
+    "level": 1,
+    "category": "أماكن",
+    "word": "شارعنا",
+    "banned": ["بيوت", "جيران", "رصيف", "عربيات"]
+  },
+  {
+    "id": "forbidden-rooftop",
+    "level": 1,
+    "category": "أماكن",
+    "word": "سطح البيت",
+    "banned": ["هوا", "غسيل", "قعدة", "سما"]
+  },
+  {
+    "id": "forbidden-street-corner",
+    "level": 2,
+    "category": "أماكن",
+    "word": "ناصية",
+    "banned": ["شارع", "ركن", "محل", "تقاطع"]
+  },
+  {
+    "id": "forbidden-our-alley",
+    "level": 2,
+    "category": "أماكن",
+    "word": "حارتنا",
+    "banned": ["ضيقة", "بيوت", "جيران", "لعب"]
+  },
+  {
+    "id": "forbidden-building-entry",
+    "level": 2,
+    "category": "أماكن",
+    "word": "مدخل العمارة",
+    "banned": ["باب", "سلم", "بواب", "نور"]
+  },
+  {
+    "id": "forbidden-butcher",
+    "level": 2,
+    "category": "أماكن",
+    "word": "محل الجزارة",
+    "banned": ["لحمة", "سكينة", "ميزان", "تلاجة"]
+  },
+  {
+    "id": "forbidden-repair-shop",
+    "level": 2,
+    "category": "أماكن",
+    "word": "ورشة تصليح",
+    "banned": ["عدة", "صنايعي", "عربية", "مفك"]
+  },
+  {
+    "id": "forbidden-toy-shop",
+    "level": 2,
+    "category": "أماكن",
+    "word": "محل اللعب",
+    "banned": ["عيال", "هدية", "عرايس", "دباديب"]
+  },
+  {
+    "id": "forbidden-light-well",
+    "level": 3,
+    "category": "أماكن",
+    "word": "منور",
+    "banned": ["هوا", "شباك", "مطبخ", "حمام"]
+  },
+  {
+    "id": "forbidden-basement",
+    "level": 3,
+    "category": "أماكن",
+    "word": "بدروم",
+    "banned": ["تخزين", "ضلمة", "سلم", "كراكيب"]
+  },
+  {
+    "id": "forbidden-taameya",
+    "level": 1,
+    "category": "أكل",
+    "word": "طعمية",
+    "banned": ["فول", "فطار", "مقلية", "سندويتش"]
+  },
+  {
+    "id": "forbidden-shawarma",
+    "level": 1,
+    "category": "أكل",
+    "word": "شاورما",
+    "banned": ["فراخ", "لحمة", "تومية", "سيخ"]
+  },
+  {
+    "id": "forbidden-sugarcane-juice",
+    "level": 1,
+    "category": "أكل",
+    "word": "عصير قصب",
+    "banned": ["حلو", "أخضر", "مكنة", "كوباية"]
+  },
+  {
+    "id": "forbidden-popcorn",
+    "level": 1,
+    "category": "أكل",
+    "word": "فشار",
+    "banned": ["درة", "سينما", "ملح", "بيفرقع"]
+  },
+  {
+    "id": "forbidden-lupini",
+    "level": 1,
+    "category": "أكل",
+    "word": "ترمس",
+    "banned": ["مالح", "ليمون", "شطة", "كيس"]
+  },
+  {
+    "id": "forbidden-liver-sandwich",
+    "level": 1,
+    "category": "أكل",
+    "word": "سندويتش كبدة",
+    "banned": ["إسكندراني", "عيش", "فلفل", "عربية"]
+  },
+  {
+    "id": "forbidden-french-fries",
+    "level": 1,
+    "category": "أكل",
+    "word": "بطاطس محمرة",
+    "banned": ["مقلية", "كاتشب", "ملح", "صوابع"]
+  },
+  {
+    "id": "forbidden-hawawshi",
+    "level": 1,
+    "category": "أكل",
+    "word": "حواوشي",
+    "banned": ["لحمة", "عيش", "فرن", "بلدي"]
+  },
+  {
+    "id": "forbidden-kebab",
+    "level": 2,
+    "category": "أكل",
+    "word": "كباب",
+    "banned": ["مشوي", "فحم", "لحمة", "سيخ"]
+  },
+  {
+    "id": "forbidden-kofta",
+    "level": 2,
+    "category": "أكل",
+    "word": "كفتة",
+    "banned": ["لحمة", "مشوية", "سيخ", "طحينة"]
+  },
+  {
+    "id": "forbidden-sausage",
+    "level": 2,
+    "category": "أكل",
+    "word": "سجق",
+    "banned": ["لحمة", "عيش", "فلفل", "بلدي"]
+  },
+  {
+    "id": "forbidden-hummus-sham",
+    "level": 2,
+    "category": "أكل",
+    "word": "حمص الشام",
+    "banned": ["سخن", "ليمون", "شطة", "كوباية"]
+  },
+  {
+    "id": "forbidden-beleila",
+    "level": 2,
+    "category": "أكل",
+    "word": "بليلة",
+    "banned": ["قمح", "لبن", "سخن", "سكر"]
+  },
+  {
+    "id": "forbidden-sahlab",
+    "level": 2,
+    "category": "أكل",
+    "word": "سحلب",
+    "banned": ["لبن", "سخن", "قرفة", "مكسرات"]
+  },
+  {
+    "id": "forbidden-carob-drink",
+    "level": 2,
+    "category": "أكل",
+    "word": "خروب",
+    "banned": ["عصير", "ساقع", "رمضان", "بني"]
+  },
+  {
+    "id": "forbidden-hibiscus",
+    "level": 2,
+    "category": "أكل",
+    "word": "كركديه",
+    "banned": ["أحمر", "ساقع", "سخن", "عصير"]
+  },
+  {
+    "id": "forbidden-tamarind",
+    "level": 3,
+    "category": "أكل",
+    "word": "تمر هندي",
+    "banned": ["رمضان", "ساقع", "بني", "حامض"]
+  },
+  {
+    "id": "forbidden-doum",
+    "level": 3,
+    "category": "أكل",
+    "word": "دوم",
+    "banned": ["عصير", "ناشف", "صعيد", "بني"]
+  },
+  {
+    "id": "forbidden-sobia",
+    "level": 3,
+    "category": "أكل",
+    "word": "سوبيا",
+    "banned": ["أبيض", "لبن", "رمضان", "ساقع"]
+  },
+  {
+    "id": "forbidden-licorice",
+    "level": 3,
+    "category": "أكل",
+    "word": "عرقسوس",
+    "banned": ["رمضان", "أسود", "ساقع", "رغوة"]
+  },
+  {
+    "id": "forbidden-football-match",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "ماتش",
+    "banned": ["كورة", "استاد", "جمهور", "جون"]
+  },
+  {
+    "id": "forbidden-outing",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "فسحة",
+    "banned": ["خروجة", "صحاب", "جنينة", "بره"]
+  },
+  {
+    "id": "forbidden-concert",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "حفلة",
+    "banned": ["غنا", "مسرح", "تذاكر", "جمهور"]
+  },
+  {
+    "id": "forbidden-book-fair",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "معرض الكتاب",
+    "banned": ["قراية", "زحمة", "روايات", "شرا"]
+  },
+  {
+    "id": "forbidden-circus",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "سيرك",
+    "banned": ["مهرج", "بهلوان", "خيمة", "حيوانات"]
+  },
+  {
+    "id": "forbidden-funfair",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "ملاهي",
+    "banned": ["مراجيح", "لعب", "زحليقة", "عيد"]
+  },
+  {
+    "id": "forbidden-eid-fitr",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "عيد الفطر",
+    "banned": ["كحك", "إجازة", "زيارات", "لبس جديد"]
+  },
+  {
+    "id": "forbidden-new-year",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "راس السنة",
+    "banned": ["شجرة", "هدايا", "ديسمبر", "احتفال"]
+  },
+  {
+    "id": "forbidden-carnival",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "كرنفال",
+    "banned": ["موكب", "ألوان", "شارع", "لبس تنكري"]
+  },
+  {
+    "id": "forbidden-festival",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "مهرجان",
+    "banned": ["سينما", "أفلام", "نجوم", "سجادة"]
+  },
+  {
+    "id": "forbidden-opera",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "أوبرا",
+    "banned": ["غنا", "مسرح", "كلاسيك", "أوركسترا"]
+  },
+  {
+    "id": "forbidden-bazaar",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "بازار",
+    "banned": ["شرا", "هدايا", "سوق", "حرف يدوية"]
+  },
+  {
+    "id": "forbidden-marathon",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "ماراثون",
+    "banned": ["جري", "سباق", "شارع", "ميدالية"]
+  },
+  {
+    "id": "forbidden-mothers-day",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "عيد الأم",
+    "banned": ["هدية", "ورد", "ماما", "مارس"]
+  },
+  {
+    "id": "forbidden-shop-opening",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "افتتاح محل",
+    "banned": ["قص شريط", "زباين", "عروض", "جديد"]
+  },
+  {
+    "id": "forbidden-zaffa",
+    "level": 3,
+    "category": "مناسبات",
+    "word": "زفة",
+    "banned": ["عريس", "عروسة", "طبل", "شارع"]
+  },
+  {
+    "id": "forbidden-henna-night",
+    "level": 3,
+    "category": "مناسبات",
+    "word": "ليلة الحنة",
+    "banned": ["عروسة", "رقص", "أغاني", "فرح"]
+  },
+  {
+    "id": "forbidden-valet",
+    "level": 1,
+    "category": "ناس",
+    "word": "سايس",
+    "banned": ["ركنة", "عربية", "شارع", "مفتاح"]
+  },
+  {
+    "id": "forbidden-waiter",
+    "level": 1,
+    "category": "ناس",
+    "word": "جرسون",
+    "banned": ["قهوة", "صينية", "طلبات", "كافيه"]
+  },
+  {
+    "id": "forbidden-conductor",
+    "level": 1,
+    "category": "ناس",
+    "word": "كمسري",
+    "banned": ["تذكرة", "أتوبيس", "ركاب", "محطة"]
+  },
+  {
+    "id": "forbidden-street-sweeper",
+    "level": 1,
+    "category": "ناس",
+    "word": "كنّاس",
+    "banned": ["شارع", "مقشة", "نضافة", "صبح"]
+  },
+  {
+    "id": "forbidden-traffic-officer",
+    "level": 1,
+    "category": "ناس",
+    "word": "عسكري مرور",
+    "banned": ["شارع", "إشارة", "صافرة", "عربية"]
+  },
+  {
+    "id": "forbidden-greengrocer",
+    "level": 1,
+    "category": "ناس",
+    "word": "خضري",
+    "banned": ["سوق", "ميزان", "طماطم", "عربية"]
+  },
+  {
+    "id": "forbidden-paper-seller",
+    "level": 1,
+    "category": "ناس",
+    "word": "بياع جرايد",
+    "banned": ["شارع", "صبح", "أخبار", "منادي"]
+  },
+  {
+    "id": "forbidden-security-guard",
+    "level": 1,
+    "category": "ناس",
+    "word": "حارس أمن",
+    "banned": ["بوابة", "يونيفورم", "وردية", "عمارة"]
+  },
+  {
+    "id": "forbidden-tour-guide",
+    "level": 2,
+    "category": "ناس",
+    "word": "مرشد سياحي",
+    "banned": ["آثار", "أجانب", "شرح", "جولة"]
+  },
+  {
+    "id": "forbidden-firefighter",
+    "level": 2,
+    "category": "ناس",
+    "word": "رجل مطافي",
+    "banned": ["حريقة", "عربية", "خرطوم", "مية"]
+  },
+  {
+    "id": "forbidden-paramedic",
+    "level": 2,
+    "category": "ناس",
+    "word": "مسعف",
+    "banned": ["عربية", "مستشفى", "سرينة", "مصاب"]
+  },
+  {
+    "id": "forbidden-delivery-rider",
+    "level": 2,
+    "category": "ناس",
+    "word": "الدليفري",
+    "banned": ["أكل", "موتوسيكل", "باب", "طلب"]
+  },
+  {
+    "id": "forbidden-flower-seller",
+    "level": 2,
+    "category": "ناس",
+    "word": "بياع ورد",
+    "banned": ["إشارة", "شارع", "أحمر", "بوكيه"]
+  },
+  {
+    "id": "forbidden-lifeguard",
+    "level": 2,
+    "category": "ناس",
+    "word": "منقذ شاطئ",
+    "banned": ["بحر", "غرق", "صافرة", "برج"]
+  },
+  {
+    "id": "forbidden-referee",
+    "level": 2,
+    "category": "ناس",
+    "word": "حكم كورة",
+    "banned": ["صافرة", "كارت", "ماتش", "فاول"]
+  },
+  {
+    "id": "forbidden-ticket-seller",
+    "level": 2,
+    "category": "ناس",
+    "word": "بياع التذاكر",
+    "banned": ["شباك", "سينما", "طابور", "حفلة"]
+  },
+  {
+    "id": "forbidden-aragoz",
+    "level": 3,
+    "category": "ناس",
+    "word": "أراجوز",
+    "banned": ["عروسة", "خشب", "ضحك", "مسرح"]
+  },
+  {
+    "id": "forbidden-acrobat",
+    "level": 3,
+    "category": "ناس",
+    "word": "بهلوان",
+    "banned": ["سيرك", "حبل", "توازن", "جمهور"]
+  },
+  {
+    "id": "forbidden-bus",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "أتوبيس",
+    "banned": ["ركاب", "محطة", "تذكرة", "سواق"]
+  },
+  {
+    "id": "forbidden-taxi",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "تاكسي",
+    "banned": ["أجرة", "عداد", "مشوار", "سواق"]
+  },
+  {
+    "id": "forbidden-microbus",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "ميكروباص",
+    "banned": ["أجرة", "ركاب", "موقف", "سواق"]
+  },
+  {
+    "id": "forbidden-traffic-light",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "إشارة مرور",
+    "banned": ["أحمر", "أخضر", "عربيات", "وقوف"]
+  },
+  {
+    "id": "forbidden-pavement",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "رصيف",
+    "banned": ["مشاة", "شارع", "بلاط", "مشي"]
+  },
+  {
+    "id": "forbidden-bridge",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "كوبري",
+    "banned": ["نيل", "عربيات", "فوق", "زحمة"]
+  },
+  {
+    "id": "forbidden-tunnel",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "نفق",
+    "banned": ["تحت", "عربيات", "ضلمة", "شارع"]
+  },
+  {
+    "id": "forbidden-bus-stop",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "موقف",
+    "banned": ["ميكروباص", "ركاب", "أجرة", "سواق"]
+  },
+  {
+    "id": "forbidden-ferry-boat",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "معدية",
+    "banned": ["نيل", "مركب", "عبور", "ركاب"]
+  },
+  {
+    "id": "forbidden-felucca",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "فلوكة",
+    "banned": ["نيل", "شراع", "مركب", "فسحة"]
+  },
+  {
+    "id": "forbidden-hantour",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "حنطور",
+    "banned": ["حصان", "عربية", "كورنيش", "سياح"]
+  },
+  {
+    "id": "forbidden-train",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "قطر",
+    "banned": ["سكة حديد", "محطة", "ركاب", "سفر"]
+  },
+  {
+    "id": "forbidden-tram",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "ترام",
+    "banned": ["قضبان", "محطة", "إسكندرية", "ركاب"]
+  },
+  {
+    "id": "forbidden-bicycle",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "عجلة",
+    "banned": ["بدال", "جنزير", "كاوتش", "مشوار"]
+  },
+  {
+    "id": "forbidden-motorbike",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "موتوسيكل",
+    "banned": ["خوذة", "عجلتين", "بنزين", "سرعة"]
+  },
+  {
+    "id": "forbidden-truck",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "عربية نقل",
+    "banned": ["بضاعة", "سواق", "طريق", "كبيرة"]
+  },
+  {
+    "id": "forbidden-sea-ferry",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "عبّارة",
+    "banned": ["بحر", "سفينة", "ركاب", "مينا"]
+  },
+  {
+    "id": "forbidden-level-crossing",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "مزلقان",
+    "banned": ["قطر", "قضبان", "حاجز", "عربية"]
+  },
+  {
+    "id": "forbidden-speed-bump",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "مطب صناعي",
+    "banned": ["شارع", "عربية", "هدّي", "أصفر"]
+  },
+  {
+    "id": "forbidden-alexandria",
+    "level": 1,
+    "category": "أماكن",
+    "word": "إسكندرية",
+    "banned": ["بحر", "كورنيش", "مكتبة", "قلعة"]
+  },
+  {
+    "id": "forbidden-cairo",
+    "level": 1,
+    "category": "أماكن",
+    "word": "القاهرة",
+    "banned": ["عاصمة", "نيل", "زحمة", "برج"]
+  },
+  {
+    "id": "forbidden-giza",
+    "level": 1,
+    "category": "أماكن",
+    "word": "الجيزة",
+    "banned": ["أهرامات", "أبو الهول", "نيل", "جنينة"]
+  },
+  {
+    "id": "forbidden-luxor",
+    "level": 1,
+    "category": "أماكن",
+    "word": "الأقصر",
+    "banned": ["معابد", "نيل", "آثار", "صعيد"]
+  },
+  {
+    "id": "forbidden-aswan",
+    "level": 1,
+    "category": "أماكن",
+    "word": "أسوان",
+    "banned": ["نيل", "نوبة", "شمس", "مراكب"]
+  },
+  {
+    "id": "forbidden-cairo-tower",
+    "level": 1,
+    "category": "أماكن",
+    "word": "برج القاهرة",
+    "banned": ["طويل", "نيل", "منظر", "أسانسير"]
+  },
+  {
+    "id": "forbidden-khan-el-khalili",
+    "level": 1,
+    "category": "أماكن",
+    "word": "خان الخليلي",
+    "banned": ["سوق", "هدايا", "فضة", "قهوة"]
+  },
+  {
+    "id": "forbidden-citadel",
+    "level": 1,
+    "category": "أماكن",
+    "word": "القلعة",
+    "banned": ["محمد علي", "جبل", "مدفع", "تاريخ"]
+  },
+  {
+    "id": "forbidden-port-said",
+    "level": 2,
+    "category": "أماكن",
+    "word": "بورسعيد",
+    "banned": ["بحر", "قناة", "مينا", "سمك"]
+  },
+  {
+    "id": "forbidden-ismailia",
+    "level": 2,
+    "category": "أماكن",
+    "word": "الإسماعيلية",
+    "banned": ["قناة", "مانجة", "بحيرة", "هدوء"]
+  },
+  {
+    "id": "forbidden-mansoura",
+    "level": 2,
+    "category": "أماكن",
+    "word": "المنصورة",
+    "banned": ["دلتا", "نيل", "جامعة", "طلخا"]
+  },
+  {
+    "id": "forbidden-tanta",
+    "level": 2,
+    "category": "أماكن",
+    "word": "طنطا",
+    "banned": ["دلتا", "حلاوة", "مولد", "قطر"]
+  },
+  {
+    "id": "forbidden-fayoum",
+    "level": 2,
+    "category": "أماكن",
+    "word": "الفيوم",
+    "banned": ["بحيرة", "شلالات", "خضرة", "قريب"]
+  },
+  {
+    "id": "forbidden-sharm",
+    "level": 2,
+    "category": "أماكن",
+    "word": "شرم الشيخ",
+    "banned": ["بحر", "غوص", "شعاب", "سياحة"]
+  },
+  {
+    "id": "forbidden-siwa",
+    "level": 2,
+    "category": "أماكن",
+    "word": "سيوة",
+    "banned": ["واحة", "تمر", "عيون مية", "صحرا"]
+  },
+  {
+    "id": "forbidden-marsa-matrouh",
+    "level": 2,
+    "category": "أماكن",
+    "word": "مرسى مطروح",
+    "banned": ["بحر", "أبيض", "صيف", "عجيبة"]
+  },
+  {
+    "id": "forbidden-sphinx",
+    "level": 3,
+    "category": "أماكن",
+    "word": "أبو الهول",
+    "banned": ["أسد", "وش", "جيزة", "أهرامات"]
+  },
+  {
+    "id": "forbidden-karnak",
+    "level": 3,
+    "category": "أماكن",
+    "word": "معبد الكرنك",
+    "banned": ["أقصر", "أعمدة", "فراعنة", "نيل"]
+  },
+  {
+    "id": "forbidden-aswan-dam",
+    "level": 3,
+    "category": "أماكن",
+    "word": "السد العالي",
+    "banned": ["أسوان", "كهربا", "نيل", "ناصر"]
+  },
+  {
+    "id": "forbidden-al-muizz-street",
+    "level": 3,
+    "category": "أماكن",
+    "word": "شارع المعز",
+    "banned": ["قاهرة", "مساجد", "تاريخ", "مشي"]
+  },
+  {
+    "id": "forbidden-apple",
+    "level": 1,
+    "category": "أكل",
+    "word": "تفاحة",
+    "banned": ["أحمر", "فاكهة", "عصير", "شجرة"]
+  },
+  {
+    "id": "forbidden-banana",
+    "level": 1,
+    "category": "أكل",
+    "word": "موزة",
+    "banned": ["أصفر", "قشرة", "قرد", "فاكهة"]
+  },
+  {
+    "id": "forbidden-orange",
+    "level": 1,
+    "category": "أكل",
+    "word": "برتقالة",
+    "banned": ["عصير", "فيتامين", "حامض", "شتا"]
+  },
+  {
+    "id": "forbidden-cucumber",
+    "level": 1,
+    "category": "أكل",
+    "word": "خيارة",
+    "banned": ["أخضر", "سلطة", "مية", "مقرمش"]
+  },
+  {
+    "id": "forbidden-carrot",
+    "level": 1,
+    "category": "أكل",
+    "word": "جزرة",
+    "banned": ["أرنب", "برتقاني", "نظر", "سلطة"]
+  },
+  {
+    "id": "forbidden-chips",
+    "level": 1,
+    "category": "أكل",
+    "word": "شيبسي",
+    "banned": ["بطاطس", "مقرمش", "كيس", "ملح"]
+  },
+  {
+    "id": "forbidden-cheese-triangles",
+    "level": 2,
+    "category": "أكل",
+    "word": "جبنة مثلثات",
+    "banned": ["فضي", "ساندويتش", "كريمي", "علبة"]
+  },
+  {
+    "id": "forbidden-roumi-cheese",
+    "level": 2,
+    "category": "أكل",
+    "word": "جبنة رومي",
+    "banned": ["حادق", "لبن", "صفرا", "ساندويتش"]
+  },
+  {
+    "id": "forbidden-luncheon",
+    "level": 2,
+    "category": "أكل",
+    "word": "لانشون",
+    "banned": ["شرايح", "وردي", "لحمة", "ساندويتش"]
+  },
+  {
+    "id": "forbidden-dates",
+    "level": 2,
+    "category": "أكل",
+    "word": "تمر",
+    "banned": ["بلح", "نخلة", "نوى", "رمضان"]
+  },
+  {
+    "id": "forbidden-white-honey",
+    "level": 2,
+    "category": "أكل",
+    "word": "عسل أبيض",
+    "banned": ["نحلة", "حلو", "معلقة", "فطار"]
+  },
+  {
+    "id": "forbidden-boiled-egg",
+    "level": 2,
+    "category": "أكل",
+    "word": "بيضة مسلوقة",
+    "banned": ["فرخة", "قشرة", "صفار", "مية"]
+  },
+  {
+    "id": "forbidden-grapes",
+    "level": 2,
+    "category": "أكل",
+    "word": "عنب",
+    "banned": ["عنقود", "حبة", "أخضر", "حلو"]
+  },
+  {
+    "id": "forbidden-strawberry",
+    "level": 2,
+    "category": "أكل",
+    "word": "فراولة",
+    "banned": ["أحمر", "بذر", "حلو", "عصير"]
+  },
+  {
+    "id": "forbidden-golden-berry",
+    "level": 3,
+    "category": "أكل",
+    "word": "حرنكش",
+    "banned": ["أصفر", "حامض", "قشرة", "فاكهة"]
+  },
+  {
+    "id": "forbidden-nabq",
+    "level": 3,
+    "category": "أكل",
+    "word": "نبق",
+    "banned": ["شجرة", "حبة", "حلو", "صغير"]
+  },
+  {
+    "id": "forbidden-mulberry",
+    "level": 3,
+    "category": "أكل",
+    "word": "توت",
+    "banned": ["أحمر", "صغير", "حلو", "شجرة"]
+  },
+  {
+    "id": "forbidden-pear",
+    "level": 3,
+    "category": "أكل",
+    "word": "كمثرى",
+    "banned": ["فاكهة", "أخضر", "حلو", "شجرة"]
+  },
+  {
+    "id": "forbidden-morning-assembly",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "طابور الصباح",
+    "banned": ["نشيد", "علم", "تمرين", "بدري"]
+  },
+  {
+    "id": "forbidden-games-class",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "حصة ألعاب",
+    "banned": ["كورة", "جري", "ساحة", "رياضة"]
+  },
+  {
+    "id": "forbidden-drawing-contest",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "مسابقة رسم",
+    "banned": ["ألوان", "لوحة", "جايزة", "فنان"]
+  },
+  {
+    "id": "forbidden-orphans-day",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "يوم اليتيم",
+    "banned": ["أطفال", "احتفال", "هدايا", "جمعة"]
+  },
+  {
+    "id": "forbidden-midyear-break",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "إجازة نص السنة",
+    "banned": ["شتا", "راحة", "نوم", "لعب"]
+  },
+  {
+    "id": "forbidden-top-students",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "أوائل الطلبة",
+    "banned": ["مسابقة", "أسئلة", "فريق", "فوز"]
+  },
+  {
+    "id": "forbidden-school-radio",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "إذاعة مدرسية",
+    "banned": ["ميكروفون", "صباح", "فقرات", "نشيد"]
+  },
+  {
+    "id": "forbidden-results-night",
+    "level": 3,
+    "category": "مناسبات",
+    "word": "ليلة النتيجة",
+    "banned": ["قلق", "درجات", "نجاح", "تليفون"]
+  },
+  {
+    "id": "forbidden-principal",
+    "level": 1,
+    "category": "ناس",
+    "word": "ناظر",
+    "banned": ["إدارة", "مكتب", "عقاب", "احترام"]
+  },
+  {
+    "id": "forbidden-desk-mate",
+    "level": 1,
+    "category": "ناس",
+    "word": "زميل التختة",
+    "banned": ["قاعد", "جنبك", "فصل", "صاحب"]
+  },
+  {
+    "id": "forbidden-neighbors-son",
+    "level": 1,
+    "category": "ناس",
+    "word": "ابن الجيران",
+    "banned": ["لعب", "شارع", "بيت", "صاحب"]
+  },
+  {
+    "id": "forbidden-maternal-uncle",
+    "level": 1,
+    "category": "ناس",
+    "word": "خالو",
+    "banned": ["ماما", "أخ", "هدية", "عيدية"]
+  },
+  {
+    "id": "forbidden-clown",
+    "level": 1,
+    "category": "ناس",
+    "word": "مهرج",
+    "banned": ["ضحك", "مناخير", "ألوان", "سيرك"]
+  },
+  {
+    "id": "forbidden-pupil",
+    "level": 1,
+    "category": "ناس",
+    "word": "تلميذ",
+    "banned": ["شنطة", "كتاب", "فصل", "واجب"]
+  },
+  {
+    "id": "forbidden-librarian",
+    "level": 2,
+    "category": "ناس",
+    "word": "أمين المكتبة",
+    "banned": ["قصص", "استعارة", "هدوء", "رفوف"]
+  },
+  {
+    "id": "forbidden-games-coach",
+    "level": 2,
+    "category": "ناس",
+    "word": "مدرب الألعاب",
+    "banned": ["كورة", "جري", "ساحة", "صفارة"]
+  },
+  {
+    "id": "forbidden-childhood-friend",
+    "level": 2,
+    "category": "ناس",
+    "word": "صاحب الطفولة",
+    "banned": ["ذكريات", "لعب", "جيران", "زمان"]
+  },
+  {
+    "id": "forbidden-janitor",
+    "level": 2,
+    "category": "ناس",
+    "word": "فرّاش",
+    "banned": ["مقشة", "جرس", "شاي", "مدرسة"]
+  },
+  {
+    "id": "forbidden-dada",
+    "level": 2,
+    "category": "ناس",
+    "word": "دادا",
+    "banned": ["حضانة", "أطفال", "أكل", "رعاية"]
+  },
+  {
+    "id": "forbidden-bus-driver",
+    "level": 2,
+    "category": "ناس",
+    "word": "سواق الأتوبيس",
+    "banned": ["عربية", "مدرسة", "طريق", "كلاكس"]
+  },
+  {
+    "id": "forbidden-class-prefect",
+    "level": 3,
+    "category": "ناس",
+    "word": "الألفة",
+    "banned": ["غياب", "أسماء", "سبورة", "فصل"]
+  },
+  {
+    "id": "forbidden-school-bag",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "شنطة مدرسة",
+    "banned": ["كتب", "ضهر", "سوستة", "كراسات"]
+  },
+  {
+    "id": "forbidden-pencil",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "قلم رصاص",
+    "banned": ["براية", "أستيكة", "كتابة", "سن"]
+  },
+  {
+    "id": "forbidden-ruler",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "مسطرة",
+    "banned": ["خط", "قياس", "سنتيمتر", "مستقيم"]
+  },
+  {
+    "id": "forbidden-water-bottle",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "زمزمية",
+    "banned": ["ساقعة", "شرب", "شنطة", "عطش"]
+  },
+  {
+    "id": "forbidden-lunchbox",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "لانش بوكس",
+    "banned": ["أكل", "ساندويتش", "شنطة", "فسحة"]
+  },
+  {
+    "id": "forbidden-homework",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "واجب",
+    "banned": ["كراسة", "مدرسة", "حل", "بكرة"]
+  },
+  {
+    "id": "forbidden-hide-and-seek",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "استغماية",
+    "banned": ["استخبى", "عد", "دور", "لعب"]
+  },
+  {
+    "id": "forbidden-pencil-case",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "مقلمة",
+    "banned": ["سوستة", "شنطة", "ألوان", "أدوات"]
+  },
+  {
+    "id": "forbidden-colored-pencils",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "ألوان خشب",
+    "banned": ["رسم", "علبة", "ورقة", "لوحة"]
+  },
+  {
+    "id": "forbidden-blackboard",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "سبورة",
+    "banned": ["طباشير", "فصل", "شرح", "مسح"]
+  },
+  {
+    "id": "forbidden-studying",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "مذاكرة",
+    "banned": ["امتحان", "كتاب", "تركيز", "دروس"]
+  },
+  {
+    "id": "forbidden-timetable",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "جدول الحصص",
+    "banned": ["مواعيد", "مواد", "أسبوع", "ورقة"]
+  },
+  {
+    "id": "forbidden-school-uniform",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "زي مدرسي",
+    "banned": ["قميص", "بنطلون", "لون", "كرافتة"]
+  },
+  {
+    "id": "forbidden-kite",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "طيارة ورق",
+    "banned": ["هوا", "خيط", "سما", "ديل"]
+  },
+  {
+    "id": "forbidden-snakes-ladders",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "سلم وتعبان",
+    "banned": ["نرد", "طلوع", "نزول", "مربعات"]
+  },
+  {
+    "id": "forbidden-protractor",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "منقلة",
+    "banned": ["زاوية", "هندسة", "درجات", "قياس"]
+  },
+  {
+    "id": "forbidden-seven-stones",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "السبع طوبات",
+    "banned": ["حجر", "كورة", "ترتيب", "نط"]
+  },
+  {
+    "id": "forbidden-classroom",
+    "level": 1,
+    "category": "أماكن",
+    "word": "فصل",
+    "banned": ["تختة", "سبورة", "تلاميذ", "مدرسة"]
+  },
+  {
+    "id": "forbidden-school-yard",
+    "level": 1,
+    "category": "أماكن",
+    "word": "حوش المدرسة",
+    "banned": ["لعب", "طابور", "فسحة", "واسع"]
+  },
+  {
+    "id": "forbidden-canteen",
+    "level": 1,
+    "category": "أماكن",
+    "word": "كانتين",
+    "banned": ["ساندويتش", "عصير", "فسحة", "طابور"]
+  },
+  {
+    "id": "forbidden-school-gate",
+    "level": 1,
+    "category": "أماكن",
+    "word": "بوابة المدرسة",
+    "banned": ["دخول", "حارس", "خروج", "سور"]
+  },
+  {
+    "id": "forbidden-nursery",
+    "level": 1,
+    "category": "أماكن",
+    "word": "حضانة",
+    "banned": ["أطفال", "لعب", "دادا", "ألوان"]
+  },
+  {
+    "id": "forbidden-garden",
+    "level": 1,
+    "category": "أماكن",
+    "word": "جنينة",
+    "banned": ["شجر", "ورد", "لعب", "نجيلة"]
+  },
+  {
+    "id": "forbidden-treehouse",
+    "level": 1,
+    "category": "أماكن",
+    "word": "بيت الشجرة",
+    "banned": ["خشب", "فوق", "سلم", "لعب"]
+  },
+  {
+    "id": "forbidden-science-lab",
+    "level": 2,
+    "category": "أماكن",
+    "word": "معمل العلوم",
+    "banned": ["تجربة", "أنابيب", "كيميا", "بالطو"]
+  },
+  {
+    "id": "forbidden-art-studio",
+    "level": 2,
+    "category": "أماكن",
+    "word": "مرسم",
+    "banned": ["لوحات", "ألوان", "فرش", "إطار"]
+  },
+  {
+    "id": "forbidden-corridor",
+    "level": 2,
+    "category": "أماكن",
+    "word": "طرقة",
+    "banned": ["فصول", "مدرسة", "مشي", "جرس"]
+  },
+  {
+    "id": "forbidden-kahk",
+    "level": 1,
+    "category": "أكل",
+    "word": "كحك",
+    "banned": ["عيد", "سكر", "دقيق", "سمنة"]
+  },
+  {
+    "id": "forbidden-roz-bellaban",
+    "level": 1,
+    "category": "أكل",
+    "word": "رز بلبن",
+    "banned": ["حلو", "سكر", "قرفة", "طبق"]
+  },
+  {
+    "id": "forbidden-mahalabia",
+    "level": 1,
+    "category": "أكل",
+    "word": "مهلبية",
+    "banned": ["نشا", "سكر", "حلو", "طبق"]
+  },
+  {
+    "id": "forbidden-morabba",
+    "level": 1,
+    "category": "أكل",
+    "word": "مربى",
+    "banned": ["فاكهة", "فطار", "سكر", "برطمان"]
+  },
+  {
+    "id": "forbidden-zabadi",
+    "level": 1,
+    "category": "أكل",
+    "word": "زبادي",
+    "banned": ["لبن", "فطار", "علبة", "أبيض"]
+  },
+  {
+    "id": "forbidden-feteer",
+    "level": 1,
+    "category": "أكل",
+    "word": "فطير",
+    "banned": ["سمنة", "عسل", "فرن", "عجين"]
+  },
+  {
+    "id": "forbidden-om-ali",
+    "level": 2,
+    "category": "أكل",
+    "word": "أم علي",
+    "banned": ["رقاق", "مكسرات", "فرن", "حلو"]
+  },
+  {
+    "id": "forbidden-balah-elsham",
+    "level": 2,
+    "category": "أكل",
+    "word": "بلح الشام",
+    "banned": ["حلو", "شربات", "صوابع", "مقلي"]
+  },
+  {
+    "id": "forbidden-zalabia",
+    "level": 2,
+    "category": "أكل",
+    "word": "زلابية",
+    "banned": ["حلو", "عسل", "مقلي", "دواير"]
+  },
+  {
+    "id": "forbidden-qatayef",
+    "level": 2,
+    "category": "أكل",
+    "word": "قطايف",
+    "banned": ["رمضان", "مكسرات", "حشو", "هلال"]
+  },
+  {
+    "id": "forbidden-baskoot",
+    "level": 2,
+    "category": "أكل",
+    "word": "بسكوت",
+    "banned": ["شاي", "فرن", "دقيق", "علبة"]
+  },
+  {
+    "id": "forbidden-croissant",
+    "level": 2,
+    "category": "أكل",
+    "word": "كرواسون",
+    "banned": ["فرنساوي", "فطار", "زبدة", "هلال"]
+  },
+  {
+    "id": "forbidden-eshta",
+    "level": 2,
+    "category": "أكل",
+    "word": "قشطة",
+    "banned": ["وش", "عسل", "فطار", "أبيض"]
+  },
+  {
+    "id": "forbidden-eish-fino",
+    "level": 2,
+    "category": "أكل",
+    "word": "عيش فينو",
+    "banned": ["ساندويتش", "دقيق", "فرن", "طويل"]
+  },
+  {
+    "id": "forbidden-sawabe-zeinab",
+    "level": 3,
+    "category": "أكل",
+    "word": "صوابع زينب",
+    "banned": ["حلو", "شربات", "مقلي", "قرفة"]
+  },
+  {
+    "id": "forbidden-halawa-tahinia",
+    "level": 3,
+    "category": "أكل",
+    "word": "حلاوة طحينية",
+    "banned": ["سمسم", "فطار", "ساندويتش", "علبة"]
+  },
+  {
+    "id": "forbidden-boghasha",
+    "level": 3,
+    "category": "أكل",
+    "word": "بغاشة",
+    "banned": ["حلو", "شربات", "مقلي", "ورقة"]
+  },
+  {
+    "id": "forbidden-laylet-el-eid",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "ليلة العيد",
+    "banned": ["كحك", "سهر", "فرحة", "لبس"]
+  },
+  {
+    "id": "forbidden-matara",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "مطرة",
+    "banned": ["شتا", "سحاب", "شمسية", "بلل"]
+  },
+  {
+    "id": "forbidden-moget-harr",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "موجة حر",
+    "banned": ["صيف", "شمس", "عرق", "تكييف"]
+  },
+  {
+    "id": "forbidden-nesmet-hawa",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "نسمة هوا",
+    "banned": ["صيف", "بحر", "ليل", "انتعاش"]
+  },
+  {
+    "id": "forbidden-eid-elommal",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "عيد العمال",
+    "banned": ["مايو", "إجازة", "شغل", "تقدير"]
+  },
+  {
+    "id": "forbidden-eid-eladha",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "عيد الأضحى",
+    "banned": ["لحمة", "خروف", "زيارة", "صلاة"]
+  },
+  {
+    "id": "forbidden-shabbora",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "شبورة",
+    "banned": ["صباح", "ضباب", "سواقة", "رؤية"]
+  },
+  {
+    "id": "forbidden-khamaseen",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "الخماسين",
+    "banned": ["رياح", "تراب", "ربيع", "حر"]
+  },
+  {
+    "id": "forbidden-nawwa",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "نوة",
+    "banned": ["بحر", "مطر", "شتا", "إسكندرية"]
+  },
+  {
+    "id": "forbidden-taraweeh",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "تراويح",
+    "banned": ["رمضان", "صلاة", "ليل", "جامع"]
+  },
+  {
+    "id": "forbidden-madfaa-eleftar",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "مدفع الإفطار",
+    "banned": ["مغرب", "رمضان", "صوت", "أكل"]
+  },
+  {
+    "id": "forbidden-taghyeer-elsaa",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "تغيير الساعة",
+    "banned": ["صيف", "توقيت", "تقديم", "تأخير"]
+  },
+  {
+    "id": "forbidden-eid-elhob",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "عيد الحب",
+    "banned": ["ورد", "أحمر", "فبراير", "هدية"]
+  },
+  {
+    "id": "forbidden-laylet-elqadr",
+    "level": 3,
+    "category": "مناسبات",
+    "word": "ليلة القدر",
+    "banned": ["رمضان", "صلاة", "دعاء", "قرآن"]
+  },
+  {
+    "id": "forbidden-momarreda",
+    "level": 1,
+    "category": "ناس",
+    "word": "ممرضة",
+    "banned": ["مستشفى", "حقنة", "دكتور", "رعاية"]
+  },
+  {
+    "id": "forbidden-cashier",
+    "level": 1,
+    "category": "ناس",
+    "word": "كاشير",
+    "banned": ["حساب", "فلوس", "محل", "فاتورة"]
+  },
+  {
+    "id": "forbidden-chef",
+    "level": 1,
+    "category": "ناس",
+    "word": "شيف",
+    "banned": ["مطبخ", "أكل", "طاقية", "مطعم"]
+  },
+  {
+    "id": "forbidden-qahwagy",
+    "level": 1,
+    "category": "ناس",
+    "word": "قهوجي",
+    "banned": ["فنجان", "شاي", "زباين", "طلبات"]
+  },
+  {
+    "id": "forbidden-sammak",
+    "level": 1,
+    "category": "ناس",
+    "word": "سمّاك",
+    "banned": ["سوق", "ميزان", "تلج", "صيد"]
+  },
+  {
+    "id": "forbidden-fakahany",
+    "level": 1,
+    "category": "ناس",
+    "word": "فكهاني",
+    "banned": ["مانجة", "بطيخ", "سوق", "ميزان"]
+  },
+  {
+    "id": "forbidden-monagged",
+    "level": 2,
+    "category": "ناس",
+    "word": "منجد",
+    "banned": ["كنبة", "قماش", "قطن", "مرتبة"]
+  },
+  {
+    "id": "forbidden-halawany",
+    "level": 2,
+    "category": "ناس",
+    "word": "حلواني",
+    "banned": ["كنافة", "بسبوسة", "محل", "سكر"]
+  },
+  {
+    "id": "forbidden-daya",
+    "level": 3,
+    "category": "ناس",
+    "word": "داية",
+    "banned": ["ولادة", "بيبي", "ستات", "زمان"]
+  },
+  {
+    "id": "forbidden-saqqa",
+    "level": 3,
+    "category": "ناس",
+    "word": "سقا",
+    "banned": ["مية", "قربة", "زمان", "حارة"]
+  },
+  {
+    "id": "forbidden-labban",
+    "level": 3,
+    "category": "ناس",
+    "word": "لبّان",
+    "banned": ["زبادي", "جبنة", "قشطة", "بقرة"]
+  },
+  {
+    "id": "forbidden-qamees",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "قميص",
+    "banned": ["لبس", "زرار", "كم", "ياقة"]
+  },
+  {
+    "id": "forbidden-bloza",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "بلوزة",
+    "banned": ["لبس", "بنات", "قماش", "زرار"]
+  },
+  {
+    "id": "forbidden-gazma",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "جزمة",
+    "banned": ["رجل", "لبس", "رباط", "مشي"]
+  },
+  {
+    "id": "forbidden-shorab",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "شراب",
+    "banned": ["رجل", "جزمة", "لبس", "قطن"]
+  },
+  {
+    "id": "forbidden-pijama",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "بيجامة",
+    "banned": ["نوم", "لبس", "بيت", "قطن"]
+  },
+  {
+    "id": "forbidden-forshat-senan",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "فرشة سنان",
+    "banned": ["معجون", "صبح", "حمام", "نضافة"]
+  },
+  {
+    "id": "forbidden-saboona",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "صابونة",
+    "banned": ["حمام", "رغوة", "إيد", "ريحة"]
+  },
+  {
+    "id": "forbidden-mesht",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "مشط",
+    "banned": ["شعر", "تسريحة", "مراية", "بلاستيك"]
+  },
+  {
+    "id": "forbidden-jacket",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "جاكيت",
+    "banned": ["شتا", "برد", "سوستة", "جيب"]
+  },
+  {
+    "id": "forbidden-kofiya",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "كوفية",
+    "banned": ["رقبة", "شتا", "صوف", "لف"]
+  },
+  {
+    "id": "forbidden-gawanty",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "جوانتي",
+    "banned": ["إيد", "شتا", "صوف", "صوابع"]
+  },
+  {
+    "id": "forbidden-hezam",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "حزام",
+    "banned": ["وسط", "بنطلون", "جلد", "توكة"]
+  },
+  {
+    "id": "forbidden-shantet-eid",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "شنطة إيد",
+    "banned": ["ستات", "فلوس", "خروج", "جلد"]
+  },
+  {
+    "id": "forbidden-krem-shams",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "كريم شمس",
+    "banned": ["بحر", "صيف", "جلد", "حماية"]
+  },
+  {
+    "id": "forbidden-shampoo",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "شامبو",
+    "banned": ["شعر", "حمام", "رغوة", "ريحة"]
+  },
+  {
+    "id": "forbidden-atr",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "عطر",
+    "banned": ["ريحة", "رش", "إزازة", "مناسبة"]
+  },
+  {
+    "id": "forbidden-kholkhal",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "خلخال",
+    "banned": ["رجل", "فضة", "بنات", "صوت"]
+  },
+  {
+    "id": "forbidden-kohl",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "كحل",
+    "banned": ["عين", "أسود", "مكياج", "علبة"]
+  },
+  {
+    "id": "forbidden-bashkir",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "بشكير",
+    "banned": ["فوطة", "حمام", "مية", "قطن"]
+  },
+  {
+    "id": "forbidden-tarboush",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "طربوش",
+    "banned": ["راس", "زمان", "أحمر", "لبس"]
+  },
+  {
+    "id": "forbidden-ghaba",
+    "level": 1,
+    "category": "أماكن",
+    "word": "غابة",
+    "banned": ["شجر", "حيوانات", "خضرة", "بعيد"]
+  },
+  {
+    "id": "forbidden-nahr-elnil",
+    "level": 1,
+    "category": "أماكن",
+    "word": "نهر النيل",
+    "banned": ["مية", "مركب", "مصر", "ضفة"]
+  },
+  {
+    "id": "forbidden-bohayra",
+    "level": 1,
+    "category": "أماكن",
+    "word": "بحيرة",
+    "banned": ["مية", "سمك", "بط", "قارب"]
+  },
+  {
+    "id": "forbidden-gabal",
+    "level": 1,
+    "category": "أماكن",
+    "word": "جبل",
+    "banned": ["عالي", "صخر", "طلوع", "قمة"]
+  },
+  {
+    "id": "forbidden-desert",
+    "level": 1,
+    "category": "أماكن",
+    "word": "صحرا",
+    "banned": ["رمل", "شمس", "جمل", "واسعة"]
+  },
+  {
+    "id": "forbidden-shallal",
+    "level": 1,
+    "category": "أماكن",
+    "word": "شلال",
+    "banned": ["مية", "نزول", "صوت", "طبيعة"]
+  },
+  {
+    "id": "forbidden-gezira",
+    "level": 1,
+    "category": "أماكن",
+    "word": "جزيرة",
+    "banned": ["بحر", "مية", "مركب", "رمل"]
+  },
+  {
+    "id": "forbidden-khaleeg",
+    "level": 2,
+    "category": "أماكن",
+    "word": "خليج",
+    "banned": ["بحر", "مية", "مراكب", "منحنى"]
+  },
+  {
+    "id": "forbidden-hadaba",
+    "level": 2,
+    "category": "أماكن",
+    "word": "هضبة",
+    "banned": ["عالي", "صخر", "أرض", "واسعة"]
+  },
+  {
+    "id": "forbidden-kahf",
+    "level": 2,
+    "category": "أماكن",
+    "word": "كهف",
+    "banned": ["ضلمة", "جبل", "خفاش", "حجر"]
+  },
+  {
+    "id": "forbidden-wadi",
+    "level": 2,
+    "category": "أماكن",
+    "word": "وادي",
+    "banned": ["جبل", "مية", "صحرا", "منخفض"]
+  },
+  {
+    "id": "forbidden-mashtal",
+    "level": 2,
+    "category": "أماكن",
+    "word": "مشتل",
+    "banned": ["زرع", "ورد", "شجر", "بيع"]
+  },
+  {
+    "id": "forbidden-fanar",
+    "level": 2,
+    "category": "أماكن",
+    "word": "فنار",
+    "banned": ["بحر", "نور", "سفن", "عالي"]
+  },
+  {
+    "id": "forbidden-berka",
+    "level": 2,
+    "category": "أماكن",
+    "word": "بركة",
+    "banned": ["مية", "بط", "ضفادع", "طين"]
+  },
+  {
+    "id": "forbidden-sheab-morganiya",
+    "level": 3,
+    "category": "أماكن",
+    "word": "شعاب مرجانية",
+    "banned": ["بحر", "سمك", "ألوان", "غوص"]
+  },
+  {
+    "id": "forbidden-delta",
+    "level": 3,
+    "category": "أماكن",
+    "word": "دلتا",
+    "banned": ["نيل", "أرض", "زراعة", "مثلث"]
+  },
+  {
+    "id": "forbidden-remal-motaharika",
+    "level": 3,
+    "category": "أماكن",
+    "word": "رمال متحركة",
+    "banned": ["صحرا", "خطر", "غرق", "حذر"]
+  },
+  {
+    "id": "forbidden-shrimp",
+    "level": 1,
+    "category": "أكل",
+    "word": "جمبري",
+    "banned": ["بحر", "قشر", "شنب", "مسلوق"]
+  },
+  {
+    "id": "forbidden-grilled-fish",
+    "level": 1,
+    "category": "أكل",
+    "word": "سمك مشوي",
+    "banned": ["فحم", "بحر", "ليمون", "ردة"]
+  },
+  {
+    "id": "forbidden-shish-tawook",
+    "level": 1,
+    "category": "أكل",
+    "word": "شيش طاووق",
+    "banned": ["فراخ", "سيخ", "فحم", "تتبيلة"]
+  },
+  {
+    "id": "forbidden-steak",
+    "level": 1,
+    "category": "أكل",
+    "word": "ستيك",
+    "banned": ["لحمة", "طاسة", "صوص", "مشوي"]
+  },
+  {
+    "id": "forbidden-grilled-chicken",
+    "level": 1,
+    "category": "أكل",
+    "word": "فراخ مشوية",
+    "banned": ["فحم", "تتبيلة", "صدر", "ورك"]
+  },
+  {
+    "id": "forbidden-lamb-chops",
+    "level": 1,
+    "category": "أكل",
+    "word": "ريش ضاني",
+    "banned": ["لحمة", "فحم", "عظم", "مشوية"]
+  },
+  {
+    "id": "forbidden-boftik",
+    "level": 1,
+    "category": "أكل",
+    "word": "بفتيك",
+    "banned": ["لحمة", "مقلي", "بقسماط", "بيض"]
+  },
+  {
+    "id": "forbidden-tilapia",
+    "level": 1,
+    "category": "أكل",
+    "word": "بلطي",
+    "banned": ["سمك", "نيل", "مقلي", "قشر"]
+  },
+  {
+    "id": "forbidden-crab",
+    "level": 2,
+    "category": "أكل",
+    "word": "كابوريا",
+    "banned": ["بحر", "مخالب", "قشر", "أحمر"]
+  },
+  {
+    "id": "forbidden-squid",
+    "level": 2,
+    "category": "أكل",
+    "word": "سبيط",
+    "banned": ["بحر", "مقلي", "حلقات", "أبيض"]
+  },
+  {
+    "id": "forbidden-mullet",
+    "level": 2,
+    "category": "أكل",
+    "word": "بوري",
+    "banned": ["سمك", "مشوي", "بحر", "قشر"]
+  },
+  {
+    "id": "forbidden-meat-tagine",
+    "level": 2,
+    "category": "أكل",
+    "word": "طاجن لحمة",
+    "banned": ["فرن", "بصل", "صلصة", "فخار"]
+  },
+  {
+    "id": "forbidden-lamb-shank",
+    "level": 2,
+    "category": "أكل",
+    "word": "موزة ضاني",
+    "banned": ["لحمة", "عظم", "فرن", "طرية"]
+  },
+  {
+    "id": "forbidden-turkey",
+    "level": 2,
+    "category": "أكل",
+    "word": "ديك رومي",
+    "banned": ["فراخ", "كبير", "فرن", "عزومة"]
+  },
+  {
+    "id": "forbidden-stuffed-pigeon",
+    "level": 2,
+    "category": "أكل",
+    "word": "حمام محشي",
+    "banned": ["طير", "رز", "فريك", "فرن"]
+  },
+  {
+    "id": "forbidden-herring",
+    "level": 2,
+    "category": "أكل",
+    "word": "رنجة",
+    "banned": ["سمك", "مدخن", "بصل", "ليمون"]
+  },
+  {
+    "id": "forbidden-lobster",
+    "level": 3,
+    "category": "أكل",
+    "word": "استاكوزا",
+    "banned": ["بحر", "مخالب", "غالية", "قشر"]
+  },
+  {
+    "id": "forbidden-clams",
+    "level": 3,
+    "category": "أكل",
+    "word": "جندوفلي",
+    "banned": ["صدف", "بحر", "شوربة", "ليمون"]
+  },
+  {
+    "id": "forbidden-oxtail",
+    "level": 3,
+    "category": "أكل",
+    "word": "عكاوي",
+    "banned": ["لحمة", "ديل", "طاجن", "بصل"]
+  },
+  {
+    "id": "forbidden-trotters",
+    "level": 3,
+    "category": "أكل",
+    "word": "كوارع",
+    "banned": ["رجلين", "شوربة", "خل", "توم"]
+  },
+  {
+    "id": "forbidden-kosha",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "كوشة",
+    "banned": ["عريس", "عروسة", "كراسي", "ورد"]
+  },
+  {
+    "id": "forbidden-katb-ketab",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "كتب الكتاب",
+    "banned": ["عريس", "عروسة", "مأذون", "عقد"]
+  },
+  {
+    "id": "forbidden-shabka",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "شبكة",
+    "banned": ["دهب", "عروسة", "خاتم", "خطوبة"]
+  },
+  {
+    "id": "forbidden-photosession",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "فوتوسيشن",
+    "banned": ["عريس", "عروسة", "كاميرا", "صور"]
+  },
+  {
+    "id": "forbidden-wedding-dress",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "فستان الفرح",
+    "banned": ["عروسة", "أبيض", "طرحة", "بوكيه"]
+  },
+  {
+    "id": "forbidden-bouquet",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "بوكيه",
+    "banned": ["ورد", "عروسة", "ترميه", "فرح"]
+  },
+  {
+    "id": "forbidden-aqiqah",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "عقيقة",
+    "banned": ["مولود", "دبيحة", "عزومة", "أهل"]
+  },
+  {
+    "id": "forbidden-first-step",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "أول خطوة",
+    "banned": ["طفل", "يمشي", "فرحة", "تصوير"]
+  },
+  {
+    "id": "forbidden-mahr",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "مهر",
+    "banned": ["عروسة", "دهب", "اتفاق", "جواز"]
+  },
+  {
+    "id": "forbidden-qayma",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "قايمة",
+    "banned": ["عريس", "عفش", "إمضا", "جواز"]
+  },
+  {
+    "id": "forbidden-nuqta-gift",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "النقوط",
+    "banned": ["فلوس", "ظرف", "عريس", "فرح"]
+  },
+  {
+    "id": "forbidden-sabahiya",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "صباحية",
+    "banned": ["عريس", "عروسة", "فطار", "هدايا"]
+  },
+  {
+    "id": "forbidden-bride-trousseau",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "جهاز العروسة",
+    "banned": ["عفش", "مطبخ", "ملايات", "شنط"]
+  },
+  {
+    "id": "forbidden-anniversary",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "عيد جواز",
+    "banned": ["سنين", "ذكرى", "كيكة", "حب"]
+  },
+  {
+    "id": "forbidden-first-tooth",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "أول سنّة",
+    "banned": ["طفل", "لثة", "عض", "فرحة"]
+  },
+  {
+    "id": "forbidden-fatiha-reading",
+    "level": 3,
+    "category": "مناسبات",
+    "word": "قراية الفاتحة",
+    "banned": ["خطوبة", "أهل", "اتفاق", "عريس"]
+  },
+  {
+    "id": "forbidden-wedding-favors",
+    "level": 3,
+    "category": "مناسبات",
+    "word": "توزيعات",
+    "banned": ["هدايا", "ضيوف", "علب", "ذكرى"]
+  },
+  {
+    "id": "forbidden-builder",
+    "level": 1,
+    "category": "ناس",
+    "word": "بنّا",
+    "banned": ["طوب", "أسمنت", "حيطة", "سقالة"]
+  },
+  {
+    "id": "forbidden-locksmith",
+    "level": 1,
+    "category": "ناس",
+    "word": "بتاع المفاتيح",
+    "banned": ["باب", "قفل", "نسخة", "حديد"]
+  },
+  {
+    "id": "forbidden-poulterer",
+    "level": 1,
+    "category": "ناس",
+    "word": "فرارجي",
+    "banned": ["فراخ", "قفص", "دبح", "محل"]
+  },
+  {
+    "id": "forbidden-mechanic",
+    "level": 1,
+    "category": "ناس",
+    "word": "ميكانيكي",
+    "banned": ["عربية", "موتور", "ورشة", "زيت"]
+  },
+  {
+    "id": "forbidden-marble-worker",
+    "level": 1,
+    "category": "ناس",
+    "word": "رخّام",
+    "banned": ["أرضية", "سلم", "تقيل", "تلميع"]
+  },
+  {
+    "id": "forbidden-fisherman",
+    "level": 1,
+    "category": "ناس",
+    "word": "صياد",
+    "banned": ["سمك", "صنارة", "بحر", "مركب"]
+  },
+  {
+    "id": "forbidden-tiler",
+    "level": 2,
+    "category": "ناس",
+    "word": "مبلط",
+    "banned": ["سيراميك", "أرضية", "أسمنت", "حيطة"]
+  },
+  {
+    "id": "forbidden-plasterer",
+    "level": 2,
+    "category": "ناس",
+    "word": "مبيض محارة",
+    "banned": ["حيطة", "أسمنت", "رمل", "تشطيب"]
+  },
+  {
+    "id": "forbidden-lathe-worker",
+    "level": 2,
+    "category": "ناس",
+    "word": "خراط",
+    "banned": ["حديد", "ورشة", "معدن", "دقة"]
+  },
+  {
+    "id": "forbidden-welder",
+    "level": 2,
+    "category": "ناس",
+    "word": "لحام",
+    "banned": ["حديد", "نار", "شرارة", "ورشة"]
+  },
+  {
+    "id": "forbidden-watchmaker",
+    "level": 2,
+    "category": "ناس",
+    "word": "ساعاتي",
+    "banned": ["وقت", "عقارب", "تصليح", "بطارية"]
+  },
+  {
+    "id": "forbidden-dish-tech",
+    "level": 2,
+    "category": "ناس",
+    "word": "فني دش",
+    "banned": ["طبق", "قنوات", "سطح", "إشارة"]
+  },
+  {
+    "id": "forbidden-potter",
+    "level": 3,
+    "category": "ناس",
+    "word": "فخراني",
+    "banned": ["طين", "قلة", "فرن", "زير"]
+  },
+  {
+    "id": "forbidden-suitcase",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "شنطة سفر",
+    "banned": ["هدوم", "طيارة", "عجل", "سحّاب"]
+  },
+  {
+    "id": "forbidden-screwdriver",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "مفك",
+    "banned": ["مسمار", "ربط", "إيد", "تصليح"]
+  },
+  {
+    "id": "forbidden-hammer",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "شاكوش",
+    "banned": ["مسمار", "دق", "حيطة", "إيد"]
+  },
+  {
+    "id": "forbidden-pliers",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "كماشة",
+    "banned": ["مسك", "سلك", "حديد", "إيد"]
+  },
+  {
+    "id": "forbidden-ladder",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "سلم",
+    "banned": ["طول", "سطح", "درجات", "طلوع"]
+  },
+  {
+    "id": "forbidden-saw",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "منشار",
+    "banned": ["خشب", "قطع", "سنون", "إيد"]
+  },
+  {
+    "id": "forbidden-drill",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "شنيور",
+    "banned": ["خرم", "حيطة", "كهربا", "مسمار"]
+  },
+  {
+    "id": "forbidden-passport",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "جواز سفر",
+    "banned": ["طيارة", "ختم", "صورة", "بلد"]
+  },
+  {
+    "id": "forbidden-wrench",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "مفتاح إنجليزي",
+    "banned": ["صامولة", "ربط", "حديد", "تصليح"]
+  },
+  {
+    "id": "forbidden-spirit-level",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "ميزان مية",
+    "banned": ["حيطة", "فقاعة", "مظبوط", "استواء"]
+  },
+  {
+    "id": "forbidden-tape-measure",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "متر قياس",
+    "banned": ["طول", "شريط", "أرقام", "جيب"]
+  },
+  {
+    "id": "forbidden-glue-gun",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "مسدس شمع",
+    "banned": ["لزق", "سخن", "بلاستيك", "تصليح"]
+  },
+  {
+    "id": "forbidden-elec-tape",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "شريط لحام",
+    "banned": ["سلك", "عزل", "كهربا", "لزق"]
+  },
+  {
+    "id": "forbidden-trowel",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "مسطرين",
+    "banned": ["أسمنت", "حيطة", "محارة", "إيد"]
+  },
+  {
+    "id": "forbidden-sleeping-bag",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "كيس نوم",
+    "banned": ["خيمة", "برد", "سفر", "دفا"]
+  },
+  {
+    "id": "forbidden-travel-adapter",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "محول كهربا",
+    "banned": ["فيشة", "سفر", "بلد", "شحن"]
+  },
+  {
+    "id": "forbidden-port",
+    "level": 1,
+    "category": "أماكن",
+    "word": "مينا",
+    "banned": ["مراكب", "بحر", "سفن", "بضاعة"]
+  },
+  {
+    "id": "forbidden-ras-elbar",
+    "level": 1,
+    "category": "أماكن",
+    "word": "رأس البر",
+    "banned": ["بحر", "نيل", "مصيف", "عشة"]
+  },
+  {
+    "id": "forbidden-nubia",
+    "level": 1,
+    "category": "أماكن",
+    "word": "النوبة",
+    "banned": ["نيل", "بيوت", "ألوان", "جنوب"]
+  },
+  {
+    "id": "forbidden-elgouna",
+    "level": 1,
+    "category": "أماكن",
+    "word": "الجونة",
+    "banned": ["بحر", "فنادق", "مارينا", "غوص"]
+  },
+  {
+    "id": "forbidden-hurghada",
+    "level": 1,
+    "category": "أماكن",
+    "word": "الغردقة",
+    "banned": ["بحر", "مراكب", "فنادق", "صيف"]
+  },
+  {
+    "id": "forbidden-arish",
+    "level": 1,
+    "category": "أماكن",
+    "word": "العريش",
+    "banned": ["بحر", "نخل", "سينا", "شط"]
+  },
+  {
+    "id": "forbidden-dahab",
+    "level": 1,
+    "category": "أماكن",
+    "word": "دهب",
+    "banned": ["بحر", "غوص", "هدوء", "سينا"]
+  },
+  {
+    "id": "forbidden-rest-stop",
+    "level": 2,
+    "category": "أماكن",
+    "word": "استراحة طريق",
+    "banned": ["سفر", "قهوة", "عربية", "وقفة"]
+  },
+  {
+    "id": "forbidden-boat-pier",
+    "level": 2,
+    "category": "أماكن",
+    "word": "مرسى مراكب",
+    "banned": ["نيل", "فلوكة", "مية", "ضفة"]
+  },
+  {
+    "id": "forbidden-ain-sokhna",
+    "level": 2,
+    "category": "أماكن",
+    "word": "العين السخنة",
+    "banned": ["بحر", "قريبة", "فنادق", "طريق"]
+  },
+  {
+    "id": "forbidden-marsa-alam",
+    "level": 2,
+    "category": "أماكن",
+    "word": "مرسى علم",
+    "banned": ["بحر", "غوص", "شعاب", "هدوء"]
+  },
+  {
+    "id": "forbidden-taba",
+    "level": 2,
+    "category": "أماكن",
+    "word": "طابا",
+    "banned": ["بحر", "قلعة", "خليج", "سينا"]
+  },
+  {
+    "id": "forbidden-wadi-rayan",
+    "level": 2,
+    "category": "أماكن",
+    "word": "وادي الريان",
+    "banned": ["شلالات", "بحيرة", "صحرا", "تخييم"]
+  },
+  {
+    "id": "forbidden-st-catherine",
+    "level": 2,
+    "category": "أماكن",
+    "word": "سانت كاترين",
+    "banned": ["جبل", "دير", "تلج", "سينا"]
+  },
+  {
+    "id": "forbidden-bahariya-oasis",
+    "level": 3,
+    "category": "أماكن",
+    "word": "الواحات البحرية",
+    "banned": ["صحرا", "كثبان", "عيون", "سفر"]
+  },
+  {
+    "id": "forbidden-ras-mohamed",
+    "level": 3,
+    "category": "أماكن",
+    "word": "محمية رأس محمد",
+    "banned": ["شعاب", "سمك", "غوص", "طبيعة"]
+  },
+  {
+    "id": "forbidden-ketchup",
+    "level": 1,
+    "category": "أكل",
+    "word": "كاتشب",
+    "banned": ["طماطم", "بطاطس", "أحمر", "إزازة"]
+  },
+  {
+    "id": "forbidden-pickles",
+    "level": 1,
+    "category": "أكل",
+    "word": "مخلل",
+    "banned": ["خيار", "ملح", "حامض", "برطمان"]
+  },
+  {
+    "id": "forbidden-olives",
+    "level": 1,
+    "category": "أكل",
+    "word": "زيتون",
+    "banned": ["أخضر", "أسود", "بيتزا", "ملح"]
+  },
+  {
+    "id": "forbidden-almonds",
+    "level": 1,
+    "category": "أكل",
+    "word": "لوز",
+    "banned": ["مكسرات", "رمضان", "قشر", "أبيض"]
+  },
+  {
+    "id": "forbidden-hazelnuts",
+    "level": 1,
+    "category": "أكل",
+    "word": "بندق",
+    "banned": ["مكسرات", "شوكولاتة", "قشر", "بني"]
+  },
+  {
+    "id": "forbidden-cumin",
+    "level": 1,
+    "category": "أكل",
+    "word": "كمون",
+    "banned": ["بهارات", "عدس", "ريحة", "مطحون"]
+  },
+  {
+    "id": "forbidden-chili",
+    "level": 1,
+    "category": "أكل",
+    "word": "شطة",
+    "banned": ["حامي", "أحمر", "فلفل", "نار"]
+  },
+  {
+    "id": "forbidden-mayonnaise",
+    "level": 1,
+    "category": "أكل",
+    "word": "مايونيز",
+    "banned": ["بيض", "زيت", "أبيض", "سلطة"]
+  },
+  {
+    "id": "forbidden-black-pepper",
+    "level": 2,
+    "category": "أكل",
+    "word": "فلفل أسود",
+    "banned": ["بهار", "حامي", "مطحون", "عطسة"]
+  },
+  {
+    "id": "forbidden-turmeric",
+    "level": 2,
+    "category": "أكل",
+    "word": "كركم",
+    "banned": ["أصفر", "هندي", "بهار", "رز"]
+  },
+  {
+    "id": "forbidden-paprika",
+    "level": 2,
+    "category": "أكل",
+    "word": "بابريكا",
+    "banned": ["أحمر", "بهار", "حلو", "مدخنة"]
+  },
+  {
+    "id": "forbidden-ginger",
+    "level": 2,
+    "category": "أكل",
+    "word": "زنجبيل",
+    "banned": ["حامي", "شاي", "جذر", "ليمون"]
+  },
+  {
+    "id": "forbidden-sunflower-seeds",
+    "level": 2,
+    "category": "أكل",
+    "word": "لب سوري",
+    "banned": ["تسالي", "قزقزة", "ملح", "أسود"]
+  },
+  {
+    "id": "forbidden-peanuts",
+    "level": 2,
+    "category": "أكل",
+    "word": "سوداني",
+    "banned": ["قشر", "تسالي", "مملح", "محمص"]
+  },
+  {
+    "id": "forbidden-pistachios",
+    "level": 2,
+    "category": "أكل",
+    "word": "فستق",
+    "banned": ["أخضر", "مكسرات", "غالي", "قشر"]
+  },
+  {
+    "id": "forbidden-mustard",
+    "level": 2,
+    "category": "أكل",
+    "word": "مستردة",
+    "banned": ["أصفر", "حامي", "هوت دوج", "خردل"]
+  },
+  {
+    "id": "forbidden-cardamom",
+    "level": 3,
+    "category": "أكل",
+    "word": "حبهان",
+    "banned": ["قهوة", "بهار", "أخضر", "ريحة"]
+  },
+  {
+    "id": "forbidden-bay-leaves",
+    "level": 3,
+    "category": "أكل",
+    "word": "ورق لورا",
+    "banned": ["شوربة", "لحمة", "ريحة", "غار"]
+  },
+  {
+    "id": "forbidden-championship",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "بطولة",
+    "banned": ["كاس", "فريق", "فوز", "ميدالية"]
+  },
+  {
+    "id": "forbidden-league",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "دوري",
+    "banned": ["نقاط", "جدول", "فرق", "موسم"]
+  },
+  {
+    "id": "forbidden-warmup",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "تسخين",
+    "banned": ["عضلات", "جري", "ماتش", "لياقة"]
+  },
+  {
+    "id": "forbidden-training",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "تدريب",
+    "banned": ["لياقة", "تمرين", "ملعب", "تعب"]
+  },
+  {
+    "id": "forbidden-final",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "نهائي",
+    "banned": ["كاس", "أخير", "فوز", "جمهور"]
+  },
+  {
+    "id": "forbidden-world-cup",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "كاس العالم",
+    "banned": ["كورة", "منتخب", "أربع سنين", "بلد"]
+  },
+  {
+    "id": "forbidden-cooking-contest",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "مسابقة طبخ",
+    "banned": ["شيف", "أكل", "لجنة", "جايزة"]
+  },
+  {
+    "id": "forbidden-qualifiers",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "تصفيات",
+    "banned": ["تأهل", "منتخب", "مجموعات", "خروج"]
+  },
+  {
+    "id": "forbidden-derby",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "ديربي",
+    "banned": ["أهلي", "زمالك", "قمة", "جمهور"]
+  },
+  {
+    "id": "forbidden-training-camp",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "معسكر",
+    "banned": ["إقامة", "فريق", "سفر", "مغلق"]
+  },
+  {
+    "id": "forbidden-horse-race",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "سباق خيل",
+    "banned": ["حصان", "فارس", "مضمار", "سرعة"]
+  },
+  {
+    "id": "forbidden-piano-lesson",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "درس بيانو",
+    "banned": ["مفاتيح", "مزيكا", "نوتة", "صوابع"]
+  },
+  {
+    "id": "forbidden-clasico",
+    "level": 3,
+    "category": "مناسبات",
+    "word": "كلاسيكو",
+    "banned": ["ريال", "برشلونة", "إسبانيا", "قمة"]
+  },
+  {
+    "id": "forbidden-ramadan-league",
+    "level": 3,
+    "category": "مناسبات",
+    "word": "دورة رمضانية",
+    "banned": ["كورة", "سحور", "حارة", "شباب"]
+  },
+  {
+    "id": "forbidden-farewell-match",
+    "level": 3,
+    "category": "مناسبات",
+    "word": "ماتش اعتزال",
+    "banned": ["وداع", "نجم", "آخر", "تكريم"]
+  },
+  {
+    "id": "forbidden-footballer",
+    "level": 1,
+    "category": "ناس",
+    "word": "لاعب كورة",
+    "banned": ["جون", "فريق", "شورت", "تمرير"]
+  },
+  {
+    "id": "forbidden-goalkeeper",
+    "level": 1,
+    "category": "ناس",
+    "word": "حارس مرمى",
+    "banned": ["جون", "شبكة", "جوانتي", "صد"]
+  },
+  {
+    "id": "forbidden-team-captain",
+    "level": 1,
+    "category": "ناس",
+    "word": "كابتن الفريق",
+    "banned": ["شارة", "قيادة", "دراع", "زمايل"]
+  },
+  {
+    "id": "forbidden-supporter",
+    "level": 1,
+    "category": "ناس",
+    "word": "مشجع",
+    "banned": ["مدرجات", "هتاف", "علم", "تذكرة"]
+  },
+  {
+    "id": "forbidden-basketball-player",
+    "level": 1,
+    "category": "ناس",
+    "word": "لاعب سلة",
+    "banned": ["باسكت", "طويل", "رمية", "شبكة"]
+  },
+  {
+    "id": "forbidden-runner",
+    "level": 1,
+    "category": "ناس",
+    "word": "عدّاء",
+    "banned": ["جري", "سرعة", "ماراثون", "حذاء"]
+  },
+  {
+    "id": "forbidden-boxer",
+    "level": 1,
+    "category": "ناس",
+    "word": "ملاكم",
+    "banned": ["جوانتي", "حلبة", "جولة", "وزن"]
+  },
+  {
+    "id": "forbidden-shepherd",
+    "level": 1,
+    "category": "ناس",
+    "word": "راعي غنم",
+    "banned": ["خروف", "عصاية", "جبل", "قطيع"]
+  },
+  {
+    "id": "forbidden-wrestler",
+    "level": 2,
+    "category": "ناس",
+    "word": "مصارع",
+    "banned": ["حلبة", "عضلات", "خصم", "جولة"]
+  },
+  {
+    "id": "forbidden-tennis-player",
+    "level": 2,
+    "category": "ناس",
+    "word": "لاعب تنس",
+    "banned": ["مضرب", "شبكة", "كورة", "إرسال"]
+  },
+  {
+    "id": "forbidden-horseman",
+    "level": 2,
+    "category": "ناس",
+    "word": "فارس",
+    "banned": ["حصان", "سرج", "لجام", "سباق"]
+  },
+  {
+    "id": "forbidden-archer",
+    "level": 2,
+    "category": "ناس",
+    "word": "رامي سهام",
+    "banned": ["قوس", "هدف", "تركيز", "دقة"]
+  },
+  {
+    "id": "forbidden-stamp-collector",
+    "level": 2,
+    "category": "ناس",
+    "word": "جامع طوابع",
+    "banned": ["ألبوم", "جوابات", "قديم", "هواية"]
+  },
+  {
+    "id": "forbidden-guitarist",
+    "level": 2,
+    "category": "ناس",
+    "word": "عازف جيتار",
+    "banned": ["أوتار", "مزيكا", "أغنية", "ريشة"]
+  },
+  {
+    "id": "forbidden-dog-trainer",
+    "level": 3,
+    "category": "ناس",
+    "word": "مدرب كلاب",
+    "banned": ["أوامر", "طاعة", "مكافأة", "سلسلة"]
+  },
+  {
+    "id": "forbidden-head-coach",
+    "level": 3,
+    "category": "ناس",
+    "word": "مدير فني",
+    "banned": ["مدرب", "تشكيل", "خطة", "دكة"]
+  },
+  {
+    "id": "forbidden-ball",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "كورة",
+    "banned": ["ملعب", "جون", "شوط", "مدورة"]
+  },
+  {
+    "id": "forbidden-chess",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "شطرنج",
+    "banned": ["ملك", "وزير", "رقعة", "حصان"]
+  },
+  {
+    "id": "forbidden-dominoes",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "دومينو",
+    "banned": ["نقط", "حجر", "قهوة", "ترابيزة"]
+  },
+  {
+    "id": "forbidden-cards",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "كوتشينة",
+    "banned": ["ورق", "آس", "ملك", "خلط"]
+  },
+  {
+    "id": "forbidden-cat",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "قطة",
+    "banned": ["مواء", "شنب", "لبن", "مخالب"]
+  },
+  {
+    "id": "forbidden-dog",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "كلب",
+    "banned": ["نباح", "وفاء", "سلسلة", "عظمة"]
+  },
+  {
+    "id": "forbidden-racket",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "مضرب",
+    "banned": ["كورة", "شبكة", "تنس", "إيد"]
+  },
+  {
+    "id": "forbidden-jump-rope",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "حبل نط",
+    "banned": ["قفز", "رياضة", "عد", "لياقة"]
+  },
+  {
+    "id": "forbidden-backgammon",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "طاولة",
+    "banned": ["زهر", "حجر", "قهوة", "لعب"]
+  },
+  {
+    "id": "forbidden-monopoly-game",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "بنك الحظ",
+    "banned": ["فلوس", "نرد", "بيوت", "إفلاس"]
+  },
+  {
+    "id": "forbidden-float-ring",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "عوامة",
+    "banned": ["بحر", "نفخ", "أطفال", "شط"]
+  },
+  {
+    "id": "forbidden-fishing-rod",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "صنارة",
+    "banned": ["سمك", "خيط", "طعم", "نيل"]
+  },
+  {
+    "id": "forbidden-birdcage",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "قفص عصافير",
+    "banned": ["ريش", "زقزقة", "بذور", "سلك"]
+  },
+  {
+    "id": "forbidden-punching-bag",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "كيس ملاكمة",
+    "banned": ["جوانتي", "تدريب", "رمل", "تعليق"]
+  },
+  {
+    "id": "forbidden-basketball-hoop",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "طوق سلة",
+    "banned": ["باسكت", "شبكة", "رمية", "طويل"]
+  },
+  {
+    "id": "forbidden-sudoku",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "سودوكو",
+    "banned": ["أرقام", "مربعات", "تسعة", "قلم"]
+  },
+  {
+    "id": "forbidden-rubiks-cube",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "مكعب روبيك",
+    "banned": ["ألوان", "لف", "وشوش", "صعب"]
+  },
+  {
+    "id": "forbidden-spinning-top",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "بلبل",
+    "banned": ["خيط", "دوران", "أرض", "لعب"]
+  },
+  {
+    "id": "forbidden-tug-of-war",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "شد الحبل",
+    "banned": ["فريقين", "قوة", "سحب", "خط"]
+  },
+  {
+    "id": "forbidden-stadium",
+    "level": 1,
+    "category": "أماكن",
+    "word": "استاد",
+    "banned": ["مدرجات", "جمهور", "ماتش", "نجيلة"]
+  },
+  {
+    "id": "forbidden-youth-center",
+    "level": 1,
+    "category": "أماكن",
+    "word": "مركز شباب",
+    "banned": ["ملعب", "أنشطة", "اشتراك", "حي"]
+  },
+  {
+    "id": "forbidden-gym",
+    "level": 1,
+    "category": "أماكن",
+    "word": "جيم",
+    "banned": ["حديد", "عضلات", "أجهزة", "اشتراك"]
+  },
+  {
+    "id": "forbidden-football-pitch",
+    "level": 1,
+    "category": "أماكن",
+    "word": "ملعب كورة",
+    "banned": ["نجيلة", "جون", "خطوط", "حكم"]
+  },
+  {
+    "id": "forbidden-running-track",
+    "level": 1,
+    "category": "أماكن",
+    "word": "مضمار",
+    "banned": ["جري", "لفات", "سباق", "عدائين"]
+  },
+  {
+    "id": "forbidden-boxing-ring",
+    "level": 1,
+    "category": "أماكن",
+    "word": "حلبة ملاكمة",
+    "banned": ["حبال", "جوانتي", "جمهور", "جرس"]
+  },
+  {
+    "id": "forbidden-bowling-alley",
+    "level": 2,
+    "category": "أماكن",
+    "word": "صالة بولينج",
+    "banned": ["كورة", "أصابع", "قوارير", "ممر"]
+  },
+  {
+    "id": "forbidden-squash-court",
+    "level": 2,
+    "category": "أماكن",
+    "word": "ملعب اسكواش",
+    "banned": ["حيطة", "مضرب", "كورة", "أوضة"]
+  },
+  {
+    "id": "forbidden-stable",
+    "level": 2,
+    "category": "أماكن",
+    "word": "إسطبل",
+    "banned": ["حصان", "تبن", "سرج", "ريحة"]
+  },
+  {
+    "id": "forbidden-pet-shop",
+    "level": 2,
+    "category": "أماكن",
+    "word": "محل حيوانات",
+    "banned": ["قطة", "كلب", "أكل", "أقفاص"]
+  },
+  {
+    "id": "forbidden-vet-clinic",
+    "level": 2,
+    "category": "أماكن",
+    "word": "عيادة بيطرية",
+    "banned": ["كلب", "تطعيم", "دكتور", "قطة"]
+  },
+  {
+    "id": "forbidden-yoga-studio",
+    "level": 2,
+    "category": "أماكن",
+    "word": "صالة يوجا",
+    "banned": ["هدوء", "سجادة", "تمدد", "مدربة"]
+  },
+  {
+    "id": "forbidden-apiary",
+    "level": 3,
+    "category": "أماكن",
+    "word": "منحل",
+    "banned": ["عسل", "خلايا", "شمع", "لسعة"]
+  },
+  {
+    "id": "forbidden-pigeon-tower",
+    "level": 3,
+    "category": "أماكن",
+    "word": "برج حمام",
+    "banned": ["سطح", "غية", "زغاليل", "طيران"]
+  },
+  {
+    "id": "forbidden-horse-club",
+    "level": 3,
+    "category": "أماكن",
+    "word": "نادي خيل",
+    "banned": ["حصان", "ركوب", "سرج", "خوذة"]
+  },
+  {
+    "id": "forbidden-tea",
+    "level": 1,
+    "category": "أكل",
+    "word": "شاي",
+    "banned": ["كوباية", "سخن", "سكر", "نعناع"]
+  },
+  {
+    "id": "forbidden-coffee",
+    "level": 1,
+    "category": "أكل",
+    "word": "قهوة",
+    "banned": ["فنجان", "بن", "سادة", "مظبوط"]
+  },
+  {
+    "id": "forbidden-instant-coffee",
+    "level": 1,
+    "category": "أكل",
+    "word": "نسكافيه",
+    "banned": ["فوري", "لبن", "مج", "صباح"]
+  },
+  {
+    "id": "forbidden-milk",
+    "level": 1,
+    "category": "أكل",
+    "word": "لبن",
+    "banned": ["أبيض", "بقرة", "كالسيوم", "فطار"]
+  },
+  {
+    "id": "forbidden-cocoa",
+    "level": 1,
+    "category": "أكل",
+    "word": "كاكاو",
+    "banned": ["شوكولاتة", "سخن", "بودرة", "مج"]
+  },
+  {
+    "id": "forbidden-milkshake",
+    "level": 1,
+    "category": "أكل",
+    "word": "ميلك شيك",
+    "banned": ["خلاط", "لبن", "فراولة", "شاليموه"]
+  },
+  {
+    "id": "forbidden-cappuccino",
+    "level": 2,
+    "category": "أكل",
+    "word": "كابتشينو",
+    "banned": ["رغوة", "لبن", "إيطالي", "فنجان"]
+  },
+  {
+    "id": "forbidden-espresso",
+    "level": 2,
+    "category": "أكل",
+    "word": "إسبريسو",
+    "banned": ["مركز", "صغير", "مر", "إيطالي"]
+  },
+  {
+    "id": "forbidden-anise-drink",
+    "level": 2,
+    "category": "أكل",
+    "word": "ينسون",
+    "banned": ["أعشاب", "مهدئ", "سخن", "بطن"]
+  },
+  {
+    "id": "forbidden-cinnamon",
+    "level": 2,
+    "category": "أكل",
+    "word": "قرفة",
+    "banned": ["توابل", "بني", "ريحة", "شتا"]
+  },
+  {
+    "id": "forbidden-moghat",
+    "level": 3,
+    "category": "أكل",
+    "word": "مغات",
+    "banned": ["ولادة", "سمسم", "سخن", "مكسرات"]
+  },
+  {
+    "id": "forbidden-caraway",
+    "level": 3,
+    "category": "أكل",
+    "word": "كراوية",
+    "banned": ["أعشاب", "هضم", "سخن", "بذور"]
+  },
+  {
+    "id": "forbidden-summering",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "مصيف",
+    "banned": ["بحر", "شط", "إجازة", "شنطة"]
+  },
+  {
+    "id": "forbidden-summer-break",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "إجازة الصيف",
+    "banned": ["مدرسة", "سفر", "بحر", "راحة"]
+  },
+  {
+    "id": "forbidden-movie-night",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "سهرة فيلم",
+    "banned": ["فشار", "كنبة", "ليل", "شاشة"]
+  },
+  {
+    "id": "forbidden-barbecue",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "باربكيو",
+    "banned": ["شواء", "لحمة", "فحم", "جنينة"]
+  },
+  {
+    "id": "forbidden-beach-camping",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "تخييم",
+    "banned": ["نجوم", "نار", "رمل", "شط"]
+  },
+  {
+    "id": "forbidden-live-stream",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "بث مباشر",
+    "banned": ["لايف", "جمهور", "كاميرا", "تعليقات"]
+  },
+  {
+    "id": "forbidden-presenter",
+    "level": 1,
+    "category": "ناس",
+    "word": "مذيع",
+    "banned": ["ميكروفون", "نشرة", "صوت", "تلفزيون"]
+  },
+  {
+    "id": "forbidden-gamer",
+    "level": 1,
+    "category": "ناس",
+    "word": "جيمر",
+    "banned": ["لعبة", "كمبيوتر", "سماعات", "فوز"]
+  },
+  {
+    "id": "forbidden-youtuber",
+    "level": 1,
+    "category": "ناس",
+    "word": "يوتيوبر",
+    "banned": ["فيديو", "مشتركين", "قناة", "تصوير"]
+  },
+  {
+    "id": "forbidden-actor",
+    "level": 1,
+    "category": "ناس",
+    "word": "ممثل",
+    "banned": ["فيلم", "مسرح", "دور", "كاميرا"]
+  },
+  {
+    "id": "forbidden-singer",
+    "level": 1,
+    "category": "ناس",
+    "word": "مغني",
+    "banned": ["أغنية", "صوت", "حفلة", "لحن"]
+  },
+  {
+    "id": "forbidden-swimmer",
+    "level": 1,
+    "category": "ناس",
+    "word": "سبّاح",
+    "banned": ["مية", "بسين", "عوامة", "سباق"]
+  },
+  {
+    "id": "forbidden-diver",
+    "level": 1,
+    "category": "ناس",
+    "word": "غوّاص",
+    "banned": ["بحر", "سمك", "أنبوبة", "عمق"]
+  },
+  {
+    "id": "forbidden-director",
+    "level": 2,
+    "category": "ناس",
+    "word": "مخرج",
+    "banned": ["فيلم", "كاميرا", "مشهد", "أكشن"]
+  },
+  {
+    "id": "forbidden-reporter",
+    "level": 2,
+    "category": "ناس",
+    "word": "مراسل",
+    "banned": ["خبر", "ميدان", "كاميرا", "بث"]
+  },
+  {
+    "id": "forbidden-editor",
+    "level": 2,
+    "category": "ناس",
+    "word": "مونتير",
+    "banned": ["فيديو", "قص", "لقطات", "برنامج"]
+  },
+  {
+    "id": "forbidden-cartoonist",
+    "level": 2,
+    "category": "ناس",
+    "word": "رسام كاريكاتير",
+    "banned": ["جريدة", "ضحك", "قلم", "وشوش"]
+  },
+  {
+    "id": "forbidden-commentator",
+    "level": 2,
+    "category": "ناس",
+    "word": "معلق رياضي",
+    "banned": ["ماتش", "كورة", "حماس", "ميكروفون"]
+  },
+  {
+    "id": "forbidden-screenwriter",
+    "level": 3,
+    "category": "ناس",
+    "word": "كاتب سيناريو",
+    "banned": ["فيلم", "حوار", "قصة", "مشاهد"]
+  },
+  {
+    "id": "forbidden-television",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "تلفزيون",
+    "banned": ["شاشة", "قنوات", "ريموت", "مسلسل"]
+  },
+  {
+    "id": "forbidden-computer",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "كمبيوتر",
+    "banned": ["شاشة", "كيبورد", "ماوس", "شغل"]
+  },
+  {
+    "id": "forbidden-tablet",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "تابلت",
+    "banned": ["شاشة", "لمس", "ألعاب", "قراءة"]
+  },
+  {
+    "id": "forbidden-headphones",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "سماعات",
+    "banned": ["ودن", "صوت", "موسيقى", "بلوتوث"]
+  },
+  {
+    "id": "forbidden-charger",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "شاحن",
+    "banned": ["بطارية", "كهربا", "موبايل", "فيشة"]
+  },
+  {
+    "id": "forbidden-camera",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "كاميرا",
+    "banned": ["صورة", "عدسة", "فلاش", "تصوير"]
+  },
+  {
+    "id": "forbidden-aircon",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "تكييف",
+    "banned": ["بارد", "صيف", "ريموت", "هوا"]
+  },
+  {
+    "id": "forbidden-vacuum",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "مكنسة كهربا",
+    "banned": ["تراب", "سجادة", "صوت", "تنضيف"]
+  },
+  {
+    "id": "forbidden-wifi",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "واي فاي",
+    "banned": ["نت", "راوتر", "باسورد", "إشارة"]
+  },
+  {
+    "id": "forbidden-power-bank",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "باور بانك",
+    "banned": ["بطارية", "شحن", "موبايل", "سفر"]
+  },
+  {
+    "id": "forbidden-flash-drive",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "فلاشة",
+    "banned": ["ملفات", "تخزين", "كمبيوتر", "صغيرة"]
+  },
+  {
+    "id": "forbidden-smart-watch",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "ساعة ذكية",
+    "banned": ["معصم", "نبض", "إشعارات", "رياضة"]
+  },
+  {
+    "id": "forbidden-keyboard",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "كيبورد",
+    "banned": ["حروف", "كتابة", "كمبيوتر", "أزرار"]
+  },
+  {
+    "id": "forbidden-microphone",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "ميكروفون",
+    "banned": ["صوت", "تسجيل", "غنا", "إذاعة"]
+  },
+  {
+    "id": "forbidden-microwave",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "ميكروويف",
+    "banned": ["تسخين", "أكل", "مطبخ", "وقت"]
+  },
+  {
+    "id": "forbidden-drone",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "درون",
+    "banned": ["طيارة", "كاميرا", "تصوير", "ريموت"]
+  },
+  {
+    "id": "forbidden-red-sea",
+    "level": 1,
+    "category": "أماكن",
+    "word": "البحر الأحمر",
+    "banned": ["شعاب", "غوص", "سمك", "مية"]
+  },
+  {
+    "id": "forbidden-swimming-pool",
+    "level": 1,
+    "category": "أماكن",
+    "word": "حمّام سباحة",
+    "banned": ["مية", "عوامة", "نط", "كلور"]
+  },
+  {
+    "id": "forbidden-studio",
+    "level": 1,
+    "category": "أماكن",
+    "word": "استوديو",
+    "banned": ["تصوير", "إضاءة", "كاميرا", "تسجيل"]
+  },
+  {
+    "id": "forbidden-theatre",
+    "level": 1,
+    "category": "أماكن",
+    "word": "مسرح",
+    "banned": ["ستارة", "جمهور", "تمثيل", "كراسي"]
+  },
+  {
+    "id": "forbidden-aquapark",
+    "level": 1,
+    "category": "أماكن",
+    "word": "أكوابارك",
+    "banned": ["زحليقة", "مية", "لعب", "صيف"]
+  },
+  {
+    "id": "forbidden-suez-canal",
+    "level": 2,
+    "category": "أماكن",
+    "word": "قناة السويس",
+    "banned": ["سفن", "عبور", "مية", "تجارة"]
+  },
+  {
+    "id": "forbidden-lake-qarun",
+    "level": 2,
+    "category": "أماكن",
+    "word": "بحيرة قارون",
+    "banned": ["سمك", "مية", "مركب", "فيوم"]
+  },
+  {
+    "id": "forbidden-aqaba-gulf",
+    "level": 3,
+    "category": "أماكن",
+    "word": "خليج العقبة",
+    "banned": ["بحر", "غوص", "جبال", "مية"]
+  },
+  {
+    "id": "forbidden-watermelon",
+    "level": 1,
+    "category": "أكل",
+    "word": "بطيخ",
+    "banned": ["أحمر", "صيف", "بذر", "قشرة"]
+  },
+  {
+    "id": "forbidden-pomegranate",
+    "level": 1,
+    "category": "أكل",
+    "word": "رمان",
+    "banned": ["حب", "أحمر", "عصير", "قشرة"]
+  },
+  {
+    "id": "forbidden-plum",
+    "level": 1,
+    "category": "أكل",
+    "word": "برقوق",
+    "banned": ["بنفسجي", "حلو", "بذر", "صيف"]
+  },
+  {
+    "id": "forbidden-fig",
+    "level": 1,
+    "category": "أكل",
+    "word": "تين",
+    "banned": ["برشومي", "مجفف", "حلو", "بذر"]
+  },
+  {
+    "id": "forbidden-eggplant",
+    "level": 1,
+    "category": "أكل",
+    "word": "بتنجان",
+    "banned": ["مسقعة", "محشي", "أسود", "مقلي"]
+  },
+  {
+    "id": "forbidden-sweet-potato",
+    "level": 1,
+    "category": "أكل",
+    "word": "بطاطا",
+    "banned": ["حلوة", "فرن", "شتا", "برتقالي"]
+  },
+  {
+    "id": "forbidden-peas",
+    "level": 1,
+    "category": "أكل",
+    "word": "بسلة",
+    "banned": ["خضرا", "جزر", "رز", "شوربة"]
+  },
+  {
+    "id": "forbidden-spinach",
+    "level": 1,
+    "category": "أكل",
+    "word": "سبانخ",
+    "banned": ["خضرا", "حديد", "طاجن", "ورق"]
+  },
+  {
+    "id": "forbidden-mish-cheese",
+    "level": 2,
+    "category": "أكل",
+    "word": "مشّ",
+    "banned": ["جبنة", "قديمة", "حادق", "فلاحي"]
+  },
+  {
+    "id": "forbidden-rice-casserole",
+    "level": 2,
+    "category": "أكل",
+    "word": "رز معمّر",
+    "banned": ["لبن", "قشطة", "فرن", "طاجن"]
+  },
+  {
+    "id": "forbidden-mombar",
+    "level": 2,
+    "category": "أكل",
+    "word": "ممبار",
+    "banned": ["محشي", "رز", "مقلي", "لحمة"]
+  },
+  {
+    "id": "forbidden-sardines",
+    "level": 2,
+    "category": "أكل",
+    "word": "سردين",
+    "banned": ["سمك", "علبة", "مملح", "زيت"]
+  },
+  {
+    "id": "forbidden-artichoke",
+    "level": 2,
+    "category": "أكل",
+    "word": "خرشوف",
+    "banned": ["قلب", "ورق", "محشي", "خضار"]
+  },
+  {
+    "id": "forbidden-pumpkin",
+    "level": 2,
+    "category": "أكل",
+    "word": "قرع عسلي",
+    "banned": ["برتقالي", "حلو", "بشاميل", "خريف"]
+  },
+  {
+    "id": "forbidden-black-honey",
+    "level": 2,
+    "category": "أكل",
+    "word": "عسل أسود",
+    "banned": ["قصب", "طحينة", "فطير", "حلو"]
+  },
+  {
+    "id": "forbidden-sycamore-fig",
+    "level": 3,
+    "category": "أكل",
+    "word": "جميز",
+    "banned": ["شجرة", "ثمرة", "قديم", "حلو"]
+  },
+  {
+    "id": "forbidden-wheat-harvest",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "حصاد القمح",
+    "banned": ["غيط", "سنابل", "دراس", "صيف"]
+  },
+  {
+    "id": "forbidden-cotton-picking",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "جني القطن",
+    "banned": ["أبيض", "غيط", "محصول", "خريف"]
+  },
+  {
+    "id": "forbidden-nile-flood",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "فيضان النيل",
+    "banned": ["مية", "صيف", "زيادة", "ضفاف"]
+  },
+  {
+    "id": "forbidden-bird-migration",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "هجرة الطيور",
+    "banned": ["سفر", "سما", "موسم", "أجنحة"]
+  },
+  {
+    "id": "forbidden-full-moon",
+    "level": 2,
+    "category": "مناسبات",
+    "word": "قمر ١٤",
+    "banned": ["بدر", "ليل", "نور", "سما"]
+  },
+  {
+    "id": "forbidden-lunar-eclipse",
+    "level": 3,
+    "category": "مناسبات",
+    "word": "خسوف القمر",
+    "banned": ["ظل", "ليل", "أرض", "أحمر"]
+  },
+  {
+    "id": "forbidden-farmer-grower",
+    "level": 1,
+    "category": "ناس",
+    "word": "فلاح",
+    "banned": ["غيط", "أرض", "محصول", "فاس"]
+  },
+  {
+    "id": "forbidden-gardener",
+    "level": 1,
+    "category": "ناس",
+    "word": "جنايني",
+    "banned": ["ورد", "شجر", "تقليم", "خرطوم"]
+  },
+  {
+    "id": "forbidden-blacksmith",
+    "level": 1,
+    "category": "ناس",
+    "word": "حدّاد",
+    "banned": ["نار", "مطرقة", "ورشة", "شرر"]
+  },
+  {
+    "id": "forbidden-sailor",
+    "level": 1,
+    "category": "ناس",
+    "word": "بحّار",
+    "banned": ["مركب", "موج", "شراع", "مينا"]
+  },
+  {
+    "id": "forbidden-spice-seller",
+    "level": 1,
+    "category": "ناس",
+    "word": "عطّار",
+    "banned": ["بهارات", "أعشاب", "ريحة", "محل"]
+  },
+  {
+    "id": "forbidden-village-mayor",
+    "level": 1,
+    "category": "ناس",
+    "word": "عمدة",
+    "banned": ["قرية", "دوار", "كبير", "بلد"]
+  },
+  {
+    "id": "forbidden-boatman",
+    "level": 1,
+    "category": "ناس",
+    "word": "مراكبي",
+    "banned": ["نيل", "مجداف", "شراع", "فلوكة"]
+  },
+  {
+    "id": "forbidden-miller",
+    "level": 2,
+    "category": "ناس",
+    "word": "طحّان",
+    "banned": ["قمح", "دقيق", "غلة", "عيش"]
+  },
+  {
+    "id": "forbidden-night-guard",
+    "level": 2,
+    "category": "ناس",
+    "word": "غفير",
+    "banned": ["حراسة", "ليل", "قرية", "دورية"]
+  },
+  {
+    "id": "forbidden-cow",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "بقرة",
+    "banned": ["لبن", "عجل", "علف", "زريبة"]
+  },
+  {
+    "id": "forbidden-horse",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "حصان",
+    "banned": ["سرج", "جري", "صهيل", "عربية"]
+  },
+  {
+    "id": "forbidden-duck",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "بطة",
+    "banned": ["مية", "بركة", "منقار", "ريش"]
+  },
+  {
+    "id": "forbidden-dove",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "حمامة",
+    "banned": ["سلام", "برج", "هديل", "طيران"]
+  },
+  {
+    "id": "forbidden-bee",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "نحلة",
+    "banned": ["عسل", "لسعة", "خلية", "ورد"]
+  },
+  {
+    "id": "forbidden-butterfly",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "فراشة",
+    "banned": ["جناح", "ألوان", "ورد", "شرنقة"]
+  },
+  {
+    "id": "forbidden-palm-tree",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "نخلة",
+    "banned": ["بلح", "جريد", "تمر", "ظل"]
+  },
+  {
+    "id": "forbidden-rainbow",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "قوس قزح",
+    "banned": ["مطر", "ألوان", "سما", "شمس"]
+  },
+  {
+    "id": "forbidden-buffalo",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "جاموسة",
+    "banned": ["لبن", "قشطة", "ترعة", "علف"]
+  },
+  {
+    "id": "forbidden-cattle-egret",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "أبو قردان",
+    "banned": ["أبيض", "غيط", "حشرات", "منقار"]
+  },
+  {
+    "id": "forbidden-hoopoe",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "هدهد",
+    "banned": ["تاج", "منقار", "مخطط", "طائر"]
+  },
+  {
+    "id": "forbidden-waterwheel",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "ساقية",
+    "banned": ["مية", "ترعة", "عجل", "خشب"]
+  },
+  {
+    "id": "forbidden-plow",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "محراث",
+    "banned": ["أرض", "تقليب", "جرار", "حديد"]
+  },
+  {
+    "id": "forbidden-fishing-net",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "شبكة صيد",
+    "banned": ["سمك", "بحر", "خيوط", "مركب"]
+  },
+  {
+    "id": "forbidden-sunflower",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "عباد الشمس",
+    "banned": ["أصفر", "بذر", "زيت", "طويل"]
+  },
+  {
+    "id": "forbidden-frost",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "صقيع",
+    "banned": ["برد", "تلج", "فجر", "زرع"]
+  },
+  {
+    "id": "forbidden-shadouf",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "شادوف",
+    "banned": ["مية", "نيل", "خشب", "رفع"]
+  },
+  {
+    "id": "forbidden-willow-tree",
+    "level": 3,
+    "category": "حياتنا",
+    "word": "صفصافة",
+    "banned": ["شجر", "ضفة", "ظل", "ورق"]
+  },
+  {
+    "id": "forbidden-field-plot",
+    "level": 1,
+    "category": "أماكن",
+    "word": "غيط",
+    "banned": ["زرع", "أخضر", "محصول", "ترعة"]
+  },
+  {
+    "id": "forbidden-canal",
+    "level": 1,
+    "category": "أماكن",
+    "word": "ترعة",
+    "banned": ["مية", "ري", "ضفة", "كوبري"]
+  },
+  {
+    "id": "forbidden-water-well",
+    "level": 1,
+    "category": "أماكن",
+    "word": "بير مية",
+    "banned": ["حفر", "دلو", "عميق", "صحرا"]
+  },
+  {
+    "id": "forbidden-silo",
+    "level": 1,
+    "category": "أماكن",
+    "word": "صومعة",
+    "banned": ["قمح", "غلة", "مخزن", "برج"]
+  },
+  {
+    "id": "forbidden-wadi-natrun",
+    "level": 2,
+    "category": "أماكن",
+    "word": "وادي النطرون",
+    "banned": ["أديرة", "ملح", "بحيرات", "صحرا"]
+  },
+  {
+    "id": "forbidden-lake-nasser",
+    "level": 2,
+    "category": "أماكن",
+    "word": "بحيرة ناصر",
+    "banned": ["أسوان", "سد", "سمك", "مراكب"]
+  },
+  {
+    "id": "forbidden-white-desert",
+    "level": 2,
+    "category": "أماكن",
+    "word": "الصحراء البيضاء",
+    "banned": ["طباشير", "صخور", "فرافرة", "رمل"]
+  },
+  {
+    "id": "forbidden-pizza",
+    "level": 1,
+    "category": "أكل",
+    "word": "بيتزا",
+    "banned": ["عجينة", "جبنة", "صلصة", "إيطاليا"]
+  },
+  {
+    "id": "forbidden-burger",
+    "level": 1,
+    "category": "أكل",
+    "word": "برجر",
+    "banned": ["لحمة", "عيش", "خس", "بطاطس"]
+  },
+  {
+    "id": "forbidden-hot-dog",
+    "level": 1,
+    "category": "أكل",
+    "word": "هوت دوج",
+    "banned": ["ساندويتش", "خردل", "كاتشب", "عيش"]
+  },
+  {
+    "id": "forbidden-noodles",
+    "level": 1,
+    "category": "أكل",
+    "word": "نودلز",
+    "banned": ["مكرونة", "صيني", "شوربة", "عيدان"]
+  },
+  {
+    "id": "forbidden-caesar-salad",
+    "level": 1,
+    "category": "أكل",
+    "word": "سلطة سيزر",
+    "banned": ["خس", "فراخ", "صوص", "جبنة"]
+  },
+  {
+    "id": "forbidden-donuts",
+    "level": 1,
+    "category": "أكل",
+    "word": "دوناتس",
+    "banned": ["عجينة", "سكر", "مقلية", "شوكولاتة"]
+  },
+  {
+    "id": "forbidden-crepe",
+    "level": 1,
+    "category": "أكل",
+    "word": "كريب",
+    "banned": ["فرنسا", "رقيق", "حلو", "جبنة"]
+  },
+  {
+    "id": "forbidden-waffle",
+    "level": 1,
+    "category": "أكل",
+    "word": "وافل",
+    "banned": ["عسل", "مربعة", "فطار", "عجينة"]
+  },
+  {
+    "id": "forbidden-sushi",
+    "level": 2,
+    "category": "أكل",
+    "word": "سوشي",
+    "banned": ["يابان", "سمك", "رز", "صويا"]
+  },
+  {
+    "id": "forbidden-lasagna",
+    "level": 2,
+    "category": "أكل",
+    "word": "لازانيا",
+    "banned": ["طبقات", "بشاميل", "لحمة", "إيطاليا"]
+  },
+  {
+    "id": "forbidden-pancake",
+    "level": 2,
+    "category": "أكل",
+    "word": "بان كيك",
+    "banned": ["فطار", "عسل", "طاسة", "عجينة"]
+  },
+  {
+    "id": "forbidden-cheesecake",
+    "level": 2,
+    "category": "أكل",
+    "word": "تشيز كيك",
+    "banned": ["جبنة", "فراولة", "حلو", "بسكوت"]
+  },
+  {
+    "id": "forbidden-brownies",
+    "level": 2,
+    "category": "أكل",
+    "word": "براونيز",
+    "banned": ["شوكولاتة", "كيكة", "مربعة", "حلو"]
+  },
+  {
+    "id": "forbidden-sambousek",
+    "level": 2,
+    "category": "أكل",
+    "word": "سمبوسك",
+    "banned": ["مثلث", "مقلي", "لحمة", "جبنة"]
+  },
+  {
+    "id": "forbidden-sales",
+    "level": 1,
+    "category": "مناسبات",
+    "word": "تخفيضات",
+    "banned": ["خصم", "سعر", "محل", "شرا"]
+  },
+  {
+    "id": "forbidden-manager",
+    "level": 1,
+    "category": "ناس",
+    "word": "مدير",
+    "banned": ["مكتب", "أوامر", "شركة", "اجتماع"]
+  },
+  {
+    "id": "forbidden-accountant",
+    "level": 1,
+    "category": "ناس",
+    "word": "محاسب",
+    "banned": ["فلوس", "أرقام", "ضرايب", "دفتر"]
+  },
+  {
+    "id": "forbidden-engineer",
+    "level": 1,
+    "category": "ناس",
+    "word": "مهندس",
+    "banned": ["موقع", "رسم", "بناء", "مشروع"]
+  },
+  {
+    "id": "forbidden-lawyer",
+    "level": 1,
+    "category": "ناس",
+    "word": "محامي",
+    "banned": ["محكمة", "قضية", "قانون", "دفاع"]
+  },
+  {
+    "id": "forbidden-secretary",
+    "level": 1,
+    "category": "ناس",
+    "word": "سكرتير",
+    "banned": ["مواعيد", "مكالمات", "أوراق", "مكتب"]
+  },
+  {
+    "id": "forbidden-employee",
+    "level": 1,
+    "category": "ناس",
+    "word": "موظف",
+    "banned": ["مكتب", "مرتب", "دوام", "شركة"]
+  },
+  {
+    "id": "forbidden-customer",
+    "level": 1,
+    "category": "ناس",
+    "word": "زبون",
+    "banned": ["شرا", "محل", "فلوس", "طلب"]
+  },
+  {
+    "id": "forbidden-translator",
+    "level": 2,
+    "category": "ناس",
+    "word": "مترجم",
+    "banned": ["لغة", "إنجليزي", "كلمات", "نص"]
+  },
+  {
+    "id": "forbidden-mouse",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "ماوس",
+    "banned": ["كمبيوتر", "نقرة", "سلك", "مؤشر"]
+  },
+  {
+    "id": "forbidden-doc-scanner",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "سكانر",
+    "banned": ["ورق", "نسخ", "صورة", "كمبيوتر"]
+  },
+  {
+    "id": "forbidden-wallet",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "محفظة",
+    "banned": ["فلوس", "جيب", "كروت", "جلد"]
+  },
+  {
+    "id": "forbidden-money",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "فلوس",
+    "banned": ["شرا", "بنك", "محفظة", "مرتب"]
+  },
+  {
+    "id": "forbidden-invoice",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "فاتورة",
+    "banned": ["دفع", "مبلغ", "كهربا", "مية"]
+  },
+  {
+    "id": "forbidden-salary",
+    "level": 1,
+    "category": "حياتنا",
+    "word": "مرتب",
+    "banned": ["شهر", "شغل", "فلوس", "بنك"]
+  },
+  {
+    "id": "forbidden-ballpoint-pen",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "قلم جاف",
+    "banned": ["حبر", "كتابة", "توقيع", "أزرق"]
+  },
+  {
+    "id": "forbidden-safe",
+    "level": 2,
+    "category": "حياتنا",
+    "word": "خزنة",
+    "banned": ["فلوس", "قفل", "حديد", "سر"]
+  },
+  {
+    "id": "forbidden-mall",
+    "level": 1,
+    "category": "أماكن",
+    "word": "مول",
+    "banned": ["محلات", "شرا", "سينما", "كافيه"]
+  },
+  {
+    "id": "forbidden-bank",
+    "level": 1,
+    "category": "أماكن",
+    "word": "بنك",
+    "banned": ["فلوس", "حساب", "قرض", "صراف"]
+  },
+  {
+    "id": "forbidden-hospital",
+    "level": 1,
+    "category": "أماكن",
+    "word": "مستشفى",
+    "banned": ["دكتور", "علاج", "طوارئ", "سرير"]
+  },
+  {
+    "id": "forbidden-post-office",
+    "level": 1,
+    "category": "أماكن",
+    "word": "مكتب بريد",
+    "banned": ["جواب", "طرد", "طابع", "إرسال"]
+  },
+  {
+    "id": "forbidden-supermarket",
+    "level": 1,
+    "category": "أماكن",
+    "word": "سوبر ماركت",
+    "banned": ["بقالة", "شرا", "عربة", "رفوف"]
+  },
+  {
+    "id": "forbidden-hotel",
+    "level": 1,
+    "category": "أماكن",
+    "word": "فندق",
+    "banned": ["أوضة", "سفر", "استقبال", "سرير"]
+  },
+  {
+    "id": "forbidden-clothing-shop",
+    "level": 1,
+    "category": "أماكن",
+    "word": "محل هدوم",
+    "banned": ["قياس", "فستان", "قميص", "شرا"]
+  },
+  {
+    "id": "forbidden-eiffel-tower",
+    "level": 2,
+    "category": "أماكن",
+    "word": "برج إيفل",
+    "banned": ["باريس", "فرنسا", "حديد", "عالي"]
+  },
+  {
+    "id": "forbidden-liberty-statue",
+    "level": 2,
+    "category": "أماكن",
+    "word": "تمثال الحرية",
+    "banned": ["أمريكا", "نيويورك", "شعلة", "تاج"]
+  },
+  {
+    "id": "forbidden-great-wall",
+    "level": 2,
+    "category": "أماكن",
+    "word": "سور الصين",
+    "banned": ["طويل", "حجر", "آسيا", "تاريخ"]
+  },
+  {
+    "id": "forbidden-burj-khalifa",
+    "level": 2,
+    "category": "أماكن",
+    "word": "برج خليفة",
+    "banned": ["دبي", "عالي", "إمارات", "سحاب"]
+  },
+  {
+    "id": "forbidden-leaning-tower",
+    "level": 3,
+    "category": "أماكن",
+    "word": "برج بيزا",
+    "banned": ["إيطاليا", "مايل", "رخام", "سياح"]
+  }
+]

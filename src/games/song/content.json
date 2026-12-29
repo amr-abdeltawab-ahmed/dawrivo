@@ -1,0 +1,2039 @@
+[
+  {
+    "id": "song-enta-omry",
+    "level": 1,
+    "category": "طرب",
+    "title": "إنت عمري",
+    "artist": "أم كلثوم"
+  },
+  {
+    "id": "song-nour-el-ain",
+    "level": 1,
+    "category": "بوب",
+    "title": "نور العين",
+    "artist": "عمرو دياب"
+  },
+  {
+    "id": "song-zourouni",
+    "level": 2,
+    "category": "تراث",
+    "title": "زوروني كل سنة مرة",
+    "artist": "سيد درويش"
+  },
+  {
+    "id": "song-mama-zamanha",
+    "level": 1,
+    "category": "أطفال",
+    "title": "ماما زمانها جاية",
+    "artist": "محمد فوزي"
+  },
+  {
+    "id": "song-ahwak",
+    "level": 1,
+    "category": "طرب",
+    "title": "أهواك",
+    "artist": "عبد الحليم حافظ"
+  },
+  {
+    "id": "song-wahawy",
+    "level": 1,
+    "category": "مناسبات",
+    "title": "وحوي يا وحوي",
+    "artist": "أحمد عبد القادر"
+  },
+  {
+    "id": "song-fingan",
+    "level": 3,
+    "category": "طرب",
+    "title": "قارئة الفنجان",
+    "artist": "عبد الحليم حافظ"
+  },
+  {
+    "id": "song-alf-leila",
+    "level": 2,
+    "category": "طرب",
+    "title": "ألف ليلة وليلة",
+    "artist": "أم كلثوم"
+  },
+  {
+    "id": "song-ya-habibti-ya-masr",
+    "level": 1,
+    "category": "وطني",
+    "title": "يا حبيبتي يا مصر",
+    "artist": "شادية"
+  },
+  {
+    "id": "song-tamally-maak",
+    "level": 1,
+    "category": "بوب",
+    "title": "تملي معاك",
+    "artist": "عمرو دياب"
+  },
+  {
+    "id": "song-sawah",
+    "level": 2,
+    "category": "طرب",
+    "title": "سواح",
+    "artist": "عبد الحليم حافظ"
+  },
+  {
+    "id": "song-el-helwa-di",
+    "level": 2,
+    "category": "تراث",
+    "title": "الحلوة دي",
+    "artist": "سيد درويش"
+  },
+  {
+    "id": "song-atlal",
+    "level": 2,
+    "category": "طرب",
+    "title": "الأطلال",
+    "artist": "أم كلثوم"
+  },
+  {
+    "id": "song-amal-hayati",
+    "level": 2,
+    "category": "طرب",
+    "title": "أمل حياتي",
+    "artist": "أم كلثوم"
+  },
+  {
+    "id": "song-seret-el-hob",
+    "level": 1,
+    "category": "طرب",
+    "title": "سيرة الحب",
+    "artist": "أم كلثوم"
+  },
+  {
+    "id": "song-gana-el-hawa",
+    "level": 1,
+    "category": "طرب",
+    "title": "جانا الهوى",
+    "artist": "عبد الحليم حافظ"
+  },
+  {
+    "id": "song-zay-el-hawa",
+    "level": 2,
+    "category": "طرب",
+    "title": "زي الهوا",
+    "artist": "عبد الحليم حافظ"
+  },
+  {
+    "id": "song-ana-alby-dalily",
+    "level": 2,
+    "category": "طرب",
+    "title": "أنا قلبي دليلي",
+    "artist": "ليلى مراد"
+  },
+  {
+    "id": "song-rabea",
+    "level": 2,
+    "category": "طرب",
+    "title": "الربيع",
+    "artist": "فريد الأطرش"
+  },
+  {
+    "id": "song-batwannes",
+    "level": 2,
+    "category": "طرب",
+    "title": "بتونس بيك",
+    "artist": "وردة"
+  },
+  {
+    "id": "song-oyoun-el-alb",
+    "level": 3,
+    "category": "طرب",
+    "title": "عيون القلب",
+    "artist": "نجاة الصغيرة"
+  },
+  {
+    "id": "song-mayyal",
+    "level": 2,
+    "category": "بوب",
+    "title": "ميال",
+    "artist": "عمرو دياب"
+  },
+  {
+    "id": "song-amarein",
+    "level": 2,
+    "category": "بوب",
+    "title": "قمرين",
+    "artist": "عمرو دياب"
+  },
+  {
+    "id": "song-lolaky",
+    "level": 1,
+    "category": "بوب",
+    "title": "لولاكي",
+    "artist": "علي حميدة"
+  },
+  {
+    "id": "song-zahma",
+    "level": 2,
+    "category": "بوب",
+    "title": "زحمة يا دنيا زحمة",
+    "artist": "أحمد عدوية"
+  },
+  {
+    "id": "song-shagar-el-lamoun",
+    "level": 3,
+    "category": "بوب",
+    "title": "شجر الليمون",
+    "artist": "محمد منير"
+  },
+  {
+    "id": "song-ah-we-noss",
+    "level": 1,
+    "category": "بوب",
+    "title": "آه ونص",
+    "artist": "نانسي عجرم"
+  },
+  {
+    "id": "song-ya-tabtab",
+    "level": 1,
+    "category": "بوب",
+    "title": "يا طبطب ودلع",
+    "artist": "نانسي عجرم"
+  },
+  {
+    "id": "song-sabry-alil",
+    "level": 1,
+    "category": "بوب",
+    "title": "صبري قليل",
+    "artist": "شيرين"
+  },
+  {
+    "id": "song-ah-ya-leil",
+    "level": 2,
+    "category": "بوب",
+    "title": "آه يا ليل",
+    "artist": "شيرين"
+  },
+  {
+    "id": "song-tel3et",
+    "level": 1,
+    "category": "تراث",
+    "title": "طلعت يا محلا نورها",
+    "artist": "سيد درويش"
+  },
+  {
+    "id": "song-salma",
+    "level": 2,
+    "category": "تراث",
+    "title": "سالمة يا سلامة",
+    "artist": "سيد درويش"
+  },
+  {
+    "id": "song-ahu-dah",
+    "level": 3,
+    "category": "تراث",
+    "title": "أهو ده اللي صار",
+    "artist": "سيد درويش"
+  },
+  {
+    "id": "song-oum-ya-masry",
+    "level": 3,
+    "category": "تراث",
+    "title": "قوم يا مصري",
+    "artist": "سيد درويش"
+  },
+  {
+    "id": "song-saken",
+    "level": 2,
+    "category": "تراث",
+    "title": "ساكن في حي السيدة",
+    "artist": "محمد عبد المطلب"
+  },
+  {
+    "id": "song-taht-el-shagar",
+    "level": 2,
+    "category": "تراث",
+    "title": "تحت الشجر يا وهيبة",
+    "artist": "محمد رشدي"
+  },
+  {
+    "id": "song-oyoun-bahia",
+    "level": 3,
+    "category": "تراث",
+    "title": "عيون بهية",
+    "artist": "محمد العزبي"
+  },
+  {
+    "id": "song-ya-helw-sabbah",
+    "level": 2,
+    "category": "تراث",
+    "title": "يا حلو صبّح",
+    "artist": "محمد قنديل"
+  },
+  {
+    "id": "song-dahab-el-leil",
+    "level": 1,
+    "category": "أطفال",
+    "title": "ذهب الليل",
+    "artist": "محمد فوزي"
+  },
+  {
+    "id": "song-shakhbat",
+    "level": 1,
+    "category": "أطفال",
+    "title": "شخبط شخابيط",
+    "artist": "نانسي عجرم"
+  },
+  {
+    "id": "song-sousa",
+    "level": 2,
+    "category": "أطفال",
+    "title": "سوسة",
+    "artist": "عفاف راضي"
+  },
+  {
+    "id": "song-ya-welad",
+    "level": 2,
+    "category": "مناسبات",
+    "title": "هاتوا الفوانيس يا ولاد",
+    "artist": "محمد فوزي"
+  },
+  {
+    "id": "song-ahlan-bel-eid",
+    "level": 1,
+    "category": "مناسبات",
+    "title": "أهلا بالعيد",
+    "artist": "صفاء أبو السعود"
+  },
+  {
+    "id": "song-ramadan-gana",
+    "level": 1,
+    "category": "مناسبات",
+    "title": "رمضان جانا",
+    "artist": "محمد عبد المطلب"
+  },
+  {
+    "id": "song-leilet-el-eid",
+    "level": 1,
+    "category": "مناسبات",
+    "title": "يا ليلة العيد",
+    "artist": "أم كلثوم"
+  },
+  {
+    "id": "song-dunya-rabie",
+    "level": 1,
+    "category": "مناسبات",
+    "title": "الدنيا ربيع",
+    "artist": "سعاد حسني"
+  },
+  {
+    "id": "song-marhab",
+    "level": 3,
+    "category": "مناسبات",
+    "title": "مرحب شهر الصوم",
+    "artist": "عبد العزيز محمود"
+  },
+  {
+    "id": "song-debla",
+    "level": 2,
+    "category": "مناسبات",
+    "title": "يا دبلة الخطوبة",
+    "artist": "شادية"
+  },
+  {
+    "id": "song-masr-khatry",
+    "level": 2,
+    "category": "وطني",
+    "title": "مصر التي في خاطري",
+    "artist": "أم كلثوم"
+  },
+  {
+    "id": "song-ahlef",
+    "level": 2,
+    "category": "وطني",
+    "title": "أحلف بسماها وبترابها",
+    "artist": "عبد الحليم حافظ"
+  },
+  {
+    "id": "song-rababa",
+    "level": 2,
+    "category": "وطني",
+    "title": "على الربابة",
+    "artist": "وردة"
+  },
+  {
+    "id": "song-masreyin",
+    "level": 2,
+    "category": "وطني",
+    "title": "المصريين أهمه",
+    "artist": "ياسمين الخيام"
+  },
+  {
+    "id": "song-nileha",
+    "level": 1,
+    "category": "وطني",
+    "title": "مشربتش من نيلها",
+    "artist": "شيرين"
+  },
+  {
+    "id": "song-aghla-esm",
+    "level": 3,
+    "category": "وطني",
+    "title": "يا أغلى اسم في الوجود",
+    "artist": "نجاح سلام"
+  },
+  {
+    "id": "song-ana-el-masry",
+    "level": 3,
+    "category": "وطني",
+    "title": "أنا المصري",
+    "artist": "سيد درويش"
+  },
+  {
+    "id": "song-helwa-ya-baladi",
+    "level": 1,
+    "category": "وطني",
+    "title": "حلوة يا بلدي",
+    "artist": "داليدا"
+  },
+  {
+    "id": "song-ali-sotak",
+    "level": 2,
+    "category": "بوب",
+    "title": "علي صوتك بالغنا",
+    "artist": "محمد منير"
+  },
+  {
+    "id": "song-baghbaghan",
+    "level": 2,
+    "category": "أطفال",
+    "title": "أنا عندي بغبغان",
+    "artist": "وردة"
+  },
+  {
+    "id": "song-geddo-ali",
+    "level": 2,
+    "category": "أطفال",
+    "title": "جدو علي",
+    "artist": "محمد ثروت"
+  },
+  {
+    "id": "song-habibet-baba",
+    "level": 2,
+    "category": "أطفال",
+    "title": "حبيبة بابا رشا",
+    "artist": "محمد ثروت"
+  },
+  {
+    "id": "song-rima",
+    "level": 2,
+    "category": "أطفال",
+    "title": "يلا تنام ريما",
+    "artist": "فيروز"
+  },
+  {
+    "id": "song-sit-el-habayeb",
+    "level": 1,
+    "category": "مناسبات",
+    "title": "ست الحبايب",
+    "artist": "فايزة أحمد"
+  },
+  {
+    "id": "song-lessa-badry",
+    "level": 2,
+    "category": "مناسبات",
+    "title": "والله لسه بدري يا شهر الصيام",
+    "artist": "شريفة فاضل"
+  },
+  {
+    "id": "song-beid-ank",
+    "level": 1,
+    "category": "طرب",
+    "title": "بعيد عنك",
+    "artist": "أم كلثوم"
+  },
+  {
+    "id": "song-ala-hasab-wedad",
+    "level": 1,
+    "category": "طرب",
+    "title": "على حسب وداد قلبي",
+    "artist": "عبد الحليم حافظ"
+  },
+  {
+    "id": "song-ya-mosafer-wahdak",
+    "level": 1,
+    "category": "طرب",
+    "title": "يا مسافر وحدك",
+    "artist": "محمد عبد الوهاب"
+  },
+  {
+    "id": "song-lola-el-malama",
+    "level": 1,
+    "category": "طرب",
+    "title": "لولا الملامة",
+    "artist": "وردة"
+  },
+  {
+    "id": "song-saken-osady",
+    "level": 1,
+    "category": "طرب",
+    "title": "ساكن قصادي",
+    "artist": "نجاة الصغيرة"
+  },
+  {
+    "id": "song-ana-alby-elayk-mayyal",
+    "level": 1,
+    "category": "طرب",
+    "title": "أنا قلبي إليك ميال",
+    "artist": "فايزة أحمد"
+  },
+  {
+    "id": "song-fakkarouni",
+    "level": 2,
+    "category": "طرب",
+    "title": "فكروني",
+    "artist": "أم كلثوم"
+  },
+  {
+    "id": "song-layaly-el-ons",
+    "level": 2,
+    "category": "طرب",
+    "title": "ليالي الأنس في فيينا",
+    "artist": "أسمهان"
+  },
+  {
+    "id": "song-yamma-el-amar",
+    "level": 2,
+    "category": "طرب",
+    "title": "يمه القمر ع الباب",
+    "artist": "فايزة أحمد"
+  },
+  {
+    "id": "song-hekayty-maa-el-zaman",
+    "level": 2,
+    "category": "طرب",
+    "title": "حكايتي مع الزمان",
+    "artist": "وردة"
+  },
+  {
+    "id": "song-ana-baashak-el-bahr",
+    "level": 2,
+    "category": "طرب",
+    "title": "أنا بعشق البحر",
+    "artist": "نجاة الصغيرة"
+  },
+  {
+    "id": "song-benady-alayk",
+    "level": 2,
+    "category": "طرب",
+    "title": "بنادي عليك",
+    "artist": "فريد الأطرش"
+  },
+  {
+    "id": "song-kol-dah-kan-leh",
+    "level": 3,
+    "category": "طرب",
+    "title": "كل ده كان ليه",
+    "artist": "محمد عبد الوهاب"
+  },
+  {
+    "id": "song-ya-habiby-taala",
+    "level": 3,
+    "category": "طرب",
+    "title": "يا حبيبي تعالى الحقني",
+    "artist": "أسمهان"
+  },
+  {
+    "id": "song-wadda-hawak",
+    "level": 3,
+    "category": "طرب",
+    "title": "ودع هواك",
+    "artist": "محمد عبد المطلب"
+  },
+  {
+    "id": "song-en-rah-mennak",
+    "level": 1,
+    "category": "طرب",
+    "title": "إن راح منك يا عين",
+    "artist": "شادية"
+  },
+  {
+    "id": "song-amma-barawa",
+    "level": 1,
+    "category": "طرب",
+    "title": "أما براوة",
+    "artist": "نجاة الصغيرة"
+  },
+  {
+    "id": "song-ya-wad-ya-teel",
+    "level": 1,
+    "category": "بوب",
+    "title": "يا واد يا تقيل",
+    "artist": "سعاد حسني"
+  },
+  {
+    "id": "song-ramsh-eino",
+    "level": 1,
+    "category": "طرب",
+    "title": "رمش عينه",
+    "artist": "محرم فؤاد"
+  },
+  {
+    "id": "song-talat-salamat",
+    "level": 1,
+    "category": "طرب",
+    "title": "تلات سلامات",
+    "artist": "محمد قنديل"
+  },
+  {
+    "id": "song-tamr-henna",
+    "level": 1,
+    "category": "طرب",
+    "title": "تمر حنة",
+    "artist": "فايزة أحمد"
+  },
+  {
+    "id": "song-besat-el-reeh",
+    "level": 1,
+    "category": "طرب",
+    "title": "بساط الريح",
+    "artist": "فريد الأطرش"
+  },
+  {
+    "id": "song-el-hob-gamil",
+    "level": 2,
+    "category": "طرب",
+    "title": "الحب جميل",
+    "artist": "ليلى مراد"
+  },
+  {
+    "id": "song-einy-betref",
+    "level": 2,
+    "category": "طرب",
+    "title": "عيني بترف",
+    "artist": "ليلى مراد"
+  },
+  {
+    "id": "song-mal-el-amar-malo",
+    "level": 2,
+    "category": "طرب",
+    "title": "مال القمر ماله",
+    "artist": "محمد فوزي"
+  },
+  {
+    "id": "song-habiby-we-enaya",
+    "level": 2,
+    "category": "طرب",
+    "title": "حبيبي وعينيا",
+    "artist": "محمد فوزي"
+  },
+  {
+    "id": "song-gamil-we-asmar",
+    "level": 2,
+    "category": "طرب",
+    "title": "جميل وأسمر",
+    "artist": "محمد قنديل"
+  },
+  {
+    "id": "song-ennaby",
+    "level": 2,
+    "category": "طرب",
+    "title": "عنابي",
+    "artist": "كارم محمود"
+  },
+  {
+    "id": "song-samra-ya-samra",
+    "level": 3,
+    "category": "طرب",
+    "title": "سمرا يا سمرا",
+    "artist": "كارم محمود"
+  },
+  {
+    "id": "song-ya-waheshny-rod",
+    "level": 3,
+    "category": "طرب",
+    "title": "يا واحشني رد عليا",
+    "artist": "محرم فؤاد"
+  },
+  {
+    "id": "song-adaweya",
+    "level": 1,
+    "category": "تراث",
+    "title": "عدوية",
+    "artist": "محمد رشدي"
+  },
+  {
+    "id": "song-kaab-el-ghazal",
+    "level": 1,
+    "category": "تراث",
+    "title": "كعب الغزال",
+    "artist": "محمد رشدي"
+  },
+  {
+    "id": "song-el-oqsor-baladna",
+    "level": 1,
+    "category": "تراث",
+    "title": "الأقصر بلدنا",
+    "artist": "محمد العزبي"
+  },
+  {
+    "id": "song-mandil-el-helw",
+    "level": 1,
+    "category": "تراث",
+    "title": "منديل الحلو",
+    "artist": "عبد العزيز محمود"
+  },
+  {
+    "id": "song-men-bahry",
+    "level": 1,
+    "category": "تراث",
+    "title": "من بحري وبنحبوه",
+    "artist": "هدى سلطان"
+  },
+  {
+    "id": "song-haret-el-saqqayin",
+    "level": 1,
+    "category": "تراث",
+    "title": "حارة السقايين",
+    "artist": "شريفة فاضل"
+  },
+  {
+    "id": "song-ya-aziz-einy",
+    "level": 1,
+    "category": "تراث",
+    "title": "يا عزيز عيني",
+    "artist": "سيد درويش"
+  },
+  {
+    "id": "song-ala-el-ramla",
+    "level": 2,
+    "category": "تراث",
+    "title": "ع الرملة",
+    "artist": "محمد رشدي"
+  },
+  {
+    "id": "song-amana-alayk-ya-leil",
+    "level": 2,
+    "category": "تراث",
+    "title": "أمانة عليك يا ليل طول",
+    "artist": "كارم محمود"
+  },
+  {
+    "id": "song-ya-hasdeen-el-nas",
+    "level": 3,
+    "category": "تراث",
+    "title": "يا حاسدين الناس",
+    "artist": "محمد عبد المطلب"
+  },
+  {
+    "id": "song-leh-ya-banafsag",
+    "level": 3,
+    "category": "تراث",
+    "title": "ليه يا بنفسج",
+    "artist": "صالح عبد الحي"
+  },
+  {
+    "id": "song-habibet-ommaha",
+    "level": 2,
+    "category": "أطفال",
+    "title": "حبيبة أمها",
+    "artist": "صباح"
+  },
+  {
+    "id": "song-ammourty-el-helwa",
+    "level": 2,
+    "category": "أطفال",
+    "title": "أمورتي الحلوة",
+    "artist": "صباح"
+  },
+  {
+    "id": "song-el-banat-el-banat",
+    "level": 1,
+    "category": "أطفال",
+    "title": "البنات البنات",
+    "artist": "سعاد حسني"
+  },
+  {
+    "id": "song-abgad-hawwaz",
+    "level": 1,
+    "category": "أطفال",
+    "title": "أبجد هوز",
+    "artist": "ليلى مراد"
+  },
+  {
+    "id": "song-hom-el-nom",
+    "level": 2,
+    "category": "أطفال",
+    "title": "هم النم",
+    "artist": "عفاف راضي"
+  },
+  {
+    "id": "song-aklak-menein-ya-batta",
+    "level": 2,
+    "category": "أطفال",
+    "title": "أكلك منين يا بطة",
+    "artist": "صباح"
+  },
+  {
+    "id": "song-sabah-el-kheir-ya-mawlati",
+    "level": 2,
+    "category": "أطفال",
+    "title": "صباح الخير يا مولاتي",
+    "artist": "سعاد حسني"
+  },
+  {
+    "id": "song-alo-alo-ehna-hina",
+    "level": 2,
+    "category": "أطفال",
+    "title": "ألو ألو إحنا هنا",
+    "artist": "شادية"
+  },
+  {
+    "id": "song-tout-tout",
+    "level": 2,
+    "category": "أطفال",
+    "title": "توت توت",
+    "artist": "عبد المنعم مدبولي"
+  },
+  {
+    "id": "song-doqqu-el-mazaher",
+    "level": 1,
+    "category": "مناسبات",
+    "title": "دقوا المزاهر",
+    "artist": "فريد الأطرش"
+  },
+  {
+    "id": "song-ma-tzawweqini-ya-mama",
+    "level": 1,
+    "category": "مناسبات",
+    "title": "ما تزوقيني يا ماما",
+    "artist": "مها صبري"
+  },
+  {
+    "id": "song-halou-ya-halou",
+    "level": 1,
+    "category": "مناسبات",
+    "title": "حالو يا حالو",
+    "artist": "صباح"
+  },
+  {
+    "id": "song-ahu-ge-ya-welad",
+    "level": 1,
+    "category": "مناسبات",
+    "title": "أهو جه يا ولاد",
+    "artist": "الثلاثي المرح"
+  },
+  {
+    "id": "song-mabrouk-alayk",
+    "level": 2,
+    "category": "مناسبات",
+    "title": "مبروك عليك يا معجباني",
+    "artist": "شريفة فاضل"
+  },
+  {
+    "id": "song-we-hayat-alby",
+    "level": 2,
+    "category": "مناسبات",
+    "title": "وحياة قلبي وأفراحه",
+    "artist": "عبد الحليم حافظ"
+  },
+  {
+    "id": "song-sebhet-ramadan",
+    "level": 2,
+    "category": "مناسبات",
+    "title": "سبحة رمضان",
+    "artist": "الثلاثي المرح"
+  },
+  {
+    "id": "song-ya-baraket-ramadan",
+    "level": 2,
+    "category": "مناسبات",
+    "title": "يا بركة رمضان",
+    "artist": "محمد رشدي"
+  },
+  {
+    "id": "song-wallah-beouda",
+    "level": 2,
+    "category": "مناسبات",
+    "title": "والله بعودة يا رمضان",
+    "artist": "محمد قنديل"
+  },
+  {
+    "id": "song-ya-rayhin-lennaby",
+    "level": 2,
+    "category": "مناسبات",
+    "title": "يا رايحين للنبي الغالي",
+    "artist": "ليلى مراد"
+  },
+  {
+    "id": "song-ya-umm-el-sabrin",
+    "level": 1,
+    "category": "وطني",
+    "title": "يا أم الصابرين",
+    "artist": "شادية"
+  },
+  {
+    "id": "song-helwet-belady-el-samra",
+    "level": 1,
+    "category": "وطني",
+    "title": "حلوة بلادي السمرا",
+    "artist": "وردة"
+  },
+  {
+    "id": "song-belady-belady",
+    "level": 1,
+    "category": "وطني",
+    "title": "بلادي بلادي",
+    "artist": "سيد درويش"
+  },
+  {
+    "id": "song-el-ard-betkallam-araby",
+    "level": 1,
+    "category": "وطني",
+    "title": "الأرض بتتكلم عربي",
+    "artist": "سيد مكاوي"
+  },
+  {
+    "id": "song-ya-habayeb-masr",
+    "level": 1,
+    "category": "وطني",
+    "title": "يا حبايب مصر",
+    "artist": "علية التونسية"
+  },
+  {
+    "id": "song-azima-ya-masr",
+    "level": 1,
+    "category": "وطني",
+    "title": "عظيمة يا مصر",
+    "artist": "وديع الصافي"
+  },
+  {
+    "id": "song-balady-ahbabtak",
+    "level": 2,
+    "category": "وطني",
+    "title": "بلدي أحببتك يا بلدي",
+    "artist": "محمد فوزي"
+  },
+  {
+    "id": "song-masr-heya-ommy",
+    "level": 2,
+    "category": "وطني",
+    "title": "مصر هي أمي",
+    "artist": "عفاف راضي"
+  },
+  {
+    "id": "song-mahlaha-eishet-el-fallah",
+    "level": 2,
+    "category": "وطني",
+    "title": "محلاها عيشة الفلاح",
+    "artist": "أسمهان"
+  },
+  {
+    "id": "song-ana-baashaqak-mayada",
+    "level": 1,
+    "category": "طرب",
+    "title": "أنا بعشقك",
+    "artist": "ميادة الحناوي"
+  },
+  {
+    "id": "song-tabeeb-jarrah-george",
+    "level": 1,
+    "category": "طرب",
+    "title": "طبيب جراح",
+    "artist": "جورج وسوف"
+  },
+  {
+    "id": "song-nesyanak-saab-hany",
+    "level": 1,
+    "category": "طرب",
+    "title": "نسيانك صعب أكيد",
+    "artist": "هاني شاكر"
+  },
+  {
+    "id": "song-ana-wa-layla-kazem",
+    "level": 1,
+    "category": "طرب",
+    "title": "أنا وليلى",
+    "artist": "كاظم الساهر"
+  },
+  {
+    "id": "song-arfa-ali-elhaggar",
+    "level": 2,
+    "category": "طرب",
+    "title": "عارفة",
+    "artist": "علي الحجار"
+  },
+  {
+    "id": "song-wahyati-endak-zekra",
+    "level": 1,
+    "category": "طرب",
+    "title": "وحياتي عندك",
+    "artist": "ذكرى"
+  },
+  {
+    "id": "song-el-hob-elli-kan-mayada",
+    "level": 2,
+    "category": "طرب",
+    "title": "الحب اللي كان",
+    "artist": "ميادة الحناوي"
+  },
+  {
+    "id": "song-kalam-elnas-george",
+    "level": 2,
+    "category": "طرب",
+    "title": "كلام الناس",
+    "artist": "جورج وسوف"
+  },
+  {
+    "id": "song-ala-eldahkaya-hany",
+    "level": 2,
+    "category": "طرب",
+    "title": "على الضحكاية",
+    "artist": "هاني شاكر"
+  },
+  {
+    "id": "song-zeedeny-eshqan-kazem",
+    "level": 2,
+    "category": "طرب",
+    "title": "زيديني عشقا",
+    "artist": "كاظم الساهر"
+  },
+  {
+    "id": "song-shantet-safar-angham",
+    "level": 2,
+    "category": "طرب",
+    "title": "شنطة سفر",
+    "artist": "أنغام"
+  },
+  {
+    "id": "song-sehrt-ellayl-george",
+    "level": 3,
+    "category": "طرب",
+    "title": "سهرت الليل",
+    "artist": "جورج وسوف"
+  },
+  {
+    "id": "song-ghalta-hany",
+    "level": 3,
+    "category": "طرب",
+    "title": "غلطة",
+    "artist": "هاني شاكر"
+  },
+  {
+    "id": "song-el-asamy-zekra",
+    "level": 3,
+    "category": "طرب",
+    "title": "الأسامي",
+    "artist": "ذكرى"
+  },
+  {
+    "id": "song-el-sood-eyouno-mostafa",
+    "level": 1,
+    "category": "بوب",
+    "title": "السود عيونه",
+    "artist": "مصطفى قمر"
+  },
+  {
+    "id": "song-sahrany-ehab",
+    "level": 1,
+    "category": "بوب",
+    "title": "سحراني",
+    "artist": "إيهاب توفيق"
+  },
+  {
+    "id": "song-el-hob-el-haqiqi-fouad",
+    "level": 1,
+    "category": "بوب",
+    "title": "الحب الحقيقي",
+    "artist": "محمد فؤاد"
+  },
+  {
+    "id": "song-awedouny-amr",
+    "level": 1,
+    "category": "بوب",
+    "title": "عودوني",
+    "artist": "عمرو دياب"
+  },
+  {
+    "id": "song-qalby-esheqha-ragheb",
+    "level": 1,
+    "category": "بوب",
+    "title": "قلبي عشقها",
+    "artist": "راغب علامة"
+  },
+  {
+    "id": "song-ayza-elradd-nawal",
+    "level": 1,
+    "category": "بوب",
+    "title": "عايزة الرد",
+    "artist": "نوال الزغبي"
+  },
+  {
+    "id": "song-sekket-elaasheqeen-mostafa",
+    "level": 2,
+    "category": "بوب",
+    "title": "سكة العاشقين",
+    "artist": "مصطفى قمر"
+  },
+  {
+    "id": "song-allah-alayk-ehab",
+    "level": 2,
+    "category": "بوب",
+    "title": "الله عليك يا سيدي",
+    "artist": "إيهاب توفيق"
+  },
+  {
+    "id": "song-fakrak-ya-naseeny-fouad",
+    "level": 2,
+    "category": "بوب",
+    "title": "فاكرك يا ناسيني",
+    "artist": "محمد فؤاد"
+  },
+  {
+    "id": "song-ya-omrena-amr",
+    "level": 2,
+    "category": "بوب",
+    "title": "يا عمرنا",
+    "artist": "عمرو دياب"
+  },
+  {
+    "id": "song-moghram-ya-layl-ragheb",
+    "level": 2,
+    "category": "بوب",
+    "title": "مغرم يا ليل",
+    "artist": "راغب علامة"
+  },
+  {
+    "id": "song-mesh-nazra-simon",
+    "level": 2,
+    "category": "بوب",
+    "title": "مش نظرة وابتسامة",
+    "artist": "سيمون"
+  },
+  {
+    "id": "song-ellayla-doub-mostafa",
+    "level": 3,
+    "category": "بوب",
+    "title": "الليلة دوب",
+    "artist": "مصطفى قمر"
+  },
+  {
+    "id": "song-ketab-hayaty-hassan",
+    "level": 1,
+    "category": "بوب",
+    "title": "كتاب حياتي يا عين",
+    "artist": "حسن الأسمر"
+  },
+  {
+    "id": "song-ellayla-ya-samra-mounir",
+    "level": 1,
+    "category": "بوب",
+    "title": "الليلة يا سمرا",
+    "artist": "محمد منير"
+  },
+  {
+    "id": "song-ma-tehsaboush-ya-banat",
+    "level": 2,
+    "category": "بوب",
+    "title": "ما تحسبوش يا بنات",
+    "artist": "فرقة المصريين"
+  },
+  {
+    "id": "song-elnar-elnar-hakim",
+    "level": 2,
+    "category": "بوب",
+    "title": "النار النار",
+    "artist": "حكيم"
+  },
+  {
+    "id": "song-mashyet-elsenyoura",
+    "level": 2,
+    "category": "بوب",
+    "title": "ماشية السنيورة",
+    "artist": "فرقة المصريين"
+  },
+  {
+    "id": "song-ya-sohabi-safaa",
+    "level": 2,
+    "category": "أطفال",
+    "title": "يا صحابي وصحباتي",
+    "artist": "صفاء أبو السعود"
+  },
+  {
+    "id": "song-bakkar-mounir",
+    "level": 1,
+    "category": "أطفال",
+    "title": "بكار",
+    "artist": "محمد منير"
+  },
+  {
+    "id": "song-kawkab-tany-medhat",
+    "level": 2,
+    "category": "بوب",
+    "title": "كوكب تاني",
+    "artist": "مدحت صالح"
+  },
+  {
+    "id": "song-bawabet-elhalawany-ali",
+    "level": 1,
+    "category": "بوب",
+    "title": "بوابة الحلواني",
+    "artist": "علي الحجار"
+  },
+  {
+    "id": "song-elmal-wel-banoun-ali",
+    "level": 1,
+    "category": "بوب",
+    "title": "المال والبنون",
+    "artist": "علي الحجار"
+  },
+  {
+    "id": "song-layaly-elhelmeya-elhelw",
+    "level": 1,
+    "category": "بوب",
+    "title": "ليالي الحلمية",
+    "artist": "محمد الحلو"
+  },
+  {
+    "id": "song-ammar-ya-eskandareya-elhelw",
+    "level": 1,
+    "category": "بوب",
+    "title": "عمار يا إسكندرية",
+    "artist": "محمد الحلو"
+  },
+  {
+    "id": "song-hadouta-masreya-mounir",
+    "level": 1,
+    "category": "بوب",
+    "title": "حدوتة مصرية",
+    "artist": "محمد منير"
+  },
+  {
+    "id": "song-elshawarea-hawadeet",
+    "level": 2,
+    "category": "بوب",
+    "title": "الشوارع حواديت",
+    "artist": "فرقة المصريين"
+  },
+  {
+    "id": "song-elshahd-wel-demoua-ali",
+    "level": 2,
+    "category": "بوب",
+    "title": "الشهد والدموع",
+    "artist": "علي الحجار"
+  },
+  {
+    "id": "song-qusad-einy",
+    "level": 1,
+    "category": "بوب",
+    "title": "قصاد عيني",
+    "artist": "عمرو دياب"
+  },
+  {
+    "id": "song-wayah",
+    "level": 1,
+    "category": "بوب",
+    "title": "وياه",
+    "artist": "عمرو دياب"
+  },
+  {
+    "id": "song-ya-bent-el-eih",
+    "level": 1,
+    "category": "بوب",
+    "title": "يا بنت الإيه",
+    "artist": "تامر حسني"
+  },
+  {
+    "id": "song-mashaeer",
+    "level": 1,
+    "category": "بوب",
+    "title": "مشاعر",
+    "artist": "شيرين"
+  },
+  {
+    "id": "song-keda-ya-alby",
+    "level": 1,
+    "category": "بوب",
+    "title": "كده يا قلبي",
+    "artist": "شيرين"
+  },
+  {
+    "id": "song-ahla-haga-feeky",
+    "level": 1,
+    "category": "بوب",
+    "title": "أحلى حاجة فيكي",
+    "artist": "محمد حماقي"
+  },
+  {
+    "id": "song-lemaalem",
+    "level": 1,
+    "category": "بوب",
+    "title": "لمعلم",
+    "artist": "سعد لمجرد"
+  },
+  {
+    "id": "song-omry-ebtada",
+    "level": 2,
+    "category": "بوب",
+    "title": "عمري ابتدا",
+    "artist": "تامر حسني"
+  },
+  {
+    "id": "song-ayshalk",
+    "level": 2,
+    "category": "بوب",
+    "title": "عايشالك",
+    "artist": "إليسا"
+  },
+  {
+    "id": "song-ma-balash",
+    "level": 2,
+    "category": "بوب",
+    "title": "ما بلاش",
+    "artist": "محمد حماقي"
+  },
+  {
+    "id": "song-bahebak-wahshteeny",
+    "level": 2,
+    "category": "بوب",
+    "title": "بحبك وحشتيني",
+    "artist": "حسين الجسمي"
+  },
+  {
+    "id": "song-ghamadt-einy",
+    "level": 2,
+    "category": "بوب",
+    "title": "غمضت عيني",
+    "artist": "رامي صبري"
+  },
+  {
+    "id": "song-aleiky-oyoun",
+    "level": 2,
+    "category": "بوب",
+    "title": "عليكي عيون",
+    "artist": "أحمد سعد"
+  },
+  {
+    "id": "song-ana-mosammem",
+    "level": 3,
+    "category": "بوب",
+    "title": "أنا مصمم",
+    "artist": "بهاء سلطان"
+  },
+  {
+    "id": "song-ajmal-ehsas",
+    "level": 1,
+    "category": "طرب",
+    "title": "أجمل إحساس",
+    "artist": "إليسا"
+  },
+  {
+    "id": "song-garh-tany",
+    "level": 1,
+    "category": "طرب",
+    "title": "جرح تاني",
+    "artist": "شيرين"
+  },
+  {
+    "id": "song-ala-baly",
+    "level": 1,
+    "category": "طرب",
+    "title": "على بالي",
+    "artist": "شيرين"
+  },
+  {
+    "id": "song-khanat-el-zekrayat",
+    "level": 1,
+    "category": "طرب",
+    "title": "خانات الذكريات",
+    "artist": "أصالة"
+  },
+  {
+    "id": "song-dari-ya-alby",
+    "level": 1,
+    "category": "طرب",
+    "title": "داري يا قلبي",
+    "artist": "حمزة نمرة"
+  },
+  {
+    "id": "song-seedy-wesalak",
+    "level": 1,
+    "category": "طرب",
+    "title": "سيدي وصالك",
+    "artist": "أنغام"
+  },
+  {
+    "id": "song-ya-ghayeb",
+    "level": 1,
+    "category": "طرب",
+    "title": "يا غايب",
+    "artist": "فضل شاكر"
+  },
+  {
+    "id": "song-samehtak-keteer",
+    "level": 2,
+    "category": "طرب",
+    "title": "سامحتك كتير",
+    "artist": "أصالة"
+  },
+  {
+    "id": "song-etteqy-rabena-feya",
+    "level": 2,
+    "category": "طرب",
+    "title": "اتقي ربنا فيا",
+    "artist": "آمال ماهر"
+  },
+  {
+    "id": "song-law-ala-alby",
+    "level": 2,
+    "category": "طرب",
+    "title": "لو على قلبي",
+    "artist": "فضل شاكر"
+  },
+  {
+    "id": "song-sidi-mansour",
+    "level": 1,
+    "category": "تراث",
+    "title": "سيدي منصور",
+    "artist": "صابر الرباعي"
+  },
+  {
+    "id": "song-mestaneyak",
+    "level": 1,
+    "category": "طرب",
+    "title": "مستنياك",
+    "artist": "عزيزة جلال"
+  },
+  {
+    "id": "song-wassaa-wassaa",
+    "level": 1,
+    "category": "بوب",
+    "title": "وسع وسع",
+    "artist": "أحمد سعد"
+  },
+  {
+    "id": "song-el-oyoun-el-soud",
+    "level": 2,
+    "category": "طرب",
+    "title": "العيون السود",
+    "artist": "وردة"
+  },
+  {
+    "id": "song-neseeny-el-donia",
+    "level": 2,
+    "category": "بوب",
+    "title": "نسيني الدنيا",
+    "artist": "راغب علامة"
+  },
+  {
+    "id": "song-shater-shater",
+    "level": 1,
+    "category": "أطفال",
+    "title": "شاطر شاطر",
+    "artist": "نانسي عجرم"
+  },
+  {
+    "id": "song-katkouta",
+    "level": 1,
+    "category": "أطفال",
+    "title": "كتكوتة",
+    "artist": "نانسي عجرم"
+  },
+  {
+    "id": "song-baba-fein",
+    "level": 1,
+    "category": "أطفال",
+    "title": "بابا فين",
+    "artist": "هيفاء وهبي"
+  },
+  {
+    "id": "song-kon-anta",
+    "level": 2,
+    "category": "بوب",
+    "title": "كن أنت",
+    "artist": "حمود الخضر"
+  },
+  {
+    "id": "song-mama-gabet-baby",
+    "level": 1,
+    "category": "أطفال",
+    "title": "ماما جابت بيبي",
+    "artist": "جنى مقداد"
+  },
+  {
+    "id": "song-talat-daqqat",
+    "level": 1,
+    "category": "بوب",
+    "title": "٣ دقات",
+    "artist": "أبو"
+  },
+  {
+    "id": "song-ramadan-fe-masr",
+    "level": 1,
+    "category": "مناسبات",
+    "title": "رمضان في مصر حاجة تانية",
+    "artist": "حسين الجسمي"
+  },
+  {
+    "id": "song-ajmal-youm",
+    "level": 1,
+    "category": "بوب",
+    "title": "أجمل يوم",
+    "artist": "محمد حماقي"
+  },
+  {
+    "id": "song-el-youm-el-helw-dah",
+    "level": 1,
+    "category": "مناسبات",
+    "title": "اليوم الحلو ده",
+    "artist": "أحمد سعد"
+  },
+  {
+    "id": "song-barak-allah-lakuma",
+    "level": 1,
+    "category": "مناسبات",
+    "title": "بارك الله لكما",
+    "artist": "ماهر زين"
+  },
+  {
+    "id": "song-ramadan-maher-zain",
+    "level": 2,
+    "category": "مناسبات",
+    "title": "رمضان",
+    "artist": "ماهر زين"
+  },
+  {
+    "id": "song-eish-beshoqak",
+    "level": 2,
+    "category": "بوب",
+    "title": "عيش بشوقك",
+    "artist": "تامر حسني"
+  },
+  {
+    "id": "song-qom-oqaf",
+    "level": 2,
+    "category": "بوب",
+    "title": "قوم أقف",
+    "artist": "بهاء سلطان"
+  },
+  {
+    "id": "song-amalouha-el-regala",
+    "level": 1,
+    "category": "وطني",
+    "title": "والله وعملوها الرجالة",
+    "artist": "حمادة هلال"
+  },
+  {
+    "id": "song-salametha-umm-hassan",
+    "level": 1,
+    "category": "بوب",
+    "title": "سلامتها أم حسن",
+    "artist": "أحمد عدوية"
+  },
+  {
+    "id": "song-bent-el-sultan",
+    "level": 1,
+    "category": "بوب",
+    "title": "بنت السلطان",
+    "artist": "أحمد عدوية"
+  },
+  {
+    "id": "song-shababeek",
+    "level": 1,
+    "category": "بوب",
+    "title": "شبابيك",
+    "artist": "محمد منير"
+  },
+  {
+    "id": "song-abu-samra-el-sukara",
+    "level": 1,
+    "category": "طرب",
+    "title": "أبو سمرة السكرة",
+    "artist": "محمد قنديل"
+  },
+  {
+    "id": "song-habba-fouq-w-habba-taht",
+    "level": 2,
+    "category": "بوب",
+    "title": "حبة فوق وحبة تحت",
+    "artist": "أحمد عدوية"
+  },
+  {
+    "id": "song-elsalamu-aleiku",
+    "level": 1,
+    "category": "بوب",
+    "title": "السلامو عليكو",
+    "artist": "حكيم"
+  },
+  {
+    "id": "song-el-enab",
+    "level": 1,
+    "category": "بوب",
+    "title": "العنب",
+    "artist": "سعد الصغير"
+  },
+  {
+    "id": "song-ah-law-leebt-ya-zahr",
+    "level": 1,
+    "category": "بوب",
+    "title": "آه لو لعبت يا زهر",
+    "artist": "أحمد شيبة"
+  },
+  {
+    "id": "song-ana-mesh-arefni",
+    "level": 1,
+    "category": "بوب",
+    "title": "أنا مش عارفني",
+    "artist": "عبد الباسط حمودة"
+  },
+  {
+    "id": "song-ah-ya-donya",
+    "level": 2,
+    "category": "بوب",
+    "title": "آه يا دنيا",
+    "artist": "بوسي"
+  },
+  {
+    "id": "song-so-ya-so",
+    "level": 1,
+    "category": "بوب",
+    "title": "سو يا سو",
+    "artist": "محمد منير"
+  },
+  {
+    "id": "song-amma-naeema",
+    "level": 1,
+    "category": "تراث",
+    "title": "أما نعيمة",
+    "artist": "ليلى نظمي"
+  },
+  {
+    "id": "song-bent-el-hara-ya-bent-el-hara",
+    "level": 2,
+    "category": "تراث",
+    "title": "بنت الحارة يا بنت الحارة",
+    "artist": "شفيق جلال"
+  },
+  {
+    "id": "song-sheikh-el-balad",
+    "level": 2,
+    "category": "تراث",
+    "title": "شيخ البلد",
+    "artist": "شفيق جلال"
+  },
+  {
+    "id": "song-elsah-eldah-embo",
+    "level": 1,
+    "category": "بوب",
+    "title": "السح الدح امبو",
+    "artist": "أحمد عدوية"
+  },
+  {
+    "id": "song-el-hantour",
+    "level": 1,
+    "category": "بوب",
+    "title": "الحنطور",
+    "artist": "أمينة"
+  },
+  {
+    "id": "song-el-ataba-ezaz",
+    "level": 2,
+    "category": "تراث",
+    "title": "العتبة جزاز",
+    "artist": "ليلى نظمي"
+  },
+  {
+    "id": "song-ellila-leilto",
+    "level": 1,
+    "category": "مناسبات",
+    "title": "الليلة ليلته",
+    "artist": "حكيم"
+  },
+  {
+    "id": "song-el-henna-el-henna",
+    "level": 1,
+    "category": "مناسبات",
+    "title": "يا حنة يا قطر الندى",
+    "artist": "شادية"
+  },
+  {
+    "id": "song-ellila-el-kebira",
+    "level": 1,
+    "category": "مناسبات",
+    "title": "الليلة الكبيرة",
+    "artist": "سيد مكاوي"
+  },
+  {
+    "id": "song-halawet-rouh",
+    "level": 2,
+    "category": "مناسبات",
+    "title": "حلاوة روح",
+    "artist": "حكيم"
+  },
+  {
+    "id": "song-efrahou-ya-banat",
+    "level": 2,
+    "category": "مناسبات",
+    "title": "افرحوا يا بنات",
+    "artist": "الثلاثي المرح"
+  },
+  {
+    "id": "song-ya-eskenderiya",
+    "level": 1,
+    "category": "وطني",
+    "title": "يا إسكندرية",
+    "artist": "محمد منير"
+  },
+  {
+    "id": "song-bein-shattein-w-mayya",
+    "level": 1,
+    "category": "وطني",
+    "title": "بين شطين ومية",
+    "artist": "محمد قنديل"
+  },
+  {
+    "id": "song-amana-aleik-ya-mosafer-portsaid",
+    "level": 2,
+    "category": "وطني",
+    "title": "أمانة عليك يا مسافر بورسعيد",
+    "artist": "شادية"
+  },
+  {
+    "id": "song-el-nil-nagashi",
+    "level": 3,
+    "category": "وطني",
+    "title": "النيل نجاشي",
+    "artist": "محمد عبد الوهاب"
+  },
+  {
+    "id": "song-habaytak-belsayf",
+    "level": 1,
+    "category": "طرب",
+    "title": "حبيتك بالصيف",
+    "artist": "فيروز"
+  },
+  {
+    "id": "song-kon-sadiqi",
+    "level": 1,
+    "category": "طرب",
+    "title": "كن صديقي",
+    "artist": "ماجدة الرومي"
+  },
+  {
+    "id": "song-qouli-ahebak",
+    "level": 1,
+    "category": "طرب",
+    "title": "قولي أحبك",
+    "artist": "كاظم الساهر"
+  },
+  {
+    "id": "song-helf-el-amar",
+    "level": 1,
+    "category": "طرب",
+    "title": "حلف القمر",
+    "artist": "جورج وسوف"
+  },
+  {
+    "id": "song-qal-gani-baad-yomen",
+    "level": 1,
+    "category": "طرب",
+    "title": "قال جاني بعد يومين",
+    "artist": "سميرة سعيد"
+  },
+  {
+    "id": "song-qoulou-le-ain-el-shams",
+    "level": 1,
+    "category": "طرب",
+    "title": "قولوا لعين الشمس",
+    "artist": "شادية"
+  },
+  {
+    "id": "song-saalouni-el-nas",
+    "level": 1,
+    "category": "طرب",
+    "title": "سألوني الناس",
+    "artist": "فيروز"
+  },
+  {
+    "id": "song-kalimat",
+    "level": 2,
+    "category": "طرب",
+    "title": "كلمات",
+    "artist": "ماجدة الرومي"
+  },
+  {
+    "id": "song-kol-el-asayed",
+    "level": 2,
+    "category": "طرب",
+    "title": "كل القصايد",
+    "artist": "مروان خوري"
+  },
+  {
+    "id": "song-maaqoul",
+    "level": 2,
+    "category": "طرب",
+    "title": "معقول",
+    "artist": "فضل شاكر"
+  },
+  {
+    "id": "song-kan-yama-kan",
+    "level": 2,
+    "category": "طرب",
+    "title": "كان ياما كان",
+    "artist": "ميادة الحناوي"
+  },
+  {
+    "id": "song-omri-kollo",
+    "level": 2,
+    "category": "طرب",
+    "title": "عمري كله",
+    "artist": "وائل كفوري"
+  },
+  {
+    "id": "song-hammal-el-asiya",
+    "level": 3,
+    "category": "طرب",
+    "title": "حمال الأسية",
+    "artist": "فايزة أحمد"
+  },
+  {
+    "id": "song-shika-bika",
+    "level": 1,
+    "category": "بوب",
+    "title": "شيكا بيكا",
+    "artist": "سعاد حسني"
+  },
+  {
+    "id": "song-el-haya-baa-lonha-bambi",
+    "level": 1,
+    "category": "بوب",
+    "title": "الحياة بقى لونها بمبي",
+    "artist": "سعاد حسني"
+  },
+  {
+    "id": "song-qeshr-el-bondoq",
+    "level": 1,
+    "category": "بوب",
+    "title": "قشر البندق",
+    "artist": "حميد الشاعري"
+  },
+  {
+    "id": "song-el-bent-el-shalabiya",
+    "level": 1,
+    "category": "تراث",
+    "title": "البنت الشلبية",
+    "artist": "فيروز"
+  },
+  {
+    "id": "song-ma-ashrabsh-el-shay",
+    "level": 1,
+    "category": "تراث",
+    "title": "ما اشربش الشاي",
+    "artist": "ليلى نظمي"
+  },
+  {
+    "id": "song-halawet-shamsena",
+    "level": 1,
+    "category": "تراث",
+    "title": "حلاوة شمسنا",
+    "artist": "الثلاثي المرح"
+  },
+  {
+    "id": "song-andak-bahriya-ya-rayes",
+    "level": 1,
+    "category": "تراث",
+    "title": "عندك بحرية يا ريس",
+    "artist": "وديع الصافي"
+  },
+  {
+    "id": "song-qaddak-el-mayyas",
+    "level": 1,
+    "category": "تراث",
+    "title": "قدك المياس",
+    "artist": "صباح فخري"
+  },
+  {
+    "id": "song-men-hobbi-feek-ya-gari",
+    "level": 2,
+    "category": "تراث",
+    "title": "من حبي فيك يا جاري",
+    "artist": "حورية حسن"
+  },
+  {
+    "id": "song-esha-ya-nayem",
+    "level": 1,
+    "category": "مناسبات",
+    "title": "اصحى يا نايم",
+    "artist": "سيد مكاوي"
+  },
+  {
+    "id": "song-sayed-el-habayeb",
+    "level": 1,
+    "category": "مناسبات",
+    "title": "سيد الحبايب",
+    "artist": "شادية"
+  },
+  {
+    "id": "song-beit-el-ezz",
+    "level": 2,
+    "category": "مناسبات",
+    "title": "بيت العز",
+    "artist": "فايزة أحمد"
+  },
+  {
+    "id": "song-bahebbak-ya-lebnan",
+    "level": 1,
+    "category": "وطني",
+    "title": "بحبك يا لبنان",
+    "artist": "فيروز"
+  },
+  {
+    "id": "song-ya-mal-el-sham",
+    "level": 2,
+    "category": "تراث",
+    "title": "يا مال الشام",
+    "artist": "صباح فخري"
+  },
+  {
+    "id": "song-nassam-alayna",
+    "level": 1,
+    "category": "طرب",
+    "title": "نسم علينا الهوى",
+    "artist": "فيروز"
+  },
+  {
+    "id": "song-ala-ramsh-oyounha",
+    "level": 1,
+    "category": "طرب",
+    "title": "على رمش عيونها",
+    "artist": "وديع الصافي"
+  },
+  {
+    "id": "song-al-amaken",
+    "level": 1,
+    "category": "طرب",
+    "title": "الأماكن",
+    "artist": "محمد عبده"
+  },
+  {
+    "id": "song-maqadeer",
+    "level": 1,
+    "category": "طرب",
+    "title": "مقادير",
+    "artist": "طلال مداح"
+  },
+  {
+    "id": "song-fat-al-miaad",
+    "level": 1,
+    "category": "طرب",
+    "title": "فات الميعاد",
+    "artist": "أم كلثوم"
+  },
+  {
+    "id": "song-mawoud",
+    "level": 1,
+    "category": "طرب",
+    "title": "موعود",
+    "artist": "عبد الحليم حافظ"
+  },
+  {
+    "id": "song-ana-li-habibi",
+    "level": 2,
+    "category": "طرب",
+    "title": "أنا لحبيبي",
+    "artist": "فيروز"
+  },
+  {
+    "id": "song-darat-al-ayyam",
+    "level": 2,
+    "category": "طرب",
+    "title": "دارت الأيام",
+    "artist": "أم كلثوم"
+  },
+  {
+    "id": "song-awel-marra-teheb",
+    "level": 2,
+    "category": "طرب",
+    "title": "أول مرة تحب يا قلبي",
+    "artist": "عبد الحليم حافظ"
+  },
+  {
+    "id": "song-mudnak-jafah",
+    "level": 3,
+    "category": "طرب",
+    "title": "مضناك جفاه مرقده",
+    "artist": "محمد عبد الوهاب"
+  },
+  {
+    "id": "song-ana-hawet",
+    "level": 3,
+    "category": "طرب",
+    "title": "أنا هويت وانتهيت",
+    "artist": "سيد درويش"
+  },
+  {
+    "id": "song-eatazalt-al-gharam",
+    "level": 3,
+    "category": "طرب",
+    "title": "اعتزلت الغرام",
+    "artist": "ماجدة الرومي"
+  },
+  {
+    "id": "song-enzel-ya-gamil",
+    "level": 1,
+    "category": "بوب",
+    "title": "انزل يا جميل عالساحة",
+    "artist": "وليد توفيق"
+  },
+  {
+    "id": "song-talaa-men-beit-abuha",
+    "level": 1,
+    "category": "تراث",
+    "title": "طالعة من بيت أبوها",
+    "artist": "ناظم الغزالي"
+  },
+  {
+    "id": "song-fouq-al-nakhal",
+    "level": 1,
+    "category": "تراث",
+    "title": "فوق النخل",
+    "artist": "ناظم الغزالي"
+  },
+  {
+    "id": "song-ballah-tesobbou",
+    "level": 2,
+    "category": "تراث",
+    "title": "بالله تصبوا هالقهوة",
+    "artist": "سميرة توفيق"
+  },
+  {
+    "id": "song-en-kont-nasi",
+    "level": 2,
+    "category": "طرب",
+    "title": "إن كنت ناسي أفكرك",
+    "artist": "هدى سلطان"
+  },
+  {
+    "id": "song-bano-bano",
+    "level": 2,
+    "category": "بوب",
+    "title": "بانو بانو",
+    "artist": "سعاد حسني"
+  },
+  {
+    "id": "song-ya-ghali-alaya",
+    "level": 2,
+    "category": "مناسبات",
+    "title": "يا غالي عليا",
+    "artist": "فايزة أحمد"
+  },
+  {
+    "id": "song-ahdan-al-habayeb",
+    "level": 2,
+    "category": "طرب",
+    "title": "أحضان الحبايب",
+    "artist": "عبد الحليم حافظ"
+  },
+  {
+    "id": "song-masr-tatahadath",
+    "level": 1,
+    "category": "وطني",
+    "title": "مصر تتحدث عن نفسها",
+    "artist": "أم كلثوم"
+  }
+]

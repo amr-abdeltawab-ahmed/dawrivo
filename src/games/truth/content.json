@@ -1,0 +1,5018 @@
+[
+  {
+    "id": "truth-great-wall-moon",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "سور الصين بيتشاف بالعين المجردة من القمر",
+    "isTrue": false,
+    "fact": "السور طويل، بس أرفع من إنه يبان من هناك."
+  },
+  {
+    "id": "truth-honey",
+    "level": 1,
+    "category": "علوم",
+    "statement": "العسل الطبيعي ممكن يعيش سنين من غير ما يفسد",
+    "isTrue": true,
+    "fact": "مايته قليلة وحمضي، فالبكتيريا مش بتعيش فيه."
+  },
+  {
+    "id": "truth-pyramid-height",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "الهرم الأكبر فضل أطول مبنى في العالم أكتر من ٣٠٠٠ سنة",
+    "isTrue": true,
+    "fact": "فضل محتفظ باللقب أكتر من ٣٧٠٠ سنة."
+  },
+  {
+    "id": "truth-lightning",
+    "level": 1,
+    "category": "علوم",
+    "statement": "البرق عمره ما بيضرب نفس المكان مرتين",
+    "isTrue": false,
+    "fact": "الأبراج العالية بتتضرب مرات كتير كل سنة."
+  },
+  {
+    "id": "truth-banana",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الموز علميًا عشب عملاق، مش شجرة",
+    "isTrue": true,
+    "fact": "ساقه مش خشب، دي ورق ملفوف على بعضه."
+  },
+  {
+    "id": "truth-sneeze",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "القلب بيقف لحظة العطس",
+    "isTrue": false,
+    "fact": "ممكن النبض يتلخبط لحظة، بس مش بيقف."
+  },
+  {
+    "id": "truth-octopus-blood",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "دم الأخطبوط لونه أزرق",
+    "isTrue": true,
+    "fact": "بسبب النحاس اللي بينقل الأكسجين فيه."
+  },
+  {
+    "id": "truth-brain",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "الإنسان بيستخدم ١٠٪ بس من مخه",
+    "isTrue": false,
+    "fact": "بنستخدمه كله تقريبًا، حتى وإحنا نايمين."
+  },
+  {
+    "id": "truth-cairo-tower",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "برج القاهرة أطول من الهرم الأكبر",
+    "isTrue": true,
+    "fact": "البرج ١٨٧ متر، والهرم حوالي ١٣٩ دلوقتي."
+  },
+  {
+    "id": "truth-bats",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "الخفاش أعمى ومابيشوفش خالص",
+    "isTrue": false,
+    "fact": "كل أنواع الخفافيش بتشوف."
+  },
+  {
+    "id": "truth-polar-bear",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "جلد الدب القطبي لونه أسود",
+    "isTrue": true,
+    "fact": "الفرو شفاف وبيبان أبيض، والجلد تحته أسود."
+  },
+  {
+    "id": "truth-goldfish",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "ذاكرة السمكة الدهبية ٣ ثواني بس",
+    "isTrue": false,
+    "fact": "التجارب بيّنت إنها بتفتكر شهور."
+  },
+  {
+    "id": "truth-venus-day",
+    "level": 3,
+    "category": "علوم",
+    "statement": "يوم كوكب الزهرة أطول من سنته",
+    "isTrue": true,
+    "fact": "الزهرة بيلف حوالين نفسه ببطء شديد."
+  },
+  {
+    "id": "truth-sun-star",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الشمس نجم",
+    "isTrue": true,
+    "fact": "هي أقرب نجم لينا، عشان كده باينة كبيرة."
+  },
+  {
+    "id": "truth-saturn-float",
+    "level": 3,
+    "category": "علوم",
+    "statement": "لو فيه حوض مية يكفّي كوكب زحل، هيعوم فيه",
+    "isTrue": true,
+    "fact": "كثافته أقل من المية، لأن أغلبه غازات."
+  },
+  {
+    "id": "truth-mars-volcano",
+    "level": 2,
+    "category": "علوم",
+    "statement": "أعلى بركان في المجموعة الشمسية موجود على المريخ",
+    "isTrue": true,
+    "fact": "اسمه أوليمبوس، وأعلى من إيفرست بأكتر من مرتين."
+  },
+  {
+    "id": "truth-sound-water",
+    "level": 2,
+    "category": "علوم",
+    "statement": "الصوت بيمشي في المية أسرع من الهوا",
+    "isTrue": true,
+    "fact": "أسرع بأكتر من أربع مرات."
+  },
+  {
+    "id": "truth-ice-heavy",
+    "level": 2,
+    "category": "علوم",
+    "statement": "التلج أتقل من المية، عشان كده بيغطس فيها",
+    "isTrue": false,
+    "fact": "التلج أخف، وعشان كده بيعوم."
+  },
+  {
+    "id": "truth-space-talk",
+    "level": 2,
+    "category": "علوم",
+    "statement": "في الفضا تقدر تسمع صاحبك لو زعّقت، من غير أي أجهزة",
+    "isTrue": false,
+    "fact": "الصوت محتاج وسط يمشي فيه، والفضا تقريبًا فاضي."
+  },
+  {
+    "id": "truth-moon-light",
+    "level": 1,
+    "category": "علوم",
+    "statement": "القمر بينوّر من نفسه",
+    "isTrue": false,
+    "fact": "هو بيعكس نور الشمس."
+  },
+  {
+    "id": "truth-sun-orbit",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الشمس هي اللي بتلف حوالين الأرض",
+    "isTrue": false,
+    "fact": "الأرض هي اللي بتلف حوالين الشمس في سنة."
+  },
+  {
+    "id": "truth-seasons",
+    "level": 3,
+    "category": "علوم",
+    "statement": "الصيف بييجي عشان الأرض بتقرّب من الشمس",
+    "isTrue": false,
+    "fact": "السبب الأساسي ميل محور الأرض."
+  },
+  {
+    "id": "truth-gold-rust",
+    "level": 2,
+    "category": "علوم",
+    "statement": "الدهب بيصدّي لو اتساب في المية",
+    "isTrue": false,
+    "fact": "الدهب مابيصدّيش، عشان كده الدهب القديم لسه لامع."
+  },
+  {
+    "id": "truth-twins-prints",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "التوأم المتطابق ليهم نفس بصمات الصوابع",
+    "isTrue": false,
+    "fact": "كل واحد ليه بصمة مختلفة عن التاني."
+  },
+  {
+    "id": "truth-femur",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "أطول عضمة في جسم الإنسان هي عضمة الفخد",
+    "isTrue": true,
+    "fact": "ممتدة من الورك للركبة."
+  },
+  {
+    "id": "truth-stapes",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "أصغر عضمة في الجسم موجودة جوه الودن",
+    "isTrue": true,
+    "fact": "اسمها الركاب، وطولها كام ملّي بس."
+  },
+  {
+    "id": "truth-tongue-map",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "كل جزء في اللسان بيدوق طعم واحد بس",
+    "isTrue": false,
+    "fact": "اللسان كله تقريبًا يقدر يدوق كل الطعوم."
+  },
+  {
+    "id": "truth-blue-blood",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "الدم جوه العروق لونه أزرق",
+    "isTrue": false,
+    "fact": "دم الإنسان أحمر دايمًا، والعروق بس بتبان زرقا."
+  },
+  {
+    "id": "truth-enamel",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "طبقة المينا اللي على السنان أنشف حاجة في الجسم",
+    "isTrue": true,
+    "fact": "أنشف حتى من العضم."
+  },
+  {
+    "id": "truth-taste-nose",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "حاسة الشم بتأثر على طعم الأكل",
+    "isTrue": true,
+    "fact": "جزء كبير من «الطعم» جاي من الريحة."
+  },
+  {
+    "id": "truth-body-water",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "أكتر من نص جسم الإنسان البالغ مية",
+    "isTrue": true,
+    "fact": "عشان كده شرب المية مهم."
+  },
+  {
+    "id": "truth-cornea",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "قرنية العين مفيهاش أوعية دموية",
+    "isTrue": true,
+    "fact": "بتاخد الأكسجين من الهوا ومن السوايل اللي حواليها."
+  },
+  {
+    "id": "truth-camel-hump",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "سنام الجمل مليان مية",
+    "isTrue": false,
+    "fact": "السنام بيخزن دهون مش مية."
+  },
+  {
+    "id": "truth-ostrich-sand",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "النعامة بتدفن راسها في الرمل لما تخاف",
+    "isTrue": false,
+    "fact": "دي حكاية مشهورة، بس مش حقيقية."
+  },
+  {
+    "id": "truth-bull-red",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "التور بيتعصب من اللون الأحمر بالذات",
+    "isTrue": false,
+    "fact": "التور مابيميّزش الأحمر، الحركة هي اللي بتستفزه."
+  },
+  {
+    "id": "truth-chameleon",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "الحربا بتغيّر لونها عشان تستخبى وبس",
+    "isTrue": false,
+    "fact": "بتغيّره كمان عشان تكلّم غيرها وتظبط حرارتها."
+  },
+  {
+    "id": "truth-spider-insect",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "العنكبوت حشرة",
+    "isTrue": false,
+    "fact": "الحشرة ليها ست رجلين، والعنكبوت تمانية."
+  },
+  {
+    "id": "truth-dolphin-fish",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "الدولفين سمكة",
+    "isTrue": false,
+    "fact": "الدولفين ثديي، وبيتنفس هوا."
+  },
+  {
+    "id": "truth-starfish",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "نجم البحر يقدر يطلّع دراع جديد لو دراعه اتقطع",
+    "isTrue": true,
+    "fact": "وبعض الأنواع بتعوض أكتر من دراع."
+  },
+  {
+    "id": "truth-bee-dance",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "النحل بيعرّف بعضه مكان الأكل بالرقص",
+    "isTrue": true,
+    "fact": "اسمها رقصة الاهتزاز."
+  },
+  {
+    "id": "truth-seahorse",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "ذكر حصان البحر هو اللي بيحمل الصغار",
+    "isTrue": true,
+    "fact": "الأنثى بتحط البيض في كيس في بطنه."
+  },
+  {
+    "id": "truth-butterfly-taste",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الفراشة بتدوق الأكل برجليها",
+    "isTrue": true,
+    "fact": "في رجليها حساسات للطعم."
+  },
+  {
+    "id": "truth-giraffe-neck",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "رقبة الزرافة فيها نفس عدد فقرات رقبة الإنسان",
+    "isTrue": true,
+    "fact": "سبعة عندنا وعندها، بس فقراتها طويلة جدًا."
+  },
+  {
+    "id": "truth-flamingo",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "لون الفلامنجو الوردي جاي من أكله",
+    "isTrue": true,
+    "fact": "من صبغات في الطحالب والقشريات اللي بياكلها."
+  },
+  {
+    "id": "truth-penguin-north",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "البطاريق عايشة في القطب الشمالي مع الدببة القطبية",
+    "isTrue": false,
+    "fact": "البطاريق في نص الأرض الجنوبي تقريبًا."
+  },
+  {
+    "id": "truth-tomato",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "الطماطم في علم النبات تعتبر فاكهة",
+    "isTrue": true,
+    "fact": "لأنها بتطلع من الزهرة وفيها البذور."
+  },
+  {
+    "id": "truth-peanut-tree",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الفول السوداني بيطلع على شجر عالي",
+    "isTrue": false,
+    "fact": "بيكمّل نموه تحت الأرض."
+  },
+  {
+    "id": "truth-pineapple",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الأناناس بيطلع على شجرة طويلة زي النخلة",
+    "isTrue": false,
+    "fact": "بيطلع على نبات قصير قريب من الأرض."
+  },
+  {
+    "id": "truth-antarctica",
+    "level": 3,
+    "category": "جغرافيا",
+    "statement": "القارة القطبية الجنوبية أكبر صحرا في العالم",
+    "isTrue": true,
+    "fact": "لأن الصحرا بتتحدد بقلة المطر مش بالحر."
+  },
+  {
+    "id": "truth-nile-north",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "نهر النيل بيجري من الجنوب للشمال",
+    "isTrue": true,
+    "fact": "عشان كده الصعيد اللي في الجنوب اسمه «مصر العليا»."
+  },
+  {
+    "id": "truth-everest-africa",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "جبل إيفرست موجود في أفريقيا",
+    "isTrue": false,
+    "fact": "هو في آسيا، في جبال الهيمالايا."
+  },
+  {
+    "id": "truth-dead-sea",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "البحر الميت مليان سمك",
+    "isTrue": false,
+    "fact": "ملوحته عالية جدًا، والسمك مايعرفش يعيش فيه."
+  },
+  {
+    "id": "truth-australia-continent",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "أستراليا بلد وقارة في نفس الوقت",
+    "isTrue": true,
+    "fact": "عشان كده اسمها بيتقال على الاتنين."
+  },
+  {
+    "id": "truth-russia-area",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "روسيا أكبر دولة في العالم من حيث المساحة",
+    "isTrue": true,
+    "fact": "ممتدة في أوروبا وآسيا."
+  },
+  {
+    "id": "truth-africa-equator",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "خط الاستوا بيعدّي في قارة أفريقيا",
+    "isTrue": true,
+    "fact": "بيعدّي في دول زي كينيا وأوغندا."
+  },
+  {
+    "id": "truth-suez-locks",
+    "level": 3,
+    "category": "جغرافيا",
+    "statement": "قناة السويس مفيهاش أهوسة",
+    "isTrue": true,
+    "fact": "منسوب البحرين متقارب، فالمية ماشية من غير أهوسة."
+  },
+  {
+    "id": "truth-brazil-spanish",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "اللغة الرسمية في البرازيل هي الإسباني",
+    "isTrue": false,
+    "fact": "لغتها الرسمية البرتغالي."
+  },
+  {
+    "id": "truth-eiffel-summer",
+    "level": 2,
+    "category": "علوم",
+    "statement": "برج إيفل بيطول شوية في الصيف",
+    "isTrue": true,
+    "fact": "الحديد بيتمدد بالحرارة."
+  },
+  {
+    "id": "truth-sphinx-brick",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "أبو الهول مبني من طوب أحمر",
+    "isTrue": false,
+    "fact": "منحوت في صخر الهضبة نفسها."
+  },
+  {
+    "id": "truth-tut-pyramid",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "توت عنخ آمون هو اللي بنى الهرم الأكبر",
+    "isTrue": false,
+    "fact": "الهرم الأكبر بتاع خوفو، قبل توت بأكتر من ألف سنة."
+  },
+  {
+    "id": "truth-cleopatra",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "كليوباترا عاشت في زمن أقرب للنزول على القمر منه لبناء الهرم الأكبر",
+    "isTrue": true,
+    "fact": "الهرم أقدم منها بحوالي ٢٥٠٠ سنة."
+  },
+  {
+    "id": "truth-viking-horns",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "محاربين الفايكنج كانوا بيلبسوا خوذ بقرون",
+    "isTrue": false,
+    "fact": "مفيش دليل على ده، والصورة دي جت من الرسومات والمسرح."
+  },
+  {
+    "id": "truth-napoleon",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "نابليون كان قصير جدًا مقارنة بأهل زمانه",
+    "isTrue": false,
+    "fact": "كان طوله متوسط بالنسبة لوقته."
+  },
+  {
+    "id": "truth-frog-drinks-through-skin",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "الضفدع بيشرب المية من جلده مش ببقه",
+    "isTrue": true,
+    "fact": "جلده بيمتص المية من اللي حواليه على طول."
+  },
+  {
+    "id": "truth-sea-turtle-beach",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "السلحفاة البحرية بترجع تبيض على شط ميلادها",
+    "isTrue": true,
+    "fact": "بترجع لنفس المنطقة اللي اتولدت فيها."
+  },
+  {
+    "id": "truth-fish-eyelids",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "السمك بينام وبيقفل عينه زي الإنسان",
+    "isTrue": false,
+    "fact": "معظم السمك معندوش جفون أصلًا."
+  },
+  {
+    "id": "truth-crab-sideways",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "الكابوريا بتمشي على جنبها في الغالب",
+    "isTrue": true,
+    "fact": "رجلينها مترتبة تخلي المشي الجانبي أسهل."
+  },
+  {
+    "id": "truth-starfish-brain",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "نجم البحر عنده مخ في نص جسمه",
+    "isTrue": false,
+    "fact": "نجم البحر معندوش مخ ولا دم."
+  },
+  {
+    "id": "truth-blue-whale-food",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "الحوت الأزرق بياكل سمك كبير",
+    "isTrue": false,
+    "fact": "بياكل كائنات صغيرة اسمها الكريل."
+  },
+  {
+    "id": "truth-bee-ultraviolet",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "النحلة بتشوف ألوان فوق بنفسجية احنا مش بنشوفها",
+    "isTrue": true,
+    "fact": "عينها بتلقط نور الشمس فوق البنفسجي وده بيساعدها تلاقي الورد."
+  },
+  {
+    "id": "truth-shark-must-swim",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "كل أنواع القروش لازم تعوم طول الوقت عشان تتنفس",
+    "isTrue": false,
+    "fact": "أنواع منها تقدر تضخ المية وهي واقفة."
+  },
+  {
+    "id": "truth-octopus-colour",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الأخطبوط يقدر يغيّر لون جلده بسرعة",
+    "isTrue": true,
+    "fact": "خلايا في جلده بتغيّر لونه ونقشته."
+  },
+  {
+    "id": "truth-squid-arms",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الحبار عنده تمانية دراعات ومجسّين طوال",
+    "isTrue": true,
+    "fact": "المجسّين أطول وبيصطاد بيهم أكله."
+  },
+  {
+    "id": "truth-jellyfish-fish",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "قنديل البحر سمكة حقيقية",
+    "isTrue": false,
+    "fact": "معندوش عضم ولا مخ ولا قلب."
+  },
+  {
+    "id": "truth-orca-shark",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "الحوت القاتل نوع من أنواع القروش",
+    "isTrue": false,
+    "fact": "هو من عيلة الدلافين رغم اسمه."
+  },
+  {
+    "id": "truth-sharks-before-trees",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "أسماك القرش ظهرت قبل ما الشجر يظهر",
+    "isTrue": true,
+    "fact": "القروش أقدم من الشجر بملايين السنين."
+  },
+  {
+    "id": "truth-pufferfish-inflated",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "سمكة البالون بتفضل منفوخة طول الوقت",
+    "isTrue": false,
+    "fact": "بتنفخ نفسها بس لما تحس بخطر."
+  },
+  {
+    "id": "truth-pupil-dark",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "حدقة العين بتوسع في الضلمة",
+    "isTrue": true,
+    "fact": "عشان تدخّل نور أكتر للعين."
+  },
+  {
+    "id": "truth-colour-vision-same",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "كل الناس بتشوف الألوان بنفس الطريقة بالظبط",
+    "isTrue": false,
+    "fact": "في ناس عندها عمى ألوان جزئي."
+  },
+  {
+    "id": "truth-fingertip-touch",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "أطراف الصوابع حساسة جدًا للمس",
+    "isTrue": true,
+    "fact": "فيها نهايات عصبية كتير للمس."
+  },
+  {
+    "id": "truth-iris-colour-blood",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "لون العين بييجي من لون الدم",
+    "isTrue": false,
+    "fact": "لونه من صبغة اسمها الميلانين."
+  },
+  {
+    "id": "truth-tears-eyes",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "الدموع بتخلي العين رطبة ونضيفة",
+    "isTrue": true,
+    "fact": "بترطّب العين وبتغسل التراب منها."
+  },
+  {
+    "id": "truth-visible-colours-all",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "الإنسان بيشوف كل الألوان اللي في الدنيا",
+    "isTrue": false,
+    "fact": "عيننا بتشوف جزء صغير من النور بس."
+  },
+  {
+    "id": "truth-blinking-often",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "إحنا بنرمش آلاف المرات في اليوم الواحد",
+    "isTrue": true,
+    "fact": "الرمش بيوزّع الدموع على العين."
+  },
+  {
+    "id": "truth-human-smell-dog",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "شم الإنسان أقوى من شم الكلاب",
+    "isTrue": false,
+    "fact": "الكلاب شمها أقوى مننا بكتير."
+  },
+  {
+    "id": "truth-retina-upside-down",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "الصورة بتوصل للشبكية مقلوبة",
+    "isTrue": true,
+    "fact": "والمخ بيعدّلها فنشوفها صح."
+  },
+  {
+    "id": "truth-five-senses-only",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "الإنسان عنده خمس حواس بس ومفيش غيرهم",
+    "isTrue": false,
+    "fact": "عندنا حواس تانية زي التوازن."
+  },
+  {
+    "id": "truth-inner-ear-balance",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "الودن الداخلية بتساعدنا نحافظ على توازنا",
+    "isTrue": true,
+    "fact": "فيها سائل بيحس بحركة الراس."
+  },
+  {
+    "id": "truth-bat-sounds-hearing",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "ودن الإنسان بتسمع كل أصوات الخفاش",
+    "isTrue": false,
+    "fact": "أصوات الخفاش أعلى من سمعنا."
+  },
+  {
+    "id": "truth-nose-many-smells",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "الأنف يقدر يميّز آلاف الروايح المختلفة",
+    "isTrue": true,
+    "fact": "مستقبلات الشم كتيرة ومتنوعة."
+  },
+  {
+    "id": "truth-touch-hands-only",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "حاسة اللمس موجودة في إيدينا بس",
+    "isTrue": false,
+    "fact": "مستقبلات اللمس موجودة في الجلد كله."
+  },
+  {
+    "id": "truth-eyes-depth",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "المخ بيجمع صور العينين عشان نشوف العمق",
+    "isTrue": true,
+    "fact": "اختلاف الصورتين بيورينا البُعد."
+  },
+  {
+    "id": "truth-see-total-dark",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "العين بتشوف في الضلمة التامة لو استنينا",
+    "isTrue": false,
+    "fact": "من غير أي نور مفيش رؤية خالص."
+  },
+  {
+    "id": "truth-blind-spot",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "كل عين فيها نقطة عمياء مابتشوفش",
+    "isTrue": true,
+    "fact": "مكان خروج العصب مفيهوش مستقبلات."
+  },
+  {
+    "id": "truth-own-voice-same",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "الإنسان بيسمع صوته زي ما الناس بتسمعه",
+    "isTrue": false,
+    "fact": "بنسمع صوتنا من عضم الراس كمان."
+  },
+  {
+    "id": "truth-cochlea-signals",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "الودن الداخلية بتحوّل الصوت لإشارات عصبية",
+    "isTrue": true,
+    "fact": "القوقعة بتحوّل الاهتزاز لإشارات."
+  },
+  {
+    "id": "truth-one-ear-direction",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "ودن واحدة تكفي نعرف اتجاه الصوت زي الاتنين",
+    "isTrue": false,
+    "fact": "المخ بيقارن وصول الصوت للودنين."
+  },
+  {
+    "id": "truth-glass-made-from-sand",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الإزاز بيتصنع أساسًا من الرمل",
+    "isTrue": true,
+    "fact": "رمل السيليكا بيتسخن جامد لحد ما يسيح ويبقى إزاز."
+  },
+  {
+    "id": "truth-sun-rises-west",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الشمس بتطلع من الغرب كل يوم",
+    "isTrue": false,
+    "fact": "الشمس بتطلع من الشرق عمومًا."
+  },
+  {
+    "id": "truth-earth-rotates-daily",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الأرض بتلف حوالين نفسها مرة كل يوم تقريبًا",
+    "isTrue": true,
+    "fact": "لفّتها دي هي سبب الليل والنهار."
+  },
+  {
+    "id": "truth-stars-daytime-gone",
+    "level": 1,
+    "category": "علوم",
+    "statement": "النجوم بتروح من السما أول ما النهار يطلع",
+    "isTrue": false,
+    "fact": "موجودة بس نور الشمس بيغطي عليها."
+  },
+  {
+    "id": "truth-lunar-eclipse-earth",
+    "level": 1,
+    "category": "علوم",
+    "statement": "خسوف القمر بيحصل لما الأرض تيجي بين الشمس والقمر",
+    "isTrue": true,
+    "fact": "ضل الأرض بيقع على القمر وقتها."
+  },
+  {
+    "id": "truth-solar-eclipse-monthly",
+    "level": 1,
+    "category": "علوم",
+    "statement": "كسوف الشمس بيحصل كل شهر",
+    "isTrue": false,
+    "fact": "مدار القمر مايل فمش بيحصل شهريًا."
+  },
+  {
+    "id": "truth-moon-phases",
+    "level": 1,
+    "category": "علوم",
+    "statement": "شكل القمر في السما بيتغير على مدار الشهر",
+    "isTrue": true,
+    "fact": "دي أطوار القمر من هلال لبدر."
+  },
+  {
+    "id": "truth-sun-biggest-star",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الشمس هي أكبر نجم في الكون كله",
+    "isTrue": false,
+    "fact": "في نجوم أكبر منها بكتير جدًا."
+  },
+  {
+    "id": "truth-sunlight-eight-minutes",
+    "level": 2,
+    "category": "علوم",
+    "statement": "نور الشمس بياخد حوالي ٨ دقايق عشان يوصل الأرض",
+    "isTrue": true,
+    "fact": "النور سريع بس المسافة بعيدة جدًا."
+  },
+  {
+    "id": "truth-moon-far-side-dark",
+    "level": 2,
+    "category": "علوم",
+    "statement": "وش القمر التاني ضلمة على طول",
+    "isTrue": false,
+    "fact": "بيوصله نور الشمس زي الوش اللي بنشوفه."
+  },
+  {
+    "id": "truth-north-star-brightest",
+    "level": 2,
+    "category": "علوم",
+    "statement": "نجم الشمال هو ألمع نجم في سما الليل",
+    "isTrue": false,
+    "fact": "ألمع نجم بنشوفه هو الشعرى اليمانية."
+  },
+  {
+    "id": "truth-solar-eclipse-moon",
+    "level": 2,
+    "category": "علوم",
+    "statement": "كسوف الشمس بيحصل لما القمر يغطي الشمس",
+    "isTrue": true,
+    "fact": "القمر بييجي بين الأرض والشمس."
+  },
+  {
+    "id": "truth-sun-colour-yellow",
+    "level": 2,
+    "category": "علوم",
+    "statement": "لون الشمس الحقيقي أصفر زي ما بنرسمها",
+    "isTrue": false,
+    "fact": "نور الشمس في الحقيقة أبيض."
+  },
+  {
+    "id": "truth-meteors-falling-stars",
+    "level": 2,
+    "category": "علوم",
+    "statement": "الشهب نجوم بتقع من السما",
+    "isTrue": false,
+    "fact": "دي حبيبات صغيرة بتحترق في الهوا."
+  },
+  {
+    "id": "truth-moon-moving-away",
+    "level": 3,
+    "category": "علوم",
+    "statement": "القمر بيبعد عن الأرض شوية كل سنة",
+    "isTrue": true,
+    "fact": "بيبعد حوالي ٤ سنتيمتر في السنة."
+  },
+  {
+    "id": "truth-starlight-travel",
+    "level": 3,
+    "category": "علوم",
+    "statement": "نور بعض النجوم بيسافر سنين قبل ما يوصلنا",
+    "isTrue": true,
+    "fact": "عشان كده بنشوف ماضيها مش حاضرها."
+  },
+  {
+    "id": "truth-sun-forever-same",
+    "level": 3,
+    "category": "علوم",
+    "statement": "الشمس هتفضل بنفس حجمها ونورها للأبد",
+    "isTrue": false,
+    "fact": "بعد مليارات السنين هتكبر وتتغير."
+  },
+  {
+    "id": "truth-giza-west-bank",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "أهرامات الجيزة موجودة على الضفة الغربية للنيل",
+    "isTrue": true,
+    "fact": "المقابر كانت غالبًا في الغرب."
+  },
+  {
+    "id": "truth-pharaohs-arabic",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "الفراعنة كانوا بيكتبوا بالحروف العربية",
+    "isTrue": false,
+    "fact": "كانوا بيكتبوا بالهيروغليفية."
+  },
+  {
+    "id": "truth-nile-ancient-farming",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "نهر النيل كان أساس الزراعة عند المصريين القدام",
+    "isTrue": true,
+    "fact": "فيضانه كان بيجيب طمي خصب للأرض."
+  },
+  {
+    "id": "truth-papyrus-paper",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "المصريين القدام عملوا ورق من نبات البردي",
+    "isTrue": true,
+    "fact": "كانوا بيكتبوا عليه ويلفوه لفائف."
+  },
+  {
+    "id": "truth-pharaohs-high-dam",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "الفراعنة هم اللي بنوا السد العالي",
+    "isTrue": false,
+    "fact": "السد العالي اتبنى في العصر الحديث."
+  },
+  {
+    "id": "truth-tut-tomb-treasure",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "مقبرة توت عنخ آمون اتلقت مليانة كنوز",
+    "isTrue": true,
+    "fact": "فيها قناع دهب وكنوز كتيرة مشهورة."
+  },
+  {
+    "id": "truth-luxor-temple-modern",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "معبد الأقصر اتبنى في العصر الحديث",
+    "isTrue": false,
+    "fact": "معبد قديم من زمن الفراعنة."
+  },
+  {
+    "id": "truth-egyptian-calendar-days",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "المصريين القدام قسّموا السنة ٣٦٥ يوم",
+    "isTrue": true,
+    "fact": "تقويمهم كان قريب من تقويمنا."
+  },
+  {
+    "id": "truth-pyramids-granaries",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "الأهرامات اتبنت عشان تخزن الغلال",
+    "isTrue": false,
+    "fact": "الأهرامات مقابر ملكية للملوك."
+  },
+  {
+    "id": "truth-ramesses-long-reign",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "رمسيس التاني حكم مصر أكتر من ٦٠ سنة",
+    "isTrue": true,
+    "fact": "حكمه كان من أطول فترات الحكم."
+  },
+  {
+    "id": "truth-ancient-egypt-maths",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "المصريين القدام ماكانوش يعرفوا الحساب والهندسة",
+    "isTrue": false,
+    "fact": "استخدموهم في البنا وقياس الأرض."
+  },
+  {
+    "id": "truth-abu-simbel-moved",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "معبد أبو سمبل اتنقل من مكانه الأصلي",
+    "isTrue": true,
+    "fact": "اتنقل عشان مايغرقش في بحيرة السد."
+  },
+  {
+    "id": "truth-hieroglyphs-direction",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "الهيروغليفية كانت بتتكتب من الشمال لليمين بس",
+    "isTrue": false,
+    "fact": "اتجاه الكتابة كان بيختلف حسب النقش."
+  },
+  {
+    "id": "truth-khufu-ship-buried",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "مركب خوفو اتلقت مدفونة جنب الهرم الأكبر",
+    "isTrue": true,
+    "fact": "مركب خشبية كبيرة من آلاف السنين."
+  },
+  {
+    "id": "truth-nefertiti-last-pharaoh",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "الملكة نفرتيتي كانت آخر حكام مصر الفرعونية",
+    "isTrue": false,
+    "fact": "حكمت قبل نهاية العصر الفرعوني بكتير."
+  },
+  {
+    "id": "truth-great-pyramid-casing",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "الهرم الأكبر كان مغطى بحجر أبيض ناعم",
+    "isTrue": true,
+    "fact": "كسوته البيضا كانت بتلمع في الشمس."
+  },
+  {
+    "id": "truth-rosetta-one-language",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "حجر رشيد مكتوب بلغة واحدة بس",
+    "isTrue": false,
+    "fact": "مكتوب بتلات خطوط مختلفة."
+  },
+  {
+    "id": "truth-khufu-after-ramesses",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "الملك خوفو حكم بعد رمسيس التاني",
+    "isTrue": false,
+    "fact": "خوفو حكم قبل رمسيس بقرون طويلة."
+  },
+  {
+    "id": "truth-lake-victoria-europe",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "بحيرة فيكتوريا موجودة في أوروبا",
+    "isTrue": false,
+    "fact": "بحيرة فيكتوريا موجودة في أفريقيا."
+  },
+  {
+    "id": "truth-danube-europe",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "نهر الدانوب بيعدّي في دول أوروبية كتير",
+    "isTrue": true,
+    "fact": "من أطول أنهار أوروبا."
+  },
+  {
+    "id": "truth-rivers-flow-uphill",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "الأنهار بتجري من البحر طالعة للجبل",
+    "isTrue": false,
+    "fact": "المية بتجري من العالي للواطي."
+  },
+  {
+    "id": "truth-rivers-all-sea",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "كل الأنهار بتصب في البحار والمحيطات",
+    "isTrue": false,
+    "fact": "أنهار منها بتصب في بحيرات."
+  },
+  {
+    "id": "truth-lake-superior-fresh",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "بحيرة سوبيريور من أكبر بحيرات المية العذبة",
+    "isTrue": true,
+    "fact": "موجودة بين أمريكا وكندا."
+  },
+  {
+    "id": "truth-great-salt-lake-fresh",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "بحيرة الملح الكبرى ميتها عذبة",
+    "isTrue": false,
+    "fact": "ميتها مالحة جدًا زي اسمها."
+  },
+  {
+    "id": "truth-lake-tanganyika-long",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "بحيرة تنجانيقا طويلة ورفيعة في أفريقيا",
+    "isTrue": true,
+    "fact": "من أعمق بحيرات العالم كمان."
+  },
+  {
+    "id": "truth-lakes-all-salty",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "كل البحيرات الكبيرة ميتها مالحة",
+    "isTrue": false,
+    "fact": "بحيرات كبيرة كتير ميتها عذبة."
+  },
+  {
+    "id": "truth-seine-london",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "نهر السين بيعدّي في لندن",
+    "isTrue": false,
+    "fact": "السين في باريس، والتايمز في لندن."
+  },
+  {
+    "id": "truth-yangtze-atlantic-ocean",
+    "level": 3,
+    "category": "جغرافيا",
+    "statement": "نهر اليانجتسي بيصب في المحيط الأطلسي",
+    "isTrue": false,
+    "fact": "بيصب في بحر الصين الشرقي من المحيط الهادي."
+  },
+  {
+    "id": "truth-congo-equator-twice",
+    "level": 3,
+    "category": "جغرافيا",
+    "statement": "نهر الكونغو بيقطع خط الاستوا مرتين",
+    "isTrue": true,
+    "fact": "منحنى النهر بيعدّيه مرتين."
+  },
+  {
+    "id": "truth-volga-america",
+    "level": 3,
+    "category": "جغرافيا",
+    "statement": "نهر الفولجا موجود في أمريكا",
+    "isTrue": false,
+    "fact": "الفولجا أطول نهر في أوروبا."
+  },
+  {
+    "id": "truth-kangaroo-pouch-joey",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "صغير الكنغر بيكمّل نموه جوه جيب في بطن أمه",
+    "isTrue": true,
+    "fact": "بيتولد صغير جدًا وبيفضل في الجيب شهور."
+  },
+  {
+    "id": "truth-giraffe-dark-tongue",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "لسان الزرافة لونه أزرق غامق قريب من الأسود",
+    "isTrue": true,
+    "fact": "لونه غامق بسبب صبغة الميلانين."
+  },
+  {
+    "id": "truth-panda-eats-bamboo",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "الباندا أكلها الأساسي نبات الخيزران",
+    "isTrue": true,
+    "fact": "بتقضي أغلب يومها بتاكل خيزران عشان تشبع."
+  },
+  {
+    "id": "truth-lion-male-hunts-most",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "الأسد الذكر هو اللي بيصطاد أغلب أكل القطيع",
+    "isTrue": false,
+    "fact": "اللبؤات هي اللي بتصطاد أغلب الوقت."
+  },
+  {
+    "id": "truth-elephant-can-jump",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "الفيل يقدر ينط زي الحصان لو اتدرب",
+    "isTrue": false,
+    "fact": "الفيل ما يقدرش يسيب الأرض برجليه الأربعة."
+  },
+  {
+    "id": "truth-owl-full-circle-head",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "البومة تقدر تلف راسها دورة كاملة ٣٦٠ درجة",
+    "isTrue": false,
+    "fact": "بتلفها حوالي ٢٧٠ درجة بس."
+  },
+  {
+    "id": "truth-peahen-brighter-feathers",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "أنثى الطاووس ريشها ملوّن أكتر من الذكر",
+    "isTrue": false,
+    "fact": "الذكر هو صاحب الريش الملوّن الكبير."
+  },
+  {
+    "id": "truth-hippo-pink-sweat",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "عرق فرس النهر لونه مايل للأحمر",
+    "isTrue": true,
+    "fact": "إفراز جلده بيحميه من الشمس والجراثيم."
+  },
+  {
+    "id": "truth-tiger-stripes-on-skin",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "خطوط النمر موجودة على جلده، مش على فروُه بس",
+    "isTrue": true,
+    "fact": "لو اتحلق فروه هتفضل الخطوط باينة."
+  },
+  {
+    "id": "truth-cheetah-cannot-roar",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الفهد الصياد ما بيعرفش يزأر زي الأسد",
+    "isTrue": true,
+    "fact": "بيطلع أصوات شبه الزقزقة والخرخرة."
+  },
+  {
+    "id": "truth-pigeon-crop-milk",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الحمام بيأكّل صغاره حاجة شبه اللبن من حوصلته",
+    "isTrue": true,
+    "fact": "اسمها لبن الحوصلة وبيطلع من بطانة الحوصلة."
+  },
+  {
+    "id": "truth-porcupine-shoots-quills",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الشيهم بيحدف شوكه على اللي يهاجمه",
+    "isTrue": false,
+    "fact": "الشوك بيلزق عند اللمس، ما بيتحذفش."
+  },
+  {
+    "id": "truth-rabbit-is-rodent",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الأرنب من القوارض زي الفار بالظبط",
+    "isTrue": false,
+    "fact": "الأرنب من الأرنبيات، وعنده سنان إضافية."
+  },
+  {
+    "id": "truth-hyena-only-scavenges",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الضبع بياكل الجيف بس، وما بيصطادش أبدًا",
+    "isTrue": false,
+    "fact": "الضبع المرقط بيصطاد أغلب أكله بنفسه."
+  },
+  {
+    "id": "truth-rooster-only-at-dawn",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الديك ما بيصيحش غير الفجر بس",
+    "isTrue": false,
+    "fact": "الديك ممكن يصيح في أي وقت من اليوم."
+  },
+  {
+    "id": "truth-woodpecker-tongue-skull",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "لسان نقار الخشب بيلف حوالين جمجمته",
+    "isTrue": true,
+    "fact": "طويل جدًا وبيستخدمه يطلّع الحشرات من الشجر."
+  },
+  {
+    "id": "truth-kiwi-nostrils-beak-tip",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "مناخير طائر الكيوي موجودة في آخر منقاره",
+    "isTrue": true,
+    "fact": "بيشم بيها الأكل وهو بيحفر في الأرض."
+  },
+  {
+    "id": "truth-sloth-descends-daily-eat",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "الكسلان بينزل من الشجرة كل يوم عشان ياكل",
+    "isTrue": false,
+    "fact": "بياكل ورق الشجر فوق، ونزوله نادر."
+  },
+  {
+    "id": "truth-swift-sleeps-on-ground",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "طائر السمامة بينام على الأرض كل ليلة",
+    "isTrue": false,
+    "fact": "ممكن يفضل طاير شهور من غير ما ينزل."
+  },
+  {
+    "id": "truth-baby-soft-spot-skull",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "راس المولود فيها حتة طرية بين عضم الجمجمة",
+    "isTrue": true,
+    "fact": "بتقفل تدريجيًا مع نمو عضم الراس."
+  },
+  {
+    "id": "truth-goosebumps-tiny-muscles",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "القشعريرة سببها عضلات صغيرة بتشد الشعر",
+    "isTrue": true,
+    "fact": "العضلات دي بتخلي الشعر يقف."
+  },
+  {
+    "id": "truth-fingernails-grow-faster",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "ضوافر الإيد بتطول أسرع من ضوافر الرجل",
+    "isTrue": true,
+    "fact": "ضوافر الإيد بتنمو أسرع بفرق واضح."
+  },
+  {
+    "id": "truth-bone-living-tissue",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "العضم نسيج حي وبيتجدد طول العمر",
+    "isTrue": true,
+    "fact": "الجسم بيهد عضم قديم وبيبني جديد."
+  },
+  {
+    "id": "truth-shaving-hair-thicker",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "حلاقة الشعر بتخليه يطلع أتخن من الأول",
+    "isTrue": false,
+    "fact": "الحلاقة ما بتغيرش سمك الشعر ولا سرعته."
+  },
+  {
+    "id": "truth-teeth-are-bones",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "سنان الإنسان تعتبر عضم زي باقي الهيكل",
+    "isTrue": false,
+    "fact": "السنان مش عضم، وطبقتها الخارجية مينا."
+  },
+  {
+    "id": "truth-knuckle-cracking-arthritis",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "طقطقة صوابع الإيد بتسبب التهاب المفاصل",
+    "isTrue": false,
+    "fact": "الدراسات ما لقيتش علاقة بينهم."
+  },
+  {
+    "id": "truth-nail-white-spots-calcium",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "البقع البيضا على الضفر معناها نقص كالسيوم",
+    "isTrue": false,
+    "fact": "غالبًا سببها خبطة صغيرة في الضفر."
+  },
+  {
+    "id": "truth-muscles-only-pull",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "العضلات بتشد بس، وما بتعرفش تزق",
+    "isTrue": true,
+    "fact": "عشان كده بتشتغل في أزواج عكس بعض."
+  },
+  {
+    "id": "truth-taller-in-morning",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "طولك الصبح أطول شوية من طولك بالليل",
+    "isTrue": true,
+    "fact": "غضاريف الضهر بتنضغط على مدار اليوم."
+  },
+  {
+    "id": "truth-funny-bone-is-nerve",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "الخبطة اللي بتكهرب كوعك دي عصب، مش عضمة",
+    "isTrue": true,
+    "fact": "ده العصب الزندي اللي بيعدي ورا الكوع."
+  },
+  {
+    "id": "truth-sweat-itself-odorless",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "العرق نفسه مالوش ريحة وحشة",
+    "isTrue": true,
+    "fact": "الريحة بتيجي من بكتيريا عايشة على الجلد."
+  },
+  {
+    "id": "truth-tendons-connect-bones",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "الأوتار بتربط العضم بالعضم في المفصل",
+    "isTrue": false,
+    "fact": "الأربطة للعضم، والأوتار للعضلة بالعضم."
+  },
+  {
+    "id": "truth-baby-bony-kneecap",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "المولود بيتولد بصابونة ركبة عظمية كاملة",
+    "isTrue": false,
+    "fact": "بيتولد بغضروف بيتحول لعضم بعدين."
+  },
+  {
+    "id": "truth-visible-hair-alive",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "الشعر اللي بنسرحه ده خلايا حية",
+    "isTrue": false,
+    "fact": "ساق الشعر اللي شايفينها خلايا ميتة."
+  },
+  {
+    "id": "truth-palm-thinnest-skin",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "جلد كف الإيد هو أرق جلد في الجسم",
+    "isTrue": false,
+    "fact": "جلد الجفن أرق، وكف الإيد من الأسمك."
+  },
+  {
+    "id": "truth-hyoid-bone-unattached",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "فيه عضمة في الرقبة مش لازقة في أي عضمة تانية",
+    "isTrue": true,
+    "fact": "دي العضمة اللامية، ومسنودة بالعضلات."
+  },
+  {
+    "id": "truth-scar-grows-no-hair",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "الندبة العميقة غالبًا ما بيطلعش فيها شعر",
+    "isTrue": true,
+    "fact": "النسيج الندبي مفيهوش بصيلات شعر."
+  },
+  {
+    "id": "truth-new-hair-follicles-lifelong",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "الجسم بيكوّن بصيلات شعر جديدة طول العمر",
+    "isTrue": false,
+    "fact": "عدد البصيلات بيتحدد قبل الولادة."
+  },
+  {
+    "id": "truth-hand-twenty-bones",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "إيد الإنسان فيها ٢٠ عضمة بس",
+    "isTrue": false,
+    "fact": "الإيد فيها ٢٧ عضمة."
+  },
+  {
+    "id": "truth-snowflake-six-sides",
+    "level": 1,
+    "category": "علوم",
+    "statement": "ندفة التلج ليها ست جوانب",
+    "isTrue": true,
+    "fact": "بلورات التلج بتتكون بشكل سداسي."
+  },
+  {
+    "id": "truth-australia-opposite-seasons",
+    "level": 1,
+    "category": "علوم",
+    "statement": "لما عندنا صيف، أستراليا بيبقى عندها شتا",
+    "isTrue": true,
+    "fact": "فصول نص الكرة الجنوبي عكس الشمالية."
+  },
+  {
+    "id": "truth-hail-in-summer",
+    "level": 1,
+    "category": "علوم",
+    "statement": "البَرَد ممكن ينزل في عز الصيف",
+    "isTrue": true,
+    "fact": "بييجي مع عواصف رعدية قوية."
+  },
+  {
+    "id": "truth-snow-only-far-below-zero",
+    "level": 1,
+    "category": "علوم",
+    "statement": "التلج ما بينزلش غير لما الحرارة تبقى تحت الصفر بكتير",
+    "isTrue": false,
+    "fact": "ممكن ينزل والحرارة قريبة من الصفر."
+  },
+  {
+    "id": "truth-raindrop-teardrop-shape",
+    "level": 1,
+    "category": "علوم",
+    "statement": "نقطة المطر شكلها زي الدمعة المدببة",
+    "isTrue": false,
+    "fact": "الصغيرة شبه الكورة، والكبيرة بتتبطط من تحت."
+  },
+  {
+    "id": "truth-dew-falls-from-sky",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الندى بينزل من السما زي المطر الخفيف",
+    "isTrue": false,
+    "fact": "بيتكون لما بخار المية يتكثف على السطح."
+  },
+  {
+    "id": "truth-north-wind-from-south",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الريح الشمالية بتيجي من الجنوب",
+    "isTrue": false,
+    "fact": "اسم الريح على حسب جاية منين."
+  },
+  {
+    "id": "truth-hurricane-eye-calm",
+    "level": 2,
+    "category": "علوم",
+    "statement": "عين الإعصار هادية رغم الريح الشديدة حواليها",
+    "isTrue": true,
+    "fact": "الهدوء في النص، وأقوى ريح حوالين العين."
+  },
+  {
+    "id": "truth-rainbow-full-circle",
+    "level": 2,
+    "category": "علوم",
+    "statement": "قوس قزح في الحقيقة دايرة كاملة",
+    "isTrue": true,
+    "fact": "الأرض بتخبي النص اللي تحت مننا."
+  },
+  {
+    "id": "truth-khamsin-spring-wind",
+    "level": 2,
+    "category": "علوم",
+    "statement": "رياح الخماسين بتيجي غالبًا في الربيع",
+    "isTrue": true,
+    "fact": "رياح سخنة متربة بتيجي من الصحرا."
+  },
+  {
+    "id": "truth-sea-breeze-daytime",
+    "level": 2,
+    "category": "علوم",
+    "statement": "نسيم البحر بيهب من البحر لليابسة بالنهار",
+    "isTrue": true,
+    "fact": "اليابسة بتسخن أسرع من المية بالنهار."
+  },
+  {
+    "id": "truth-full-humidity-must-rain",
+    "level": 2,
+    "category": "علوم",
+    "statement": "لو الرطوبة وصلت ١٠٠٪ لازم المطر ينزل",
+    "isTrue": false,
+    "fact": "ممكن الهوا يتشبع من غير ما يمطر."
+  },
+  {
+    "id": "truth-wind-chill-thermometer",
+    "level": 2,
+    "category": "علوم",
+    "statement": "الريح بتقلل درجة الحرارة اللي بيقيسها الترمومتر",
+    "isTrue": false,
+    "fact": "الريح بتزود إحساسنا بالبرد بس."
+  },
+  {
+    "id": "truth-longest-day-hottest",
+    "level": 2,
+    "category": "علوم",
+    "statement": "أطول يوم في السنة هو أسخن يوم فيها",
+    "isTrue": false,
+    "fact": "الأرض والبحر بياخدوا وقت عشان يسخنوا."
+  },
+  {
+    "id": "truth-thunder-clouds-colliding",
+    "level": 2,
+    "category": "علوم",
+    "statement": "صوت الرعد بييجي من خبط السحاب في بعضه",
+    "isTrue": false,
+    "fact": "الرعد صوت الهوا وهو بيسخن فجأة بالبرق."
+  },
+  {
+    "id": "truth-sahara-dust-amazon",
+    "level": 3,
+    "category": "علوم",
+    "statement": "تراب الصحرا الكبرى بيوصل لحد غابات الأمازون",
+    "isTrue": true,
+    "fact": "الريح بتشيله عبر المحيط الأطلسي."
+  },
+  {
+    "id": "truth-thunder-during-snow",
+    "level": 3,
+    "category": "علوم",
+    "statement": "ممكن تسمع رعد والتلج نازل في نفس الوقت",
+    "isTrue": true,
+    "fact": "دي عاصفة تلجية رعدية، وبتحصل نادرًا."
+  },
+  {
+    "id": "truth-double-rainbow-same-order",
+    "level": 3,
+    "category": "علوم",
+    "statement": "قوس قزح التاني ألوانه بنفس ترتيب الأول",
+    "isTrue": false,
+    "fact": "ألوان القوس التاني معكوسة."
+  },
+  {
+    "id": "truth-braille-teen-inventor",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "لويس برايل اخترع كتابة المكفوفين وهو مراهق",
+    "isTrue": true,
+    "fact": "كان عنده حوالي ١٥ سنة لما طوّرها."
+  },
+  {
+    "id": "truth-benz-first-practical-car",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "كارل بنز عمل أول عربية عملية بمحرك بنزين",
+    "isTrue": true,
+    "fact": "عربيته ظهرت في ألمانيا سنة ١٨٨٦."
+  },
+  {
+    "id": "truth-first-flight-hot-air-balloon",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "أول طيران بشري كان ببالون هوا سخن",
+    "isTrue": true,
+    "fact": "الأخوان مونجولفييه طيّروه في فرنسا."
+  },
+  {
+    "id": "truth-wheel-inventor-known",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "إحنا عارفين اسم الشخص اللي اخترع العجلة",
+    "isTrue": false,
+    "fact": "مخترع العجلة مش معروف لحد النهارده."
+  },
+  {
+    "id": "truth-galileo-invented-telescope",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "جاليليو هو اللي اخترع التلسكوب",
+    "isTrue": false,
+    "fact": "طوّره واستخدمه في رصد السما."
+  },
+  {
+    "id": "truth-first-computer-pocket-size",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "أول كمبيوتر كان صغير قد التليفون",
+    "isTrue": false,
+    "fact": "الكمبيوترات الأولى كانت بتملى أوض كاملة."
+  },
+  {
+    "id": "truth-velcro-from-burrs",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "اختراع الفيلكرو جت فكرته من نبات بيلزق في الهدوم",
+    "isTrue": true,
+    "fact": "مهندس سويسري لاحظ الشوك على فرو كلبه."
+  },
+  {
+    "id": "truth-postit-weak-glue-accident",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "ورق الملاحظات اللاصق بدأ بلزق ضعيف بالغلط",
+    "isTrue": true,
+    "fact": "اللزق الضعيف بقى ميزة الورق نفسه."
+  },
+  {
+    "id": "truth-mary-anderson-wiper",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "مسّاحة إزاز العربية اخترعتها ست اسمها ماري أندرسون",
+    "isTrue": true,
+    "fact": "سجلت براءة اختراعها سنة ١٩٠٣."
+  },
+  {
+    "id": "truth-can-opener-decades-later",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "فتّاحة العلب اتاخترعت بعد العلبة المعدن بعقود",
+    "isTrue": true,
+    "fact": "الناس كانت بتفتح العلب بأدوات حادة."
+  },
+  {
+    "id": "truth-fleming-penicillin-alone",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "فليمنج حوّل البنسلين لدواء جاهز لوحده",
+    "isTrue": false,
+    "fact": "علماء تانيين طوّروه لدواء ينفع الناس."
+  },
+  {
+    "id": "truth-qwerty-alphabetical-order",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "حروف لوحة المفاتيح مترتبة أبجديًا من الشمال",
+    "isTrue": false,
+    "fact": "ترتيبها جاي من زمن الآلة الكاتبة."
+  },
+  {
+    "id": "truth-bi-sheng-movable-type",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "الصين عرفت الحروف المتحركة قبل جوتنبرج بقرون",
+    "isTrue": true,
+    "fact": "بي شنغ عملها من الطين في القرن الحداشر."
+  },
+  {
+    "id": "truth-algorithm-from-khwarizmi",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "كلمة خوارزمية جاية من اسم الخوارزمي",
+    "isTrue": true,
+    "fact": "اسمه اتحوّل في اللاتيني وبقى أصل الكلمة."
+  },
+  {
+    "id": "truth-hedy-lamarr-invented-wifi",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "هيدي لامار اخترعت الواي فاي بشكله الحالي",
+    "isTrue": false,
+    "fact": "فكرتها ساعدت تقنيات لاسلكية بعدها بسنين."
+  },
+  {
+    "id": "truth-ada-designed-computer",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "آدا لافليس صممت أول كمبيوتر بنفسها",
+    "isTrue": false,
+    "fact": "باباج صمم الآلة، وآدا كتبت خوارزمية ليها."
+  },
+  {
+    "id": "truth-egypt-two-continents",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "مصر موجودة في قارتين، أفريقيا وآسيا",
+    "isTrue": true,
+    "fact": "سينا في آسيا وباقي مصر في أفريقيا."
+  },
+  {
+    "id": "truth-europe-larger-than-africa",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "أوروبا أكبر من أفريقيا في المساحة",
+    "isTrue": false,
+    "fact": "أفريقيا أكبر من أوروبا بحوالي تلات مرات."
+  },
+  {
+    "id": "truth-south-america-larger-north",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "أمريكا الجنوبية أكبر من أمريكا الشمالية",
+    "isTrue": false,
+    "fact": "أمريكا الشمالية أكبر منها في المساحة."
+  },
+  {
+    "id": "truth-portugal-borders-france",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "البرتغال ليها حدود برية مع فرنسا",
+    "isTrue": false,
+    "fact": "حدودها البرية الوحيدة مع إسبانيا."
+  },
+  {
+    "id": "truth-spain-borders-germany",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "إسبانيا ليها حدود برية مع ألمانيا",
+    "isTrue": false,
+    "fact": "بينهم فرنسا، فمفيش حدود مباشرة."
+  },
+  {
+    "id": "truth-kazakhstan-largest-landlocked",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "كازاخستان أكبر دولة حبيسة في العالم",
+    "isTrue": true,
+    "fact": "مالهاش ساحل على محيط مفتوح."
+  },
+  {
+    "id": "truth-hispaniola-two-countries",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "هايتي وجمهورية الدومينيكان على جزيرة واحدة",
+    "isTrue": true,
+    "fact": "جزيرة هيسبانيولا متقسمة بين البلدين."
+  },
+  {
+    "id": "truth-algeria-largest-in-africa",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "الجزائر أكبر دولة في قارة أفريقيا",
+    "isTrue": true,
+    "fact": "مساحتها أكبر من أي دولة أفريقية تانية."
+  },
+  {
+    "id": "truth-bolivia-has-pacific-coast",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "بوليفيا ليها ساحل على المحيط الهادي",
+    "isTrue": false,
+    "fact": "بوليفيا دولة حبيسة مالهاش ساحل."
+  },
+  {
+    "id": "truth-alaska-attached-to-states",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "ألاسكا لازقة في باقي ولايات أمريكا",
+    "isTrue": false,
+    "fact": "كندا بتفصل ألاسكا عن باقي الولايات."
+  },
+  {
+    "id": "truth-great-britain-equals-uk",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "بريطانيا العظمى والمملكة المتحدة نفس الحاجة بالظبط",
+    "isTrue": false,
+    "fact": "المملكة المتحدة بتضم أيرلندا الشمالية كمان."
+  },
+  {
+    "id": "truth-laos-long-sea-coast",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "لاوس ليها ساحل طويل على البحر",
+    "isTrue": false,
+    "fact": "لاوس حبيسة، الوحيدة كده في جنوب شرق آسيا."
+  },
+  {
+    "id": "truth-france-borders-brazil",
+    "level": 3,
+    "category": "جغرافيا",
+    "statement": "فرنسا ليها حدود برية مع البرازيل",
+    "isTrue": true,
+    "fact": "الحدود عند غيانا الفرنسية في أمريكا الجنوبية."
+  },
+  {
+    "id": "truth-double-landlocked-countries",
+    "level": 3,
+    "category": "جغرافيا",
+    "statement": "فيه دولتين بس محاطين بدول حبيسة من كل ناحية",
+    "isTrue": true,
+    "fact": "ليختنشتاين وأوزبكستان، ودي حالة نادرة جدًا."
+  },
+  {
+    "id": "truth-kiribati-one-hemisphere",
+    "level": 3,
+    "category": "جغرافيا",
+    "statement": "كيريباتي موجودة في نص كرة أرضية واحد بس",
+    "isTrue": false,
+    "fact": "بتقع في أربع أنصاف كرة أرضية."
+  },
+  {
+    "id": "truth-nepal-time-on-the-hour",
+    "level": 3,
+    "category": "جغرافيا",
+    "statement": "توقيت نيبال فرقه عن جرينتش ساعات كاملة بالظبط",
+    "isTrue": false,
+    "fact": "فرق توقيتها ٥ ساعات و٤٥ دقيقة."
+  },
+  {
+    "id": "truth-coconut-floats",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "جوزة الهند تقدر تعوم في البحر وتسافر بعيد",
+    "isTrue": true,
+    "fact": "قشرتها الليفية بتساعدها تعوم لحد شط جديد."
+  },
+  {
+    "id": "truth-mint-tree",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "النعناع شجرة صغيرة ليها جذع خشبي",
+    "isTrue": false,
+    "fact": "النعناع نبات عشبي، مش شجرة."
+  },
+  {
+    "id": "truth-all-trees-shed",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "كل الشجر بيوقع ورقه في الشتا",
+    "isTrue": false,
+    "fact": "الشجر دائم الخضرة بيبدل ورقه بالتدريج."
+  },
+  {
+    "id": "truth-cactus-spines-leaves",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "أشواك الصبار ورق متحوّر",
+    "isTrue": true,
+    "fact": "الورق اتحوّل لأشواك والساق بتخزن المية."
+  },
+  {
+    "id": "truth-coffee-seed",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "حبة البن بذرة مستخبية جوه ثمرة حمرا",
+    "isTrue": true,
+    "fact": "الثمرة اسمها كرزة البن وجواها البذور."
+  },
+  {
+    "id": "truth-cashew-hangs",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الكاجو بيتدلّى تحت ثمرة شبه التفاحة",
+    "isTrue": true,
+    "fact": "الثمرة الطرية فوق والكاجو متعلّق تحتها."
+  },
+  {
+    "id": "truth-fern-spores",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "السرخس بيتكاثر من غير بذور",
+    "isTrue": true,
+    "fact": "بيطلّع أبواغ صغيرة بدل البذور."
+  },
+  {
+    "id": "truth-broccoli-root",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "البروكلي اللي بناكله جدر النبات",
+    "isTrue": false,
+    "fact": "البروكلي براعم زهور لسه مافتحتش."
+  },
+  {
+    "id": "truth-ginger-root",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الجنزبيل اللي بناكله جدر النبات",
+    "isTrue": false,
+    "fact": "الجنزبيل ساق أفقية بتكبر تحت الأرض."
+  },
+  {
+    "id": "truth-fig-flowers-inside",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "ثمرة التين جواها زهور صغيرة كتير",
+    "isTrue": true,
+    "fact": "التين زهوره مستخبية جوه الثمرة."
+  },
+  {
+    "id": "truth-orange-hybrid",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "البرتقال أصلًا هجين بين فاكهتين",
+    "isTrue": true,
+    "fact": "جه من تهجين البوملي واليوسفي."
+  },
+  {
+    "id": "truth-palm-wood",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "جذع النخلة خشب زي جذع شجرة البلوط",
+    "isTrue": false,
+    "fact": "النخلة مالهاش نمو خشبي زي الشجر العادي."
+  },
+  {
+    "id": "truth-chili-seeds-heat",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "حرارة الشطة كلها في بذورها",
+    "isTrue": false,
+    "fact": "الحرارة أصلها في الغشا الأبيض حوالين البذور."
+  },
+  {
+    "id": "truth-heart-four-chambers",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "قلب الإنسان فيه أربع حجرات",
+    "isTrue": true,
+    "fact": "أذينين وبطينين بيستقبلوا الدم ويضخوه."
+  },
+  {
+    "id": "truth-white-cells",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "كرات الدم البيضا بتحارب الميكروبات",
+    "isTrue": true,
+    "fact": "هي جزء أساسي من جهاز المناعة."
+  },
+  {
+    "id": "truth-stomach-acid",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "المعدة فيها حمض قوي يساعد الهضم",
+    "isTrue": true,
+    "fact": "الحمض بيكسّر الأكل وبيقتل ميكروبات كتير."
+  },
+  {
+    "id": "truth-heart-far-left",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "القلب موجود على الشمال خالص في الصدر",
+    "isTrue": false,
+    "fact": "القلب في النص ومايل شوية للشمال."
+  },
+  {
+    "id": "truth-digestion-starts-stomach",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "الهضم بيبدأ أول ما الأكل يوصل المعدة",
+    "isTrue": false,
+    "fact": "الهضم بيبدأ في البُق مع المضغ واللعاب."
+  },
+  {
+    "id": "truth-large-intestine-longer",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "الأمعاء الغليظة أطول من الأمعاء الدقيقة",
+    "isTrue": false,
+    "fact": "الدقيقة أطول بكتير رغم اسمها."
+  },
+  {
+    "id": "truth-exhaled-all-co2",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "الهوا اللي بنطلّعه في الزفير كله ثاني أكسيد كربون",
+    "isTrue": false,
+    "fact": "أغلبه نيتروجين، وثاني أكسيد الكربون جزء صغير."
+  },
+  {
+    "id": "truth-platelets-clot",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "الصفايح الدموية بتساعد الدم يتجلّط",
+    "isTrue": true,
+    "fact": "بتسد الجروح الصغيرة وتمنع النزيف يكمل."
+  },
+  {
+    "id": "truth-diaphragm-breathing",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "الحجاب الحاجز عضلة أساسية في التنفس",
+    "isTrue": true,
+    "fact": "لما ينزل لتحت، الهوا يدخل الرئة."
+  },
+  {
+    "id": "truth-small-intestine-absorption",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "أغلب امتصاص الأكل بيحصل في الأمعاء الدقيقة",
+    "isTrue": true,
+    "fact": "جدارها مليان خملات بتمتص الغذاء."
+  },
+  {
+    "id": "truth-swallow-upside-down",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "بلع الأكل بيعتمد على الجاذبية بس",
+    "isTrue": false,
+    "fact": "عضلات المريء بتزق الأكل للمعدة."
+  },
+  {
+    "id": "truth-lungs-equal",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "الرئة اليمين والشمال قد بعض بالظبط",
+    "isTrue": false,
+    "fact": "اليمين أكبر وفيها فص زيادة."
+  },
+  {
+    "id": "truth-stomach-digests-all",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "المعدة بتهضم الأكل كله لوحدها",
+    "isTrue": false,
+    "fact": "الأمعاء والبنكرياس والكبد بيكملوا الشغل."
+  },
+  {
+    "id": "truth-heart-never-rests",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "القلب مابيرتاحش ولا لحظة بين الدقات",
+    "isTrue": false,
+    "fact": "بين كل دقة والتانية فيه راحة قصيرة."
+  },
+  {
+    "id": "truth-red-cells-no-nucleus",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "كرات الدم الحمرا الناضجة مفيهاش نواة",
+    "isTrue": true,
+    "fact": "غياب النواة بيدي مكان أكتر للهيموجلوبين."
+  },
+  {
+    "id": "truth-arteries-all-oxygen",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "كل الشرايين شايلة دم مليان أكسجين",
+    "isTrue": false,
+    "fact": "الشريان الرئوي شايل دم قليل الأكسجين."
+  },
+  {
+    "id": "truth-heart-fed-inside",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "القلب بيتغذى من الدم اللي بيعدي جواه",
+    "isTrue": false,
+    "fact": "الشرايين التاجية هي اللي بتغذي عضلة القلب."
+  },
+  {
+    "id": "truth-salt-dissolves-faster-hot",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الملح بيدوب في المية السخنة أسرع من الباردة",
+    "isTrue": true,
+    "fact": "الحرارة بتخلي جزيئات المية تتحرك أسرع وتفكك الملح."
+  },
+  {
+    "id": "truth-mars-red-rust",
+    "level": 1,
+    "category": "علوم",
+    "statement": "المريخ لونه أحمر بسبب صدأ الحديد",
+    "isTrue": true,
+    "fact": "أكسيد الحديد على سطحه مديله اللون ده."
+  },
+  {
+    "id": "truth-eight-planets",
+    "level": 1,
+    "category": "علوم",
+    "statement": "المجموعة الشمسية فيها تمانية كواكب",
+    "isTrue": true,
+    "fact": "من عطارد لحد نبتون حوالين الشمس."
+  },
+  {
+    "id": "truth-milky-way-home",
+    "level": 1,
+    "category": "علوم",
+    "statement": "إحنا عايشين في مجرة اسمها درب التبانة",
+    "isTrue": true,
+    "fact": "الشمس وكواكبها جزء صغير من المجرة."
+  },
+  {
+    "id": "truth-pluto-full-planet",
+    "level": 1,
+    "category": "علوم",
+    "statement": "بلوتو كوكب كامل زي الأرض والمريخ",
+    "isTrue": false,
+    "fact": "بلوتو كوكب قزم، أصغر من قمر الأرض."
+  },
+  {
+    "id": "truth-mercury-moons",
+    "level": 1,
+    "category": "علوم",
+    "statement": "عطارد ليه أقمار بتلف حواليه",
+    "isTrue": false,
+    "fact": "عطارد والزهرة مالهمش أقمار طبيعية."
+  },
+  {
+    "id": "truth-moon-air",
+    "level": 1,
+    "category": "علوم",
+    "statement": "على القمر هوا نقدر نتنفسه زي الأرض",
+    "isTrue": false,
+    "fact": "القمر مالوش غلاف جوي يذكر."
+  },
+  {
+    "id": "truth-moon-same-face",
+    "level": 2,
+    "category": "علوم",
+    "statement": "القمر دايمًا موريّنا نفس الوش",
+    "isTrue": true,
+    "fact": "بيلف حوالين نفسه في نفس مدة لفه حوالين الأرض."
+  },
+  {
+    "id": "truth-gagarin-first-space",
+    "level": 2,
+    "category": "علوم",
+    "statement": "يوري جاجارين أول إنسان يطلع الفضا",
+    "isTrue": true,
+    "fact": "طلع في رحلة حوالين الأرض سنة ١٩٦١."
+  },
+  {
+    "id": "truth-jupiter-one-moon",
+    "level": 2,
+    "category": "علوم",
+    "statement": "المشتري ليه قمر واحد بس",
+    "isTrue": false,
+    "fact": "المشتري ليه عشرات الأقمار المعروفة."
+  },
+  {
+    "id": "truth-saturn-only-rings",
+    "level": 2,
+    "category": "علوم",
+    "statement": "زحل هو الكوكب الوحيد اللي ليه حلقات",
+    "isTrue": false,
+    "fact": "المشتري وأورانوس ونبتون ليهم حلقات كمان."
+  },
+  {
+    "id": "truth-stars-twinkle",
+    "level": 2,
+    "category": "علوم",
+    "statement": "النجوم بتطفي وتولّع بجد في السما",
+    "isTrue": false,
+    "fact": "اللمعة دي من اضطراب هوا الأرض."
+  },
+  {
+    "id": "truth-iss-no-gravity",
+    "level": 2,
+    "category": "علوم",
+    "statement": "رواد محطة الفضا بيطيروا عشان مفيش جاذبية خالص",
+    "isTrue": false,
+    "fact": "هما في سقوط حر حوالين الأرض طول الوقت."
+  },
+  {
+    "id": "truth-europa-ocean",
+    "level": 3,
+    "category": "علوم",
+    "statement": "العلماء مرجّحين إن قمر أوروبا تحت تلجه محيط مية",
+    "isTrue": true,
+    "fact": "تحت قشرته التلجية فيه محيط واسع."
+  },
+  {
+    "id": "truth-venus-backwards",
+    "level": 3,
+    "category": "علوم",
+    "statement": "الزهرة بتلف حوالين نفسها عكس أغلب الكواكب",
+    "isTrue": true,
+    "fact": "دورانها رجعي ومايل على الآخر."
+  },
+  {
+    "id": "truth-earth-perfect-sphere",
+    "level": 3,
+    "category": "علوم",
+    "statement": "الأرض كورة كاملة الاستدارة بالظبط",
+    "isTrue": false,
+    "fact": "الأرض مفلطحة شوية عند القطبين."
+  },
+  {
+    "id": "truth-comet-tail-behind",
+    "level": 3,
+    "category": "علوم",
+    "statement": "ديل المذنّب دايمًا وراه عكس اتجاه مشيه",
+    "isTrue": false,
+    "fact": "الديل بيبعد عن الشمس مهما كان اتجاهه."
+  },
+  {
+    "id": "truth-babylon-iraq",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "بابل كانت مدينة عظيمة في العراق القديم",
+    "isTrue": true,
+    "fact": "كانت عاصمة إمبراطورية كبيرة في زمانها."
+  },
+  {
+    "id": "truth-roman-numerals-clocks",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "الأرقام الرومانية لسه بتتشاف على الساعات",
+    "isTrue": true,
+    "fact": "الرومان استخدموها من أكتر من ألفين سنة."
+  },
+  {
+    "id": "truth-greeks-latin",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "اليونانيين القدام كانوا بيتكلموا لاتيني",
+    "isTrue": false,
+    "fact": "لغتهم كانت اليونانية، واللاتيني لغة روما."
+  },
+  {
+    "id": "truth-china-fork-knife",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "الصينيين القدام أكلوا بالشوكة والسكينة",
+    "isTrue": false,
+    "fact": "كانوا بيستخدموا عيدان الأكل من زمان."
+  },
+  {
+    "id": "truth-cuneiform-paper",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "الكتابة المسمارية اتكتبت على ورق",
+    "isTrue": false,
+    "fact": "اتنقشت على ألواح طين طرية."
+  },
+  {
+    "id": "truth-plato-chain",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "أفلاطون تلميذ سقراط، وأرسطو تلميذ أفلاطون",
+    "isTrue": true,
+    "fact": "تلاتة من أشهر فلاسفة اليونان القديمة."
+  },
+  {
+    "id": "truth-terracotta-army",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "في الصين جيش كامل من تماثيل الطين",
+    "isTrue": true,
+    "fact": "آلاف التماثيل بحجم الإنسان اتدفنت مع إمبراطور."
+  },
+  {
+    "id": "truth-caesar-first-emperor",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "يوليوس قيصر كان أول إمبراطور لروما",
+    "isTrue": false,
+    "fact": "أول إمبراطور كان أغسطس من بعده."
+  },
+  {
+    "id": "truth-great-wall-one-emperor",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "سور الصين بناه إمبراطور واحد في حكمه",
+    "isTrue": false,
+    "fact": "اتبنى واتوسّع على مدى قرون طويلة."
+  },
+  {
+    "id": "truth-maya-world-end",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "المايا قالوا إن العالم هينتهي سنة ٢٠١٢",
+    "isTrue": false,
+    "fact": "تقويمهم كمّل دورة، مش نهاية العالم."
+  },
+  {
+    "id": "truth-romans-no-concrete",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "الرومان ماكانوش يعرفوا الخرسانة",
+    "isTrue": false,
+    "fact": "خرسانتهم لسه صامدة في مباني لحد النهاردة."
+  },
+  {
+    "id": "truth-babylonian-sixty",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "البابليين استخدموا نظام الستين في الحساب",
+    "isTrue": true,
+    "fact": "منه جت الستين دقيقة والستين ثانية."
+  },
+  {
+    "id": "truth-maya-descendants",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "نسل المايا لسه عايش لحد النهاردة",
+    "isTrue": true,
+    "fact": "ملايين بيتكلموا لغات المايا في أمريكا الوسطى."
+  },
+  {
+    "id": "truth-rome-empire-start",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "روما كانت إمبراطورية من أول يومها",
+    "isTrue": false,
+    "fact": "روما بدأت مملكة وبعدين جمهورية وبعدين إمبراطورية."
+  },
+  {
+    "id": "truth-maya-no-writing",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "المايا ماكانش عندهم كتابة خالص",
+    "isTrue": false,
+    "fact": "المايا كتبوا برموز مصوّرة معقدة."
+  },
+  {
+    "id": "truth-cyprus-mediterranean",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "قبرص جزيرة في البحر المتوسط",
+    "isTrue": true,
+    "fact": "موجودة شرق المتوسط جنوب تركيا."
+  },
+  {
+    "id": "truth-oasis-rain",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "مية الواحات في الصحرا جاية من المطر بس",
+    "isTrue": false,
+    "fact": "مية الواحات غالبًا من خزانات جوفية."
+  },
+  {
+    "id": "truth-greenland-green",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "جرينلاند أغلبها أرض خضرا زي اسمها",
+    "isTrue": false,
+    "fact": "أغلب جرينلاند متغطي بطبقة تلج ضخمة."
+  },
+  {
+    "id": "truth-all-islands-volcanic",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "كل الجزر أصلها براكين",
+    "isTrue": false,
+    "fact": "جزر كتير أصلها قاري أو مرجاني."
+  },
+  {
+    "id": "truth-mountain-peaks-warm",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "قمم الجبال دافية زي تحت بالظبط",
+    "isTrue": false,
+    "fact": "القمم أبرد بكتير من السفوح."
+  },
+  {
+    "id": "truth-sicily-largest-med",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "صقلية أكبر جزيرة في البحر المتوسط",
+    "isTrue": true,
+    "fact": "موجودة جنوب إيطاليا على طول."
+  },
+  {
+    "id": "truth-kilimanjaro-snow",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "قمة كليمنجارو عليها تلج رغم قربها من خط الاستوا",
+    "isTrue": true,
+    "fact": "ارتفاعها الكبير مخلي قمتها باردة."
+  },
+  {
+    "id": "truth-dormant-volcano-safe",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "البركان الخامد مستحيل يثور تاني أبدًا",
+    "isTrue": false,
+    "fact": "الخامد ممكن يصحى، المنقرض هو اللي خلاص."
+  },
+  {
+    "id": "truth-arabian-peninsula-island",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "جزيرة العرب جزيرة محاطة بالميا من كل ناحية",
+    "isTrue": false,
+    "fact": "هي شبه جزيرة، متصلة باليابسة من الشمال."
+  },
+  {
+    "id": "truth-dunes-fixed",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "كثبان الرمل ثابتة مابتتحركش من مكانها",
+    "isTrue": false,
+    "fact": "الهوا بيحرّك الرمل والكثبان بتتنقل."
+  },
+  {
+    "id": "truth-japan-one-big-island",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "اليابان جزيرة واحدة كبيرة",
+    "isTrue": false,
+    "fact": "اليابان أرخبيل فيه آلاف الجزر الصغيرة والكبيرة."
+  },
+  {
+    "id": "truth-ring-of-fire",
+    "level": 3,
+    "category": "جغرافيا",
+    "statement": "أغلب براكين العالم حوالين المحيط الهادي",
+    "isTrue": true,
+    "fact": "المنطقة دي اسمها حزام النار."
+  },
+  {
+    "id": "truth-mauna-kea-shorter",
+    "level": 3,
+    "category": "جغرافيا",
+    "statement": "إيفرست أطول من أي جبل لو قسنا من القاعدة للقمة",
+    "isTrue": false,
+    "fact": "ماونا كيا أطول منه لو قسنا من قاعدتها تحت البحر."
+  },
+  {
+    "id": "truth-ant-strength",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "النملة تقدر تشيل حاجة أتقل منها بكتير",
+    "isTrue": true,
+    "fact": "بعض النمل بيشيل لحد ٥٠ ضعف وزن جسمه."
+  },
+  {
+    "id": "truth-scorpion-glow",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "العقرب بينوّر تحت النور فوق البنفسجي",
+    "isTrue": true,
+    "fact": "قشرته بتمتص النور ده وبتطلّعه بلون أخضر مزرق."
+  },
+  {
+    "id": "truth-tortoise-teeth",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "السلحفاة البرية معندهاش سنان خالص",
+    "isTrue": true,
+    "fact": "عندها منقار حاد بتقطع بيه الأكل بدل السنان."
+  },
+  {
+    "id": "truth-frog-skin-breath",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "الضفدع يقدر يتنفس من جلده وهو في المية",
+    "isTrue": true,
+    "fact": "جلده الرطب بيمتص الأكسجين من المية على طول."
+  },
+  {
+    "id": "truth-gecko-tail",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "ديل البرص لو اتقطع مبيطلعش تاني أبدًا",
+    "isTrue": false,
+    "fact": "البرص بيسيب ديله عشان يهرب، وبيطلع له ديل جديد."
+  },
+  {
+    "id": "truth-spider-web-all",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "كل العناكب بتعمل شبكة عشان تصطاد أكلها",
+    "isTrue": false,
+    "fact": "عناكب كتير بتصطاد بالمطاردة من غير شبكة خالص."
+  },
+  {
+    "id": "truth-cockroach-fly",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "الصرصور مبيعرفش يطير خالص",
+    "isTrue": false,
+    "fact": "أنواع كتير من الصراصير ليها أجنحة وبتطير فعلًا."
+  },
+  {
+    "id": "truth-snake-ears",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "الثعبان عنده ودان باينة على جنب راسه",
+    "isTrue": false,
+    "fact": "معندوش ودان خارجية، وبيحس بالاهتزاز في الأرض."
+  },
+  {
+    "id": "truth-dragonfly-hover",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "اليعسوب يقدر يقف في الهوا ويطير لورا",
+    "isTrue": true,
+    "fact": "أجنحته الأربعة بتتحرك كل واحدة لوحدها تقريبًا."
+  },
+  {
+    "id": "truth-silkworm-thread",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "شرنقة دودة القز معمولة من خيط حرير واحد طويل",
+    "isTrue": true,
+    "fact": "الخيط الواحد ممكن يوصل طوله لمئات الأمتار."
+  },
+  {
+    "id": "truth-wood-frog-freeze",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "في ضفادع بتتجمد في الشتا وتصحى في الربيع",
+    "isTrue": true,
+    "fact": "ضفدع الخشب بيتحمل تجمد جسمه ويرجع يعيش."
+  },
+  {
+    "id": "truth-mantis-ear",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "فرس النبي عنده ودن واحدة بس في صدره",
+    "isTrue": true,
+    "fact": "الودن دي بتساعده يحس بالخفافيش ويهرب منها."
+  },
+  {
+    "id": "truth-spider-own-web",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "العنكبوت بيلزق في شبكته زي فريسته بالظبط",
+    "isTrue": false,
+    "fact": "بيمشي على خيوط مش لزجة، وجسمه مدهون بطبقة زيتية."
+  },
+  {
+    "id": "truth-butterfly-day",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الفراشة بتعيش يوم واحد بس وبعدين بتموت",
+    "isTrue": false,
+    "fact": "أغلب الفراشات بتعيش أسابيع، وبعضها شهور."
+  },
+  {
+    "id": "truth-crocodile-tongue",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "التمساح يقدر يطلّع لسانه بره بقه",
+    "isTrue": false,
+    "fact": "لسانه ثابت في قاع بقه ومبيتحركش لبره."
+  },
+  {
+    "id": "truth-male-bee-nectar",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "ذكر النحل هو اللي بيجمع الرحيق من الورد",
+    "isTrue": false,
+    "fact": "الشغالات الإناث هي اللي بتجمع الرحيق وحبوب اللقاح."
+  },
+  {
+    "id": "truth-diving-spider",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "في عنكبوت بيعيش تحت المية جوه فقاعة هوا",
+    "isTrue": true,
+    "fact": "عنكبوت الغوص بيبني فقاعة هوا يعيش وياكل فيها."
+  },
+  {
+    "id": "truth-snakes-eggs",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "كل الثعابين بتبيض عشان تجيب صغارها",
+    "isTrue": false,
+    "fact": "أنواع كتير من الثعابين بتولد صغارها أحياء."
+  },
+  {
+    "id": "truth-spider-skeleton",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "العنكبوت عنده هيكل عظمي جوه جسمه زي الإنسان",
+    "isTrue": false,
+    "fact": "هيكله بره جسمه زي درع، وبيقلعه وهو بيكبر."
+  },
+  {
+    "id": "truth-yawn-contagious",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "التثاؤب بيعدي، تشوف حد بيتاوب تتاوب انت كمان",
+    "isTrue": true,
+    "fact": "مجرد سماع التثاؤب أو التفكير فيه ممكن يعديك."
+  },
+  {
+    "id": "truth-sleep-memory",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "النوم بيساعد الذاكرة تثبت اللي اتعلمته",
+    "isTrue": true,
+    "fact": "المخ بيراجع ويثبت الذكريات وانت نايم."
+  },
+  {
+    "id": "truth-nerve-speed",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "فيه إشارات عصبية سرعتها أكتر من ٣٠٠ كيلو في الساعة",
+    "isTrue": true,
+    "fact": "أسرعها ممكن يوصل لحوالي ٤٠٠ كيلو في الساعة."
+  },
+  {
+    "id": "truth-dreams-black-white",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "الأحلام كلها بالأبيض والأسود",
+    "isTrue": false,
+    "fact": "أغلب الناس بتحلم بالألوان عادي."
+  },
+  {
+    "id": "truth-no-sleep-life",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "الإنسان يقدر يعيش من غير نوم خالص عادي",
+    "isTrue": false,
+    "fact": "قلة النوم بتدمر التركيز والذاكرة والصحة."
+  },
+  {
+    "id": "truth-dreams-before-waking",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "الأحلام بتحصل بس قبل ما تصحى على طول",
+    "isTrue": false,
+    "fact": "بنحلم كذا مرة في الليلة، وبننسى أغلبها."
+  },
+  {
+    "id": "truth-memory-camera",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "الذاكرة بتسجل كل حاجة زي الكاميرا بالظبط",
+    "isTrue": false,
+    "fact": "المخ بيبني الذكرى من جديد كل مرة وبيغلط أحيانًا."
+  },
+  {
+    "id": "truth-brain-no-pain",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "المخ نفسه مبيحسش بالألم",
+    "isTrue": true,
+    "fact": "نسيج المخ مفيهوش مستقبلات ألم أصلًا."
+  },
+  {
+    "id": "truth-brain-energy",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "المخ بيستهلك حوالي خمس طاقة الجسم كله",
+    "isTrue": true,
+    "fact": "رغم صغر حجمه، بياخد حوالي ٢٠٪ من الطاقة."
+  },
+  {
+    "id": "truth-rem-dreams",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "أوضح الأحلام بتيجي وعينيك بتتحرك بسرعة وانت نايم",
+    "isTrue": true,
+    "fact": "دي مرحلة حركة العين السريعة، وأحلامها أوضح."
+  },
+  {
+    "id": "truth-childhood-amnesia",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "أغلبنا مبيفتكرش حاجة من أول سنين عمره",
+    "isTrue": true,
+    "fact": "ذكريات أول ٣ أو ٤ سنين بتضيع عند أغلب الناس."
+  },
+  {
+    "id": "truth-left-right-brain",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "اللي بيستخدم ناحية مخه اليمين فنان بالفطرة",
+    "isTrue": false,
+    "fact": "الناحيتين بيشتغلوا مع بعض في كل حاجة تقريبًا."
+  },
+  {
+    "id": "truth-brain-all-grey",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "المخ كله لونه رمادي من جوه وبره",
+    "isTrue": false,
+    "fact": "فيه مادة رمادية ومادة بيضا من الألياف العصبية."
+  },
+  {
+    "id": "truth-nerve-heal-fast",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "العصب اللي بيتقطع بيلحم ويرجع زي ما كان في يومين",
+    "isTrue": false,
+    "fact": "الأعصاب بتتجدد ببطء شديد، حوالي مللي في اليوم."
+  },
+  {
+    "id": "truth-photographic-memory",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "الإنسان يقدر يفتكر كل تفصيلة شافها لو ركز كويس",
+    "isTrue": false,
+    "fact": "الذاكرة التصويرية الكاملة نادرة جدًا ومش عند الكل."
+  },
+  {
+    "id": "truth-brain-neurons",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "المخ فيه حوالي ٨٦ مليار خلية عصبية",
+    "isTrue": true,
+    "fact": "عدد الخلايا العصبية في المخ البشري حوالي ٨٦ مليار."
+  },
+  {
+    "id": "truth-sleep-learning",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "تقدر تتعلم لغة جديدة وانت نايم من التسجيلات",
+    "isTrue": false,
+    "fact": "المخ مبيتعلمش حاجات معقدة جديدة وانت نايم."
+  },
+  {
+    "id": "truth-short-memory-limit",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "الذاكرة قصيرة المدى بتشيل معلومات بلا حدود",
+    "isTrue": false,
+    "fact": "بتشيل حوالي ٧ حاجات بس في نفس الوقت."
+  },
+  {
+    "id": "truth-spoon-refraction",
+    "level": 1,
+    "category": "علوم",
+    "statement": "المعلقة في كوباية المية تبان مكسورة وهي سليمة",
+    "isTrue": true,
+    "fact": "النور بينكسر وهو بيعدي من المية للهوا."
+  },
+  {
+    "id": "truth-static-hair",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الكهربا الساكنة ممكن تخلي شعرك يقف لفوق",
+    "isTrue": true,
+    "fact": "الشحنات المتشابهة على الشعر بتتنافر وتبعده."
+  },
+  {
+    "id": "truth-light-fastest",
+    "level": 1,
+    "category": "علوم",
+    "statement": "النور أسرع حاجة معروفة في الكون",
+    "isTrue": true,
+    "fact": "سرعته حوالي ٣٠٠ ألف كم في الثانية."
+  },
+  {
+    "id": "truth-magnet-all-metals",
+    "level": 1,
+    "category": "علوم",
+    "statement": "المغناطيس بيشد كل المعادن",
+    "isTrue": false,
+    "fact": "الألومنيوم والنحاس والدهب مبيتشدوش للمغناطيس."
+  },
+  {
+    "id": "truth-echo-wall",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الصدى بيحصل لما الصوت يعدي من الحيطة",
+    "isTrue": false,
+    "fact": "الصدى صوت بيرتد ويرجع لما يخبط في سطح."
+  },
+  {
+    "id": "truth-air-weight",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الهوا ملوش وزن خالص",
+    "isTrue": false,
+    "fact": "الهوا ليه وزن، وضغطه بيأثر علينا طول الوقت."
+  },
+  {
+    "id": "truth-bulb-heat",
+    "level": 1,
+    "category": "علوم",
+    "statement": "اللمبة بتطلع نور بس ومبتسخنش أبدًا",
+    "isTrue": false,
+    "fact": "جزء كبير من طاقة اللمبة بيروح حرارة."
+  },
+  {
+    "id": "truth-salt-ice",
+    "level": 2,
+    "category": "علوم",
+    "statement": "الملح بيخلي التلج يسيح أسرع",
+    "isTrue": true,
+    "fact": "الملح بينزّل درجة تجمد المية فالتلج بيسيح."
+  },
+  {
+    "id": "truth-wood-electricity",
+    "level": 2,
+    "category": "علوم",
+    "statement": "الكهربا بتمشي في الخشب زي ما بتمشي في السلك",
+    "isTrue": false,
+    "fact": "الخشب الناشف عازل، والكهربا مابتمشيش فيه."
+  },
+  {
+    "id": "truth-pure-water-conductor",
+    "level": 2,
+    "category": "علوم",
+    "statement": "المية النقية المقطرة موصّل قوي للكهربا",
+    "isTrue": false,
+    "fact": "المية النقية ضعيفة التوصيل، والأملاح هي اللي بتوصّل."
+  },
+  {
+    "id": "truth-magnet-split",
+    "level": 2,
+    "category": "علوم",
+    "statement": "لو قسمت المغناطيس نصين، كل نص هيبقى بقطب واحد",
+    "isTrue": false,
+    "fact": "كل نص بيبقى مغناطيس كامل بقطبين شمال وجنوب."
+  },
+  {
+    "id": "truth-ice-expands",
+    "level": 3,
+    "category": "علوم",
+    "statement": "المية بتتمدد لما تتجمد وممكن تكسر المواسير",
+    "isTrue": true,
+    "fact": "التلج بياخد مكان أكبر من المية اللي اتعمل منها."
+  },
+  {
+    "id": "truth-glass-liquid",
+    "level": 3,
+    "category": "علوم",
+    "statement": "الإزاز سائل بيتحرك ببطء شديد على مر السنين",
+    "isTrue": false,
+    "fact": "الإزاز مادة صلبة، ودي خرافة مشهورة عنه."
+  },
+  {
+    "id": "truth-metal-heat-weight",
+    "level": 3,
+    "category": "علوم",
+    "statement": "المعدن بيبقى أخف لما يسخن عشان بيتمدد",
+    "isTrue": false,
+    "fact": "بيتمدد ويكبر حجمه، بس وزنه بيفضل زي ما هو."
+  },
+  {
+    "id": "truth-citadel-age",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "قلعة صلاح الدين في القاهرة عمرها أكتر من ٨٠٠ سنة",
+    "isTrue": true,
+    "fact": "بدأ بناها سنة ١١٧٦ عشان تحمي القاهرة."
+  },
+  {
+    "id": "truth-bibliotheca-opened",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "مكتبة الإسكندرية الجديدة اتفتحت سنة ٢٠٠٢",
+    "isTrue": true,
+    "fact": "اتبنت قريب من مكان المكتبة القديمة المشهورة."
+  },
+  {
+    "id": "truth-abdeen-palace",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "قصر عابدين اتبنى في عهد الخديوي إسماعيل",
+    "isTrue": true,
+    "fact": "كان مقر الحكم في مصر لسنين طويلة."
+  },
+  {
+    "id": "truth-montaza-cairo",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "قصر المنتزه موجود في القاهرة",
+    "isTrue": false,
+    "fact": "قصر المنتزه وحدايقه موجودين في إسكندرية."
+  },
+  {
+    "id": "truth-cairo-older-alex",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "مدينة القاهرة أقدم من مدينة إسكندرية",
+    "isTrue": false,
+    "fact": "إسكندرية أقدم بقرون، والقاهرة اتأسست سنة ٩٦٩."
+  },
+  {
+    "id": "truth-qaitbay-lighthouse",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "قلعة قايتباي اتبنت مكان فنار إسكندرية القديم",
+    "isTrue": true,
+    "fact": "القلعة قامت على نفس مكان الفنار المشهور."
+  },
+  {
+    "id": "truth-ibn-tulun-minaret",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "مئذنة جامع ابن طولون سلمها من بره بيلف حواليها",
+    "isTrue": true,
+    "fact": "السلم الحلزوني الخارجي علامة مميزة للجامع."
+  },
+  {
+    "id": "truth-baron-palace",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "قصر البارون في مصر الجديدة مستوحى من معابد الهند",
+    "isTrue": true,
+    "fact": "زخارفه وتماثيله على الطراز الهندي المشهور."
+  },
+  {
+    "id": "truth-cairo-metro-first",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "مترو القاهرة أول مترو أنفاق في أفريقيا",
+    "isTrue": true,
+    "fact": "أول خط اتفتح سنة ١٩٨٧ وكان الأول في القارة."
+  },
+  {
+    "id": "truth-ismailia-oldest",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "الإسماعيلية أقدم مدينة في مصر",
+    "isTrue": false,
+    "fact": "اتأسست سنة ١٨٦٣ مع حفر قناة السويس."
+  },
+  {
+    "id": "truth-port-said-old",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "بورسعيد اتأسست قبل قناة السويس بقرون",
+    "isTrue": false,
+    "fact": "بورسعيد اتأسست سنة ١٨٥٩ مع بداية حفر القناة."
+  },
+  {
+    "id": "truth-heliopolis-older",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "حي مصر الجديدة أقدم من حي السيدة زينب",
+    "isTrue": false,
+    "fact": "مصر الجديدة اتعملت سنة ١٩٠٥، والسيدة أقدم بكتير."
+  },
+  {
+    "id": "truth-qasr-nil-bridge",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "كوبري قصر النيل اتبنى من ٢٠ سنة بس",
+    "isTrue": false,
+    "fact": "الكوبري الحالي اتفتح سنة ١٩٣٣ ولسه شغال."
+  },
+  {
+    "id": "truth-islamic-cairo-unesco",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "القاهرة الإسلامية مسجلة تراث عالمي عند اليونسكو",
+    "isTrue": true,
+    "fact": "اتسجلت سنة ١٩٧٩ لمبانيها التاريخية الكتير."
+  },
+  {
+    "id": "truth-fustat-cairo",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "مدينة الفسطاط هي نفسها القاهرة الحالية بالظبط",
+    "isTrue": false,
+    "fact": "الفسطاط مدينة أقدم، والقاهرة اتبنت شمالها بعدها."
+  },
+  {
+    "id": "truth-ankara-capital",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "عاصمة تركيا أنقرة، مش إسطنبول",
+    "isTrue": true,
+    "fact": "إسطنبول أكبر مدينة، بس العاصمة هي أنقرة."
+  },
+  {
+    "id": "truth-istanbul-continents",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "مدينة إسطنبول واقعة في قارتين في نفس الوقت",
+    "isTrue": true,
+    "fact": "جزء منها في أوروبا وجزء في آسيا."
+  },
+  {
+    "id": "truth-venice-canals",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "مدينة البندقية مبنية على جزر بينها قنوات مية",
+    "isTrue": true,
+    "fact": "الناس بتتنقل فيها بالمراكب بدل العربيات."
+  },
+  {
+    "id": "truth-britain-pound",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "عملة بريطانيا الجنيه الإسترليني، مش اليورو",
+    "isTrue": true,
+    "fact": "بريطانيا احتفظت بعملتها ومستخدمتش اليورو."
+  },
+  {
+    "id": "truth-new-york-capital",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "عاصمة أمريكا هي نيويورك",
+    "isTrue": false,
+    "fact": "العاصمة واشنطن، ونيويورك أكبر مدينة بس."
+  },
+  {
+    "id": "truth-shanghai-capital",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "عاصمة الصين هي شنغهاي",
+    "isTrue": false,
+    "fact": "العاصمة بكين، وشنغهاي مدينة تجارية كبيرة."
+  },
+  {
+    "id": "truth-barcelona-capital",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "عاصمة إسبانيا هي برشلونة",
+    "isTrue": false,
+    "fact": "العاصمة مدريد، وبرشلونة تاني أكبر مدينة."
+  },
+  {
+    "id": "truth-south-africa-capitals",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "جنوب أفريقيا عندها ٣ عواصم",
+    "isTrue": true,
+    "fact": "بريتوريا وكيب تاون وبلومفونتين، لكل واحدة دور."
+  },
+  {
+    "id": "truth-austria-german",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "اللغة الرسمية في النمسا هي الألماني",
+    "isTrue": true,
+    "fact": "النمساويين بيتكلموا ألماني رغم إنهم مش ألمانيا."
+  },
+  {
+    "id": "truth-canada-languages",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "كندا عندها لغتين رسميتين: الإنجليزي والفرنساوي",
+    "isTrue": true,
+    "fact": "اللغتين مستخدمين رسميًا في البلد كلها."
+  },
+  {
+    "id": "truth-rio-capital",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "عاصمة البرازيل هي ريو دي جانيرو",
+    "isTrue": false,
+    "fact": "العاصمة برازيليا، وريو كانت العاصمة زمان."
+  },
+  {
+    "id": "truth-london-scotland",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "مدينة لندن هي عاصمة اسكتلندا",
+    "isTrue": false,
+    "fact": "عاصمة اسكتلندا إدنبرة، ولندن عاصمة إنجلترا."
+  },
+  {
+    "id": "truth-turkey-all-in-europe",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "تركيا كلها موجودة في قارة أوروبا",
+    "isTrue": false,
+    "fact": "أغلبها في آسيا وجزء صغير بس في أوروبا."
+  },
+  {
+    "id": "truth-kuwait-riyal",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "عملة الكويت هي الريال",
+    "isTrue": false,
+    "fact": "عملة الكويت الدينار، والريال عملة السعودية وقطر."
+  },
+  {
+    "id": "truth-switzerland-capital",
+    "level": 3,
+    "category": "جغرافيا",
+    "statement": "سويسرا معندهاش عاصمة رسمية",
+    "isTrue": true,
+    "fact": "برن مقر الحكومة فعليًا من غير ما تكون عاصمة رسمية."
+  },
+  {
+    "id": "truth-bolivia-capitals",
+    "level": 3,
+    "category": "جغرافيا",
+    "statement": "بوليفيا ليها عاصمتين: سوكري ولاباز",
+    "isTrue": true,
+    "fact": "سوكري العاصمة الدستورية، ولاباز مقر الحكومة."
+  },
+  {
+    "id": "truth-belgium-french-only",
+    "level": 3,
+    "category": "جغرافيا",
+    "statement": "الفرنساوي هي اللغة الرسمية الوحيدة في بلجيكا",
+    "isTrue": false,
+    "fact": "بلجيكا عندها ٣ لغات رسمية: هولندي وفرنساوي وألماني."
+  },
+  {
+    "id": "truth-singapore-chinese-only",
+    "level": 3,
+    "category": "جغرافيا",
+    "statement": "الصيني هي اللغة الرسمية الوحيدة في سنغافورة",
+    "isTrue": false,
+    "fact": "سنغافورة عندها ٤ لغات رسمية، منها الإنجليزي."
+  },
+  {
+    "id": "truth-dog-colour-vision",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "الكلب بيشوف الدنيا أبيض وأسود بس",
+    "isTrue": false,
+    "fact": "بيشوف ألوان محدودة، خصوصًا الأزرق والأصفر."
+  },
+  {
+    "id": "truth-goat-horizontal-pupils",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "حدقة عين الماعز مستطيلة وبالعرض",
+    "isTrue": true,
+    "fact": "بتديها رؤية واسعة حوالينها وهي بترعى."
+  },
+  {
+    "id": "truth-chicken-teeth",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "الفرخة عندها سنان صغيرة جوه منقارها",
+    "isTrue": false,
+    "fact": "الفراخ ماعندهاش سنان، منقارها بس."
+  },
+  {
+    "id": "truth-duck-waterproof-feathers",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "ريش البط بيقاوم المية وما بيتبلّش بسهولة",
+    "isTrue": true,
+    "fact": "زيت طبيعي على الريش بيخلي المية تزحلق."
+  },
+  {
+    "id": "truth-sheep-wool-sheds",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "صوف الخروف بيقع لوحده كله كل صيف",
+    "isTrue": false,
+    "fact": "أغلب الخرفان محتاجة جزّ عشان الصوف يتشال."
+  },
+  {
+    "id": "truth-cat-always-lands-safe",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "القطة دايمًا بتنزل على رجليها ومابتتعورش أبدًا",
+    "isTrue": false,
+    "fact": "غالبًا بتعدل نفسها، بس ممكن تتعور برضه."
+  },
+  {
+    "id": "truth-horse-cannot-vomit",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الحصان تقريبًا مايقدرش يرجّع زي الإنسان",
+    "isTrue": true,
+    "fact": "تركيب معدته وصمامه بيمنعوا الترجيع غالبًا."
+  },
+  {
+    "id": "truth-goat-eats-tin-cans",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الماعز بتاكل علب الصفيح المعدن فعلًا",
+    "isTrue": false,
+    "fact": "ممكن تمضغ الغلاف، لكن المعدن مش أكلها."
+  },
+  {
+    "id": "truth-snail-thousands-of-teeth",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الحلزون عنده آلاف الأسنان الصغيرة على لسانه",
+    "isTrue": true,
+    "fact": "أسنانه على شريط اسمه الرادولا بيكشط بيه الأكل."
+  },
+  {
+    "id": "truth-dorcas-gazelle-drinks-daily",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "غزال الصحراء لازم يشرب مية كل يوم عشان يعيش",
+    "isTrue": false,
+    "fact": "بياخد رطوبة كتير من النباتات اللي بياكلها."
+  },
+  {
+    "id": "truth-cow-four-stomachs",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "معدة البقرة متقسمة لأربع حجرات",
+    "isTrue": true,
+    "fact": "الحجرات دي بتساعدها تهضم العشب الصعب."
+  },
+  {
+    "id": "truth-buffalo-cannot-swim",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الجاموس مابيعرفش يعوم خالص",
+    "isTrue": false,
+    "fact": "الجاموس بيعوم كويس وبيحب يقعد في المية."
+  },
+  {
+    "id": "truth-rabbit-teeth-grow",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "سنان الأرنب بتفضل تطول طول عمره",
+    "isTrue": true,
+    "fact": "المضغ المستمر بياكل منها ويظبط طولها."
+  },
+  {
+    "id": "truth-cat-sweet-taste",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "القطط بتدوق طعم السكر وبتحبه زي الإنسان",
+    "isTrue": false,
+    "fact": "القطط ناقصها مستقبلات طعم الحلاوة."
+  },
+  {
+    "id": "truth-camel-closes-nostrils",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "الجمل يقدر يقفل مناخيره وقت العاصفة الرملية",
+    "isTrue": true,
+    "fact": "كده بيقلل دخول الرمل وهو بيتنفس."
+  },
+  {
+    "id": "truth-mule-foals",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "البغل يقدر يخلّف عادي زي الحصان والحمار",
+    "isTrue": false,
+    "fact": "البغال غالبًا عقيمة ومابتخلّفش."
+  },
+  {
+    "id": "truth-sand-cat-paw-fur",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "قط الرمال عنده فرو كثيف على كفوفه",
+    "isTrue": true,
+    "fact": "الفرو بيحميه من الرمل السخن وبيكتم خطواته."
+  },
+  {
+    "id": "truth-horse-breathes-mouth",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "الحصان بيتنفس من بقه عادي زي الإنسان",
+    "isTrue": false,
+    "fact": "الحصان بيتنفس من مناخيره بس تقريبًا."
+  },
+  {
+    "id": "truth-baby-teeth-twenty",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "الطفل عنده عشرين سنة لبنية في العادة",
+    "isTrue": true,
+    "fact": "السنان اللبنية عشرين وبتتبدل بعدين."
+  },
+  {
+    "id": "truth-adult-teeth-twenty",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "الإنسان البالغ عنده عشرين سنة دائمة بس",
+    "isTrue": false,
+    "fact": "العدد الكامل اتنين وتلاتين بضروس العقل."
+  },
+  {
+    "id": "truth-saliva-protects-mouth",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "اللعاب بيحمي البق والسنان وبيخليه رطب",
+    "isTrue": true,
+    "fact": "بيغسل البق وبيساعد ضد الميكروبات."
+  },
+  {
+    "id": "truth-fever-is-disease",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "الحمى مرض لوحدها، مش علامة على حاجة تانية",
+    "isTrue": false,
+    "fact": "الحمى غالبًا علامة إن الجسم بيقاوم عدوى."
+  },
+  {
+    "id": "truth-saliva-only-eating",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "اللعاب بيطلع بس وإحنا بناكل",
+    "isTrue": false,
+    "fact": "الغدد بتطلّع لعاب طول اليوم بكميات مختلفة."
+  },
+  {
+    "id": "truth-wisdom-teeth-late",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "ضروس العقل بتطلع متأخر عن باقي السنان الدائمة",
+    "isTrue": true,
+    "fact": "غالبًا بتظهر في أواخر المراهقة أو بعدها."
+  },
+  {
+    "id": "truth-broken-tooth-heals",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "السنة المكسورة بتلحم لوحدها وترجع زي ما كانت",
+    "isTrue": false,
+    "fact": "مينا السنة مابتتجددش زي الجلد."
+  },
+  {
+    "id": "truth-immune-memory",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "جهاز المناعة بيفتكر بعض الميكروبات اللي قابلها",
+    "isTrue": true,
+    "fact": "خلايا ذاكرة بتخليه يرد أسرع المرة الجاية."
+  },
+  {
+    "id": "truth-antibodies-living-cells",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "الأجسام المضادة خلايا حية بتاكل الميكروبات",
+    "isTrue": false,
+    "fact": "دي بروتينات بتلزق في الميكروب وتميّزه."
+  },
+  {
+    "id": "truth-shivering-makes-heat",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "الرعشة من البرد بتساعد الجسم يولّع حرارة",
+    "isTrue": true,
+    "fact": "انقباض العضلات السريع بيطلّع حرارة."
+  },
+  {
+    "id": "truth-sweat-cold-itself",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "العرق بيبرّدنا عشان هو نفسه ساقع",
+    "isTrue": false,
+    "fact": "التبريد بييجي لما العرق يتبخر من الجلد."
+  },
+  {
+    "id": "truth-saliva-fights-germs",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "في اللعاب مواد بتساعد تحارب بعض الميكروبات",
+    "isTrue": true,
+    "fact": "فيه إنزيمات ومواد دفاعية طبيعية."
+  },
+  {
+    "id": "truth-tonsils-immune",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "اللوز جزء من جهاز المناعة",
+    "isTrue": true,
+    "fact": "بتساعد الجسم يتعرف على الميكروبات الداخلة."
+  },
+  {
+    "id": "truth-immunity-only-blood",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "المناعة موجودة في الدم بس ومفيش غيره",
+    "isTrue": false,
+    "fact": "فيه غدد وخلايا مناعة في أماكن كتير."
+  },
+  {
+    "id": "truth-fever-thermostat",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "في الحمى، ترموستات الجسم نفسه بيعلى",
+    "isTrue": true,
+    "fact": "المخ بيرفع الحرارة المستهدفة وقت العدوى."
+  },
+  {
+    "id": "truth-temp-always-exact",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "حرارة كل الناس الطبيعية ٣٧ بالظبط طول اليوم",
+    "isTrue": false,
+    "fact": "بتختلف بين الناس وبتتغير خلال اليوم."
+  },
+  {
+    "id": "truth-tooth-root-ligament",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "جدر السنة ماسك في الفك برباط صغير",
+    "isTrue": true,
+    "fact": "الرباط ده بيمسك السنة ويمتص الصدمات."
+  },
+  {
+    "id": "truth-saliva-mostly-protein",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "اللعاب أغلبه بروتينات، والمية فيه قليلة",
+    "isTrue": false,
+    "fact": "اللعاب تقريبًا كله مية، وفيه مواد قليلة."
+  },
+  {
+    "id": "truth-air-mostly-oxygen",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الهوا اللي بنتنفسه أغلبه أكسجين",
+    "isTrue": false,
+    "fact": "أغلبه نيتروجين، والأكسجين حوالي الخمس."
+  },
+  {
+    "id": "truth-steel-iron-carbon",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الصلب بيتصنع أساسًا من حديد وكربون",
+    "isTrue": true,
+    "fact": "نسبة كربون صغيرة بتقوّي الحديد جدًا."
+  },
+  {
+    "id": "truth-helium-lighter-air",
+    "level": 1,
+    "category": "علوم",
+    "statement": "غاز الهيليوم أخف من الهوا",
+    "isTrue": true,
+    "fact": "عشان كده بالونة الهيليوم بتطلع لفوق."
+  },
+  {
+    "id": "truth-fire-needs-oxygen",
+    "level": 1,
+    "category": "علوم",
+    "statement": "النار محتاجة أكسجين عشان تفضل مولعة",
+    "isTrue": true,
+    "fact": "من غير أكسجين الاحتراق بيقف."
+  },
+  {
+    "id": "truth-atom-naked-eye",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الذرة تتشاف بالعين المجردة لو قرّبنا قوي",
+    "isTrue": false,
+    "fact": "الذرة أصغر بكتير من إن العين تشوفها."
+  },
+  {
+    "id": "truth-hydrogen-heaviest",
+    "level": 2,
+    "category": "علوم",
+    "statement": "الهيدروجين أتقل عنصر في الجدول الدوري",
+    "isTrue": false,
+    "fact": "الهيدروجين أخف عنصر معروف."
+  },
+  {
+    "id": "truth-lead-lighter-aluminium",
+    "level": 2,
+    "category": "علوم",
+    "statement": "الرصاص أخف من الألومنيوم في نفس الحجم",
+    "isTrue": false,
+    "fact": "الرصاص أكثف وأتقل بكتير من الألومنيوم."
+  },
+  {
+    "id": "truth-aluminium-oxide-layer",
+    "level": 2,
+    "category": "علوم",
+    "statement": "الألومنيوم بيكوّن طبقة أكسيد رقيقة تحميه",
+    "isTrue": true,
+    "fact": "الطبقة دي بتقلل تأكله مع الهوا."
+  },
+  {
+    "id": "truth-copper-silvery",
+    "level": 2,
+    "category": "علوم",
+    "statement": "النحاس النقي لونه فضي زي الألومنيوم",
+    "isTrue": false,
+    "fact": "النحاس لونه محمّر مميز وهو نقي."
+  },
+  {
+    "id": "truth-atom-mostly-empty-space",
+    "level": 3,
+    "category": "علوم",
+    "statement": "الذرة أغلب حجمها فراغ فاضي",
+    "isTrue": true,
+    "fact": "النواة صغيرة جدًا في النص والإلكترونات حواليها."
+  },
+  {
+    "id": "truth-electrons-in-nucleus",
+    "level": 3,
+    "category": "علوم",
+    "statement": "الإلكترونات موجودة جوه نواة الذرة",
+    "isTrue": false,
+    "fact": "النواة فيها بروتونات ونيوترونات."
+  },
+  {
+    "id": "truth-chlorine-greenish-gas",
+    "level": 3,
+    "category": "علوم",
+    "statement": "غاز الكلور لونه أخضر مصفر",
+    "isTrue": true,
+    "fact": "لونه واسمه جايين من كلمة يونانية للأخضر."
+  },
+  {
+    "id": "truth-tungsten-melts-easily",
+    "level": 3,
+    "category": "علوم",
+    "statement": "التنجستن بيسيح بسرعة على نار البوتاجاز",
+    "isTrue": false,
+    "fact": "التنجستن من أعلى المعادن في حرارة الانصهار."
+  },
+  {
+    "id": "truth-ibn-battuta-to-china",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "ابن بطوطة سافر من المغرب ووصل لحد الصين",
+    "isTrue": true,
+    "fact": "رحلاته غطت بلاد كتير في أفريقيا وآسيا."
+  },
+  {
+    "id": "truth-columbus-reached-india",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "كولومبوس وصل الهند فعلًا في رحلته المشهورة",
+    "isTrue": false,
+    "fact": "وصل جزر في الأمريكتين وهو فاكرها الهند."
+  },
+  {
+    "id": "truth-hatshepsut-punt-voyage",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "الملكة حتشبسوت بعتت رحلة بحرية لبلاد بونت تجيب بخور",
+    "isTrue": true,
+    "fact": "الرحلة مرسومة على جدران معبدها في الدير البحري."
+  },
+  {
+    "id": "truth-marco-first-european-china",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "ماركو بولو أول أوروبي يوصل الصين خالص",
+    "isTrue": false,
+    "fact": "أوروبيين وصلوا الصين قبله بسنين."
+  },
+  {
+    "id": "truth-zheng-he-east-africa",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "رحلات تشنج خه البحرية وصلت لشرق أفريقيا",
+    "isTrue": true,
+    "fact": "أساطيله الصينية زارت سواحل المحيط الهندي."
+  },
+  {
+    "id": "truth-cook-empty-australia",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "كابتن كوك لقى أستراليا فاضية ومفيهاش بشر",
+    "isTrue": false,
+    "fact": "السكان الأصليين عاشوا هناك من آلاف السنين."
+  },
+  {
+    "id": "truth-ibn-majid-navigation",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "ابن ماجد كتب عن الملاحة في المحيط الهندي",
+    "isTrue": true,
+    "fact": "كتاباته شرحت الرياح والطرق البحرية."
+  },
+  {
+    "id": "truth-america-named-columbus",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "قارة أمريكا اتسمّت على اسم كولومبوس",
+    "isTrue": false,
+    "fact": "الاسم جاي من الرحالة أمريجو فسبوتشي."
+  },
+  {
+    "id": "truth-dias-cape-good-hope",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "بارتولوميو دياز لف حوالين رأس الرجاء الصالح",
+    "isTrue": true,
+    "fact": "كان أول أوروبي معروف يعمل كده بحريًا."
+  },
+  {
+    "id": "truth-henry-reached-india",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "الأمير هنري الملاح وصل الهند بنفسه بالسفينة",
+    "isTrue": false,
+    "fact": "هو شجع الرحلات، ومات قبل الوصول للهند."
+  },
+  {
+    "id": "truth-ibn-jubayr-travel-book",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "ابن جبير كتب كتاب رحلة عن سفره للحج",
+    "isTrue": true,
+    "fact": "وصف فيه مدن وبلاد عدّى عليها في طريقه."
+  },
+  {
+    "id": "truth-xuanzang-by-sea",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "الرحالة الصيني شوانزانج راح الهند بالبحر",
+    "isTrue": false,
+    "fact": "راح بريًا عبر طريق الحرير وآسيا الوسطى."
+  },
+  {
+    "id": "truth-pytheas-britain",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "الرحالة اليوناني بيثياس أبحر لحد بريطانيا",
+    "isTrue": true,
+    "fact": "وصف سواحلها من أكتر من ألفين سنة."
+  },
+  {
+    "id": "truth-mercator-areas-true",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "خريطة ميركاتور بتحافظ على مساحات الدول صح",
+    "isTrue": false,
+    "fact": "بتكبّر الأماكن القريبة من القطبين جدًا."
+  },
+  {
+    "id": "truth-hanno-west-africa",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "حانون القرطاجي أبحر على ساحل أفريقيا الغربي",
+    "isTrue": true,
+    "fact": "رحلته متسجلة في نص قديم مشهور."
+  },
+  {
+    "id": "truth-magellan-returned-alive",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "ماجلان كمّل لفته حوالين العالم ورجع بنفسه",
+    "isTrue": false,
+    "fact": "مات في الفلبين، وطاقمه كمّل الرحلة."
+  },
+  {
+    "id": "truth-red-sea-between-continents",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "البحر الأحمر بين أفريقيا وآسيا",
+    "isTrue": true,
+    "fact": "على ضفته الغربية مصر والسودان وإريتريا."
+  },
+  {
+    "id": "truth-mediterranean-landlocked",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "البحر المتوسط محاط باليابسة من كل ناحية",
+    "isTrue": false,
+    "fact": "بيتصل بالمحيط الأطلسي من ناحية الغرب."
+  },
+  {
+    "id": "truth-indian-smallest-ocean",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "المحيط الهندي أصغر محيطات العالم",
+    "isTrue": false,
+    "fact": "المحيط المتجمد الشمالي هو الأصغر."
+  },
+  {
+    "id": "truth-bering-russia-alaska",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "مضيق بيرنج بين روسيا وألاسكا",
+    "isTrue": true,
+    "fact": "بيفصل آسيا عن أمريكا الشمالية هناك."
+  },
+  {
+    "id": "truth-africa-second-largest-continent",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "أفريقيا تاني أكبر قارة في العالم بعد آسيا",
+    "isTrue": true,
+    "fact": "آسيا الأولى في المساحة وأفريقيا وراها على طول."
+  },
+  {
+    "id": "truth-atlantic-pacific-never-meet",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "المحيط الأطلسي والهادي عمرهم ما يتقابلوا",
+    "isTrue": false,
+    "fact": "مياههم بتتصل في جنوب أمريكا الجنوبية."
+  },
+  {
+    "id": "truth-gulf-aqaba-jordan",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "خليج العقبة بيوصل لحد الأردن",
+    "isTrue": true,
+    "fact": "مدينة العقبة الأردنية على آخر الخليج."
+  },
+  {
+    "id": "truth-bosphorus-red-sea",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "مضيق البوسفور بيوصل البحر الأحمر بالمتوسط",
+    "isTrue": false,
+    "fact": "بيوصل البحر الأسود ببحر مرمرة."
+  },
+  {
+    "id": "truth-kiel-canal-seas",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "قناة كيل في ألمانيا بتوصل بحر الشمال بالبلطيق",
+    "isTrue": true,
+    "fact": "بتختصر الطريق حوالين الدنمارك."
+  },
+  {
+    "id": "truth-hormuz-black-sea",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "مضيق هرمز بيوصل البحر الأسود بالمتوسط",
+    "isTrue": false,
+    "fact": "هرمز بين الخليج وخليج عمان."
+  },
+  {
+    "id": "truth-southern-ocean-antarctica",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "المحيط الجنوبي بيحاوط قارة أنتاركتيكا",
+    "isTrue": true,
+    "fact": "مياهه بتلف حوالين القارة القطبية."
+  },
+  {
+    "id": "truth-drake-passage-antarctica",
+    "level": 3,
+    "category": "جغرافيا",
+    "statement": "ممر دريك بين أمريكا الجنوبية وأنتاركتيكا",
+    "isTrue": true,
+    "fact": "بيوصل المحيط الأطلسي بالهادي في الجنوب."
+  },
+  {
+    "id": "truth-bab-el-mandeb-aden",
+    "level": 3,
+    "category": "جغرافيا",
+    "statement": "باب المندب بيوصل البحر الأحمر بخليج عدن",
+    "isTrue": true,
+    "fact": "هو المدخل الجنوبي للبحر الأحمر."
+  },
+  {
+    "id": "truth-arctic-fox-coat",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "الثعلب القطبي فروُه بيبيضّ في الشتا",
+    "isTrue": true,
+    "fact": "وفي الصيف لونه بيبقى بني أو رمادي."
+  },
+  {
+    "id": "truth-lemming-cliff-myth",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "حيوان الليمينج بيرمي نفسه من الجبل جماعات",
+    "isTrue": false,
+    "fact": "دي أسطورة مشهورة، مش سلوك حقيقي عنده."
+  },
+  {
+    "id": "truth-toucan-beak-light",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "منقار الطوقان الكبير خفيف ومش تقيل زي ما يبان",
+    "isTrue": true,
+    "fact": "جواه فراغات وعظم خفيف بيقلل وزنه."
+  },
+  {
+    "id": "truth-rainforest-animals-ground",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "أغلب حيوانات الغابة المطيرة عايشة على الأرض",
+    "isTrue": false,
+    "fact": "كتير منها عايش فوق في قمم الشجر."
+  },
+  {
+    "id": "truth-cave-stalactite-ceiling",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "الهوابط في الكهوف بتتكوّن نازلة من السقف",
+    "isTrue": true,
+    "fact": "نقط المية المعدنية بتبنيها ببطء شديد."
+  },
+  {
+    "id": "truth-cave-plants-no-light",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "النباتات الخضرا بتكبر في عمق الكهف من غير نور",
+    "isTrue": false,
+    "fact": "من غير نور الشمس، النبات الأخضر ما يقدرش يعيش."
+  },
+  {
+    "id": "truth-musk-ox-qiviut",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "ثور المسك عنده طبقة فرو داخلية دافية جدًا",
+    "isTrue": true,
+    "fact": "الطبقة دي اسمها قيوفيوت وبتحميه من البرد."
+  },
+  {
+    "id": "truth-snowy-owl-night-only",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "البومة الثلجية ما بتصطادش غير بالليل بس",
+    "isTrue": false,
+    "fact": "هي نشيطة وبتصطاد بالنهار كمان."
+  },
+  {
+    "id": "truth-poison-frog-skin",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "ضفدع السهم السام جلده فيه سموم قوية",
+    "isTrue": true,
+    "fact": "ألوانه الزاهية بتحذّر اللي يقرب منه."
+  },
+  {
+    "id": "truth-olm-cave-eyes",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "حيوان الأولم عايش في كهوف ضلمة وعيونه ضعيفة جدًا",
+    "isTrue": true,
+    "fact": "بيعتمد على الشم والسمع أكتر من النظر."
+  },
+  {
+    "id": "truth-all-cave-animals-blind",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "كل حيوانات الكهوف عمياء وما بتشوفش خالص",
+    "isTrue": false,
+    "fact": "اللي عايشة قرب المدخل ممكن تشوف عادي."
+  },
+  {
+    "id": "truth-mountain-goat-smooth-hooves",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الماعز الجبلي حوافره ناعمة وبتزحلق على الصخر",
+    "isTrue": false,
+    "fact": "حوافره خشنة ومرنة وبتساعده يثبت على الصخر."
+  },
+  {
+    "id": "truth-reindeer-eye-colour",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "لون عين الرنة بيتبدل مع فصول السنة",
+    "isTrue": true,
+    "fact": "ده بيساعدها تشوف في نور القطب المتغير."
+  },
+  {
+    "id": "truth-glass-frog-opaque",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "الضفدع الزجاجي جسمه معتم ومبيبانش اللي جواه",
+    "isTrue": false,
+    "fact": "بطنه شفافة وبيبان منها قلبه وأعضاؤه."
+  },
+  {
+    "id": "truth-mexican-cavefish-blind",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "فيه سمك كهوف في المكسيك فقد عيونه وعايش في الضلمة",
+    "isTrue": true,
+    "fact": "نوعه اللي في الكهوف أعمى، وقريبه بره بيشوف."
+  },
+  {
+    "id": "truth-bearded-vulture-meat-only",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "نسر اللحية الجبلي بياكل لحم بس زي باقي النسور",
+    "isTrue": false,
+    "fact": "أكله الأساسي عضم بيكسّره وبيبلعه."
+  },
+  {
+    "id": "truth-breath-loses-water",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "الجسم بيفقد مية وانت بتتنفس",
+    "isTrue": true,
+    "fact": "النفس اللي طالع منك فيه بخار مية."
+  },
+  {
+    "id": "truth-sweat-only-hot-weather",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "الإنسان ما بيعرقش غير لما الجو يبقى حر",
+    "isTrue": false,
+    "fact": "المجهود والتوتر كمان ممكن يسببوا عرق."
+  },
+  {
+    "id": "truth-pulse-rises-exercise",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "النبض بيزيد وانت بتجري أو بتلعب رياضة",
+    "isTrue": true,
+    "fact": "الجسم بيحتاج أكسجين أكتر وقت المجهود."
+  },
+  {
+    "id": "truth-pulse-constant-all-day",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "نبض الإنسان ثابت طول اليوم ومبيتغيرش",
+    "isTrue": false,
+    "fact": "النبض بيتغير مع الحركة والنوم والمشاعر."
+  },
+  {
+    "id": "truth-balance-eyes-closed",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "التوازن بيبقى أصعب وانت مغمّض عينيك",
+    "isTrue": true,
+    "fact": "العين بتساعد الجسم يعرف مكانه ويثبت."
+  },
+  {
+    "id": "truth-exercise-raises-temperature",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "حرارة الجسم بترتفع شوية وانت بتلعب رياضة",
+    "isTrue": true,
+    "fact": "العضلات وهي شغالة بتطلع حرارة زيادة."
+  },
+  {
+    "id": "truth-sweat-melted-fat",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "العرق دهون سايحة طالعة من الجسم",
+    "isTrue": false,
+    "fact": "العرق أغلبه مية وملح، مش دهون."
+  },
+  {
+    "id": "truth-salty-food-thirst",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "الأكل المالح ممكن يزوّد إحساسك بالعطش",
+    "isTrue": true,
+    "fact": "الملح بيخلي الجسم يحتاج مية أكتر."
+  },
+  {
+    "id": "truth-sweat-main-detox",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "العرق هو الطريقة الأساسية لطرد السموم",
+    "isTrue": false,
+    "fact": "الكبد والكلى هم الأساس في تنقية الجسم."
+  },
+  {
+    "id": "truth-athlete-resting-pulse",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "نبض الراحة عند الرياضيين غالبًا أبطأ",
+    "isTrue": true,
+    "fact": "قلبهم بيضخ دم أكتر في كل دقة."
+  },
+  {
+    "id": "truth-muscle-soreness-lactate",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "وجع العضلات تاني يوم سببه حمض اللاكتيك",
+    "isTrue": false,
+    "fact": "الوجع من إجهاد صغير في ألياف العضلة."
+  },
+  {
+    "id": "truth-walking-arm-swing",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "دراعاتك بتتحرك عكس رجليك وانت ماشي",
+    "isTrue": true,
+    "fact": "الحركة دي بتساعد على التوازن والثبات."
+  },
+  {
+    "id": "truth-fat-turns-into-muscle",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "التمرين بيحوّل الدهون نفسها لعضلات",
+    "isTrue": false,
+    "fact": "الدهون بتقل والعضلات بتقوى، دول حاجتين مختلفتين."
+  },
+  {
+    "id": "truth-sleep-loss-reaction",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "قلة النوم ممكن تبطّأ رد فعلك",
+    "isTrue": true,
+    "fact": "النوم الكفاية بيخلي الانتباه ورد الفعل أحسن."
+  },
+  {
+    "id": "truth-body-still-in-sleep",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "الجسم بيبقى ثابت تمامًا طول ما انت نايم",
+    "isTrue": false,
+    "fact": "إحنا بنتقلب وبنتحرك واحنا نايمين."
+  },
+  {
+    "id": "truth-auditory-reaction-faster",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "رد الفعل للصوت أسرع غالبًا من رد الفعل للصورة",
+    "isTrue": true,
+    "fact": "إشارة الصوت بتتعالج أسرع من إشارة الصورة."
+  },
+  {
+    "id": "truth-head-heat-loss-myth",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "أغلب حرارة الجسم بتضيع من الراس",
+    "isTrue": false,
+    "fact": "الحرارة بتضيع من أي جزء مكشوف من الجسم."
+  },
+  {
+    "id": "truth-heat-acclimation-sweat",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "التعوّد على الحر بيخلي العرق يبدأ أسرع",
+    "isTrue": true,
+    "fact": "الجسم بيتأقلم مع الحر بعد أيام من التعرض ليه."
+  },
+  {
+    "id": "truth-running-foot-always-ground",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "وانت بتجري، رجل من رجليك دايمًا على الأرض",
+    "isTrue": false,
+    "fact": "في الجري فيه لحظة الرجلين الاتنين في الهوا."
+  },
+  {
+    "id": "truth-internet-web-identical",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الإنترنت والويب هما نفس الحاجة بالظبط",
+    "isTrue": false,
+    "fact": "الويب خدمة شغالة فوق شبكة الإنترنت."
+  },
+  {
+    "id": "truth-digital-photo-pixels",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الصورة الرقمية متكوّنة من نقط صغيرة اسمها بكسل",
+    "isTrue": true,
+    "fact": "كل بكسل ليه لون، وهم مع بعض يعملوا الصورة."
+  },
+  {
+    "id": "truth-robot-human-shape",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الروبوت لازم يبقى شكله شبه الإنسان",
+    "isTrue": false,
+    "fact": "روبوتات كتير شكلها دراع أو عربية صغيرة."
+  },
+  {
+    "id": "truth-weather-satellite-photos",
+    "level": 1,
+    "category": "علوم",
+    "statement": "أقمار الطقس بتصور السحاب من فوق الأرض",
+    "isTrue": true,
+    "fact": "صورها بتساعد في توقع الطقس والعواصف."
+  },
+  {
+    "id": "truth-bluetooth-needs-internet",
+    "level": 1,
+    "category": "علوم",
+    "statement": "البلوتوث ما بيشتغلش من غير إنترنت",
+    "isTrue": false,
+    "fact": "البلوتوث بيوصّل الأجهزة القريبة ببعض مباشرة."
+  },
+  {
+    "id": "truth-ssd-no-moving-parts",
+    "level": 1,
+    "category": "علوم",
+    "statement": "هارد الـ SSD مفيهوش أجزاء بتتحرك",
+    "isTrue": true,
+    "fact": "هي بتخزن البيانات في شرائح إلكترونية."
+  },
+  {
+    "id": "truth-digital-camera-needs-film",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الكاميرا الرقمية لازم تحط فيها فيلم عشان تصور",
+    "isTrue": false,
+    "fact": "هي بتسجل الصورة على حساس إلكتروني."
+  },
+  {
+    "id": "truth-undersea-internet-cables",
+    "level": 2,
+    "category": "علوم",
+    "statement": "أغلب إنترنت القارات ماشي في كابلات تحت البحر",
+    "isTrue": true,
+    "fact": "مش كله جاي من الأقمار الصناعية زي ما ناس فاكرة."
+  },
+  {
+    "id": "truth-gps-sends-your-location",
+    "level": 2,
+    "category": "علوم",
+    "statement": "نظام تحديد المواقع بيبعت مكانك للقمر الصناعي",
+    "isTrue": false,
+    "fact": "الموبايل بيستقبل الإشارات وبيحسب مكانه بنفسه."
+  },
+  {
+    "id": "truth-megapixels-alone-quality",
+    "level": 2,
+    "category": "علوم",
+    "statement": "كل ما الميجا بكسل زادت، الصورة تبقى أحسن أكيد",
+    "isTrue": false,
+    "fact": "العدسة والحساس والنور بيفرقوا كمان."
+  },
+  {
+    "id": "truth-ram-empties-power-off",
+    "level": 2,
+    "category": "علوم",
+    "statement": "الذاكرة المؤقتة بتفضى لما الكمبيوتر يقفل",
+    "isTrue": true,
+    "fact": "عشان كده الشغل بيتحفظ على وحدة التخزين."
+  },
+  {
+    "id": "truth-incognito-fully-anonymous",
+    "level": 2,
+    "category": "علوم",
+    "statement": "وضع التصفح الخفي بيخليك مجهول تمامًا على الإنترنت",
+    "isTrue": false,
+    "fact": "هو بس ما بيحفظش السجل على جهازك."
+  },
+  {
+    "id": "truth-cloud-other-computers",
+    "level": 2,
+    "category": "علوم",
+    "statement": "السحابة في الإنترنت هي كمبيوترات ناس تانية",
+    "isTrue": true,
+    "fact": "ملفاتك بتتخزن على أجهزة بعيدة وبتوصلها بالشبكة."
+  },
+  {
+    "id": "truth-qr-code-needs-internet",
+    "level": 2,
+    "category": "علوم",
+    "statement": "كود الـ QR ما بيشتغلش من غير إنترنت",
+    "isTrue": false,
+    "fact": "ممكن يخزن نص أو رقم ويتقرأ من غير شبكة."
+  },
+  {
+    "id": "truth-geostationary-satellite-still",
+    "level": 3,
+    "category": "علوم",
+    "statement": "فيه أقمار صناعية بتبان ثابتة فوق نفس المكان",
+    "isTrue": true,
+    "fact": "هي بتلف مع الأرض بنفس سرعتها بالظبط."
+  },
+  {
+    "id": "truth-deleted-file-gone-instantly",
+    "level": 3,
+    "category": "علوم",
+    "statement": "حذف ملف من الكمبيوتر بيمسحه فورًا ونهائيًا",
+    "isTrue": false,
+    "fact": "أحيانًا البيانات بتفضل لحد ما تتكتب فوقها."
+  },
+  {
+    "id": "truth-oled-pixel-own-light",
+    "level": 3,
+    "category": "علوم",
+    "statement": "كل بكسل في شاشة أوليد بينوّر لوحده",
+    "isTrue": true,
+    "fact": "عشان كده الأسود فيها بيبقى أسود بجد."
+  },
+  {
+    "id": "truth-robots-think-unprogrammed",
+    "level": 3,
+    "category": "علوم",
+    "statement": "الروبوتات كلها بتفكر لوحدها من غير برمجة",
+    "isTrue": false,
+    "fact": "الإنسان بيبرمجها أو بيدربها على مهام معينة."
+  },
+  {
+    "id": "truth-taj-mahal-white-marble",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "تاج محل مبني من رخام أبيض في مدينة أجرا",
+    "isTrue": true,
+    "fact": "اتبنى في القرن السابع عشر كمقبرة فخمة."
+  },
+  {
+    "id": "truth-pisa-lean-designed",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "برج بيزا اتصمم من الأول عشان يبقى مايل",
+    "isTrue": false,
+    "fact": "ميله جه من تربة طرية تحت أساسه."
+  },
+  {
+    "id": "truth-big-ben-is-bell",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "بيج بن أصلًا اسم الجرس، مش اسم البرج",
+    "isTrue": true,
+    "fact": "البرج اللي فيه الجرس اسمه برج إليزابيث."
+  },
+  {
+    "id": "truth-liberty-statue-made-america",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "تمثال الحرية اتصنع كله في أمريكا",
+    "isTrue": false,
+    "fact": "فرنسا عملته وهدته لأمريكا."
+  },
+  {
+    "id": "truth-golden-gate-gold-colour",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "كوبري البوابة الذهبية لونه دهبي زي اسمه",
+    "isTrue": false,
+    "fact": "لونه برتقالي محمر عشان يبان في الضباب."
+  },
+  {
+    "id": "truth-alhambra-in-morocco",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "قصر الحمراء موجود في المغرب",
+    "isTrue": false,
+    "fact": "هو موجود في غرناطة في إسبانيا."
+  },
+  {
+    "id": "truth-stonehenge-welsh-stones",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "بعض حجارة ستونهنج جت من ويلز البعيدة",
+    "isTrue": true,
+    "fact": "الحجارة الزرقا اتنقلت مسافة كبيرة جدًا."
+  },
+  {
+    "id": "truth-angkor-wat-thailand",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "معبد أنغكور وات موجود في تايلاند",
+    "isTrue": false,
+    "fact": "هو موجود في كمبوديا، وبناه الخمير."
+  },
+  {
+    "id": "truth-pantheon-open-oculus",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "قبة البانثيون في روما فيها فتحة مفتوحة للسما",
+    "isTrue": true,
+    "fact": "الفتحة دي بتدخل نور، والمطر ممكن ينزل منها."
+  },
+  {
+    "id": "truth-neuschwanstein-medieval-castle",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "قلعة نويشفانشتاين من قلاع العصور الوسطى",
+    "isTrue": false,
+    "fact": "هي اتبنت في القرن التاسع عشر، مش الوسطى."
+  },
+  {
+    "id": "truth-moai-buried-bodies",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "تماثيل جزيرة القيامة ليها أجسام مدفونة تحت الأرض",
+    "isTrue": true,
+    "fact": "اللي باين منها الراس، والجسم مستخبي تحت التراب."
+  },
+  {
+    "id": "truth-louvre-always-museum",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "متحف اللوفر كان متحف من أول ما اتبنى",
+    "isTrue": false,
+    "fact": "هو كان قصر ملكي قبل ما يبقى متحف."
+  },
+  {
+    "id": "truth-lalibela-carved-downwards",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "كنايس لاليبيلا في إثيوبيا محفورة لتحت في الصخر",
+    "isTrue": true,
+    "fact": "اتنحتت من الصخر بدل ما تتبني لفوق."
+  },
+  {
+    "id": "truth-hollywood-sign-longer-name",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "لافتة هوليوود كان مكتوب عليها هوليوودلاند زمان",
+    "isTrue": true,
+    "fact": "آخر أربع حروف اتشالوا وبقي الاسم الحالي."
+  },
+  {
+    "id": "truth-borobudur-hindu-temple",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "معبد بوروبودور في إندونيسيا معبد هندوسي",
+    "isTrue": false,
+    "fact": "هو معبد بوذي ضخم مبني على شكل مدرجات."
+  },
+  {
+    "id": "truth-prime-meridian-greenwich",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "خط الطول صفر بيعدي في جرينتش في لندن",
+    "isTrue": true,
+    "fact": "منه بنحسب خطوط الطول شرق وغرب."
+  },
+  {
+    "id": "truth-latitude-lines-meet-poles",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "خطوط العرض كلها بتتقابل عند القطبين",
+    "isTrue": false,
+    "fact": "خطوط الطول هي اللي بتتقابل عند القطبين."
+  },
+  {
+    "id": "truth-east-time-ahead",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "كل ما تروح شرق، الوقت بيبقى متقدم أكتر غالبًا",
+    "isTrue": true,
+    "fact": "الأرض بتلف، فالشمس بتشرق شرق الأول."
+  },
+  {
+    "id": "truth-weather-climate-identical",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "الطقس والمناخ هما نفس الحاجة بالظبط",
+    "isTrue": false,
+    "fact": "الطقس أيام، والمناخ نمط سنين طويلة."
+  },
+  {
+    "id": "truth-equator-daylight-steady",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "النهار عند خط الاستوا طوله ثابت تقريبًا طول السنة",
+    "isTrue": true,
+    "fact": "بيبقى حوالي اتناشر ساعة في أغلب السنة."
+  },
+  {
+    "id": "truth-egypt-southern-hemisphere",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "مصر موجودة في نصف الكرة الجنوبي",
+    "isTrue": false,
+    "fact": "مصر شمال خط الاستوا، في نصف الكرة الشمالي."
+  },
+  {
+    "id": "truth-mediterranean-winter-rain",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "مناخ البحر المتوسط مطره بييجي في الشتا أكتر",
+    "isTrue": true,
+    "fact": "صيفه حر وناشف، وشتاه معتدل وممطر."
+  },
+  {
+    "id": "truth-tropics-four-seasons",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "المناطق الاستوائية فيها أربع فصول واضحة زي أوروبا",
+    "isTrue": false,
+    "fact": "حرارتها ثابتة تقريبًا، والمطر هو اللي بيفرق."
+  },
+  {
+    "id": "truth-china-single-timezone",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "الصين كلها ماشية بتوقيت رسمي واحد رغم وسعها",
+    "isTrue": true,
+    "fact": "رغم إن الشمس بتشرق في شرقها قبل غربها بكتير."
+  },
+  {
+    "id": "truth-monsoon-wind-reverses",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "رياح الموسم بتغيّر اتجاهها مع الفصول",
+    "isTrue": true,
+    "fact": "تغيرها بيجيب موسم مطر في بلاد كتير في آسيا."
+  },
+  {
+    "id": "truth-date-line-only-hour",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "عبور خط التاريخ بيغيّر الساعة بس، مش اليوم",
+    "isTrue": false,
+    "fact": "عبوره بيقدم اليوم أو يأخره حسب اتجاهك."
+  },
+  {
+    "id": "truth-tundra-permafrost-layer",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "تحت تربة التندرا فيه طبقة متجمدة على طول",
+    "isTrue": true,
+    "fact": "الطبقة دي اسمها التربة الصقيعية الدائمة."
+  },
+  {
+    "id": "truth-desert-climate-always-hot",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "المناخ الصحراوي معناه إن الجو حر على طول",
+    "isTrue": false,
+    "fact": "فيه صحاري باردة، المهم قلة المطر."
+  },
+  {
+    "id": "truth-coastal-climate-moderated",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "البحر بيخلي حرارة المدن الساحلية أهدى من الداخل",
+    "isTrue": true,
+    "fact": "المية بتسخن وتبرد أبطأ من اليابسة."
+  },
+  {
+    "id": "truth-gulf-stream-warms-europe",
+    "level": 3,
+    "category": "جغرافيا",
+    "statement": "تيار الخليج بيدفي سواحل شمال غرب أوروبا",
+    "isTrue": true,
+    "fact": "بيجيب مية دافية من المناطق الاستوائية."
+  },
+  {
+    "id": "truth-sun-overhead-anywhere",
+    "level": 3,
+    "category": "جغرافيا",
+    "statement": "الشمس ممكن تبقى عمودية فوق أي بلد في العالم",
+    "isTrue": false,
+    "fact": "ده بيحصل بس بين مداري السرطان والجدي."
+  },
+  {
+    "id": "truth-hedgehog-hibernation",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "القنفذ بيبات شتوي وينام أغلب الشتا البارد",
+    "isTrue": true,
+    "fact": "بيقلل حرارة جسمه وبيوفّر طاقته لحد الربيع."
+  },
+  {
+    "id": "truth-all-birds-migrate",
+    "level": 1,
+    "category": "طبيعة",
+    "statement": "كل الطيور بتهاجر في الشتا وبتسيب بلدها",
+    "isTrue": false,
+    "fact": "طيور كتير بتفضل مكانها طول السنة."
+  },
+  {
+    "id": "truth-european-eel-migration",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "الأنقليس الأوروبي بيهاجر لبحر سارجاسو عشان يتكاثر",
+    "isTrue": true,
+    "fact": "وبعدين صغاره بيرجعوا لأنهار أوروبا."
+  },
+  {
+    "id": "truth-oxpecker-buffalo",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "طائر نقّار الماشية بياكل الطفيليات من على ضهر الجاموس",
+    "isTrue": true,
+    "fact": "هو بياكل، والجاموس بيرتاح من الحشرات."
+  },
+  {
+    "id": "truth-ant-aphid-mutualism",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "النمل بيحمي حشرات المن وبياخد منها سائل حلو",
+    "isTrue": true,
+    "fact": "علاقة تكافل الاتنين بيستفيدوا منها."
+  },
+  {
+    "id": "truth-migration-spring-only",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "هجرة الحيوانات بتحصل في الربيع بس، مش في الخريف",
+    "isTrue": false,
+    "fact": "بتهاجر في الخريف وترجع غالبًا في الربيع."
+  },
+  {
+    "id": "truth-mutualism-harm",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "التكافل معناه حيوان بيستفيد والتاني لازم يتضرر",
+    "isTrue": false,
+    "fact": "في التكافل الاتنين بيستفيدوا من العلاقة."
+  },
+  {
+    "id": "truth-monarch-same-individual",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "نفس الفراشة الملكية بتروح وترجع رحلة الهجرة كلها",
+    "isTrue": false,
+    "fact": "الرحلة بتكمّلها أجيال متعاقبة من الفراشات."
+  },
+  {
+    "id": "truth-hibernation-nightly",
+    "level": 2,
+    "category": "طبيعة",
+    "statement": "البيات الشتوي نوم عادي، الحيوان بيصحى منه كل ليلة",
+    "isTrue": false,
+    "fact": "هو خمول طويل وحرارة الجسم بتنزل فيه."
+  },
+  {
+    "id": "truth-cleaner-fish",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "سمكة التنضيف بتاكل الطفيليات من بق السمك الكبير",
+    "isTrue": true,
+    "fact": "السمك الكبير بيفتح بقه ويسيبها تنضّفه."
+  },
+  {
+    "id": "truth-large-blue-ant",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "يرقة فراشة زرقا بتعيش جوه عش النمل وبتتغذى منه",
+    "isTrue": true,
+    "fact": "النمل بيرعاها فاكرها من صغاره."
+  },
+  {
+    "id": "truth-all-migrants-same-place",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "كل الحيوانات المهاجرة بترجع لنفس المكان بالظبط كل سنة",
+    "isTrue": false,
+    "fact": "بعضها بيرجع لنفس المكان وبعضها لا."
+  },
+  {
+    "id": "truth-lion-hyena-mutualism",
+    "level": 3,
+    "category": "طبيعة",
+    "statement": "علاقة الأسد والضبع تكافل، الاتنين بيستفيدوا منها",
+    "isTrue": false,
+    "fact": "هم بينافسوا بعض على الفرايس والأكل."
+  },
+  {
+    "id": "truth-blood-type-inherited",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "فصيلة دمك بتتحدد بالوراثة من أهلك",
+    "isTrue": true,
+    "fact": "بتاخد نسخ الجين من الأب والأم."
+  },
+  {
+    "id": "truth-fingerprint-before-birth",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "بصمة صباعك بتتكوّن وانت لسه في بطن أمك",
+    "isTrue": true,
+    "fact": "وبتفضل ثابتة معاك طول عمرك."
+  },
+  {
+    "id": "truth-baby-first-year-growth",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "الطفل بيطول بسرعة كبيرة في أول سنة من عمره",
+    "isTrue": true,
+    "fact": "دي من أسرع فترات النمو في حياته."
+  },
+  {
+    "id": "truth-cell-turnover",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "كتير من خلايا جسمك بتتبدل وانت عايش",
+    "isTrue": true,
+    "fact": "خلايا جديدة بتحل محل القديمة باستمرار."
+  },
+  {
+    "id": "truth-blood-type-changes-age",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "فصيلة دمك بتتغير لما تكبر وتبقى بالغ",
+    "isTrue": false,
+    "fact": "فصيلة الدم ثابتة من الولادة لآخر العمر."
+  },
+  {
+    "id": "truth-growth-stops-ten",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "الإنسان بيوقف نمو الطول وهو عنده ١٠ سنين",
+    "isTrue": false,
+    "fact": "النمو بيكمّل لحد آخر سنين المراهقة غالبًا."
+  },
+  {
+    "id": "truth-all-cells-identical",
+    "level": 1,
+    "category": "جسم الإنسان",
+    "statement": "كل خلايا جسمك شكلها ووظيفتها واحدة بالظبط",
+    "isTrue": false,
+    "fact": "في خلايا عضلية وعصبية ودم وغيرها كتير."
+  },
+  {
+    "id": "truth-child-blood-differs-parents",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "ممكن طفل تبقى فصيلة دمه مختلفة عن أبوه وأمه الاتنين",
+    "isTrue": true,
+    "fact": "حسب نسخ الجين اللي بيورثها من كل واحد."
+  },
+  {
+    "id": "truth-eye-colour-genes",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "لون عينيك بييجي من جينات وارثها من أهلك",
+    "isTrue": true,
+    "fact": "جينات كتير بتشارك في تحديد لون العين."
+  },
+  {
+    "id": "truth-chromosome-pairs",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "الإنسان عنده ٢٣ زوج من الكروموسومات في أغلب خلاياه",
+    "isTrue": true,
+    "fact": "يعني ٤٦ كروموسوم في الخلية الواحدة."
+  },
+  {
+    "id": "truth-fingerprint-not-parents-copy",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "بصمات صوابعك مش نسخة طبق الأصل من بصمات أهلك",
+    "isTrue": true,
+    "fact": "ليها عامل وراثي لكن رسمتها فريدة ليك."
+  },
+  {
+    "id": "truth-genes-only-brain",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "الجينات موجودة في خلايا المخ بس، مش في باقي الجسم",
+    "isTrue": false,
+    "fact": "أغلب خلايا الجسم فيها جيناتك كلها."
+  },
+  {
+    "id": "truth-blood-o-receives-all",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "فصيلة الدم O ممكن تستقبل دم من أي فصيلة تانية",
+    "isTrue": false,
+    "fact": "هي بتدي الكل، لكن بتستقبل من O بس."
+  },
+  {
+    "id": "truth-traits-only-mother",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "الطفل بيورث كل صفاته من أمه بس، مش من أبوه",
+    "isTrue": false,
+    "fact": "بيورث نص جيناته من كل واحد فيهم."
+  },
+  {
+    "id": "truth-growth-steady-speed",
+    "level": 2,
+    "category": "جسم الإنسان",
+    "statement": "نمو الإنسان بيحصل بنفس السرعة من الولادة لحد البلوغ",
+    "isTrue": false,
+    "fact": "في طفرات نمو سريعة في الطفولة والمراهقة."
+  },
+  {
+    "id": "truth-dna-in-most-cells",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "أغلب خلايا جسمك فيها نسخة كاملة تقريبًا من حمضك النووي",
+    "isTrue": true,
+    "fact": "ما عدا كرات الدم الحمرا الناضجة مثلًا."
+  },
+  {
+    "id": "truth-abo-three-alleles",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "حروف فصيلة الدم A وB وO بيحددها جين واحد",
+    "isTrue": true,
+    "fact": "الجين ليه ٣ نسخ أساسية بتتورث من الأهل."
+  },
+  {
+    "id": "truth-chromosomes-determine-height",
+    "level": 3,
+    "category": "جسم الإنسان",
+    "statement": "عدد الكروموسومات بيحدد طول الإنسان بالظبط",
+    "isTrue": false,
+    "fact": "الطول بيأثر فيه جينات كتير والأكل والصحة."
+  },
+  {
+    "id": "truth-earthquake-rock-movement",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الزلزال بيحصل لما صخور تحت الأرض تتحرك فجأة",
+    "isTrue": true,
+    "fact": "الطاقة المتخزنة بتطلع على شكل اهتزاز."
+  },
+  {
+    "id": "truth-tectonic-plates-move",
+    "level": 1,
+    "category": "علوم",
+    "statement": "قشرة الأرض متكسرة لصفايح ضخمة بتتحرك ببطء",
+    "isTrue": true,
+    "fact": "حركتها بتعمل زلازل وجبال على مدى ملايين السنين."
+  },
+  {
+    "id": "truth-fossil-footprints",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الحفريات ممكن تكون آثار رجلين حيوانات قديمة",
+    "isTrue": true,
+    "fact": "مش لازم تكون عضم، الأثر نفسه حفرية."
+  },
+  {
+    "id": "truth-dinosaurs-before-humans",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الديناصورات عاشت على الأرض قبل الإنسان بملايين السنين",
+    "isTrue": true,
+    "fact": "انقرضت قبل ظهور الإنسان بزمن طويل جدًا."
+  },
+  {
+    "id": "truth-earthquakes-only-volcanoes",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الزلازل بتحصل بس في البلاد اللي فيها براكين",
+    "isTrue": false,
+    "fact": "أغلبها على حدود الصفايح، براكين أو لا."
+  },
+  {
+    "id": "truth-continents-always-same-place",
+    "level": 1,
+    "category": "علوم",
+    "statement": "القارات كانت دايمًا في أماكنها الحالية من أول الأرض",
+    "isTrue": false,
+    "fact": "كانت متجمعة في قارة واحدة واتفرقت ببطء."
+  },
+  {
+    "id": "truth-all-dinosaurs-carnivores",
+    "level": 1,
+    "category": "علوم",
+    "statement": "كل الديناصورات كانت ضخمة وبتاكل لحوم بس",
+    "isTrue": false,
+    "fact": "فيها صغير وكبير، وآكل عشب وآكل لحوم."
+  },
+  {
+    "id": "truth-fossil-alive-in-rock",
+    "level": 1,
+    "category": "علوم",
+    "statement": "الحفرية هي الحيوان القديم نفسه عايش جوه الصخر",
+    "isTrue": false,
+    "fact": "هي بقاياه أو أثره المتحجر في الصخر."
+  },
+  {
+    "id": "truth-himalayas-still-rising",
+    "level": 2,
+    "category": "علوم",
+    "statement": "جبال الهيمالايا لسه بتطول بسبب تصادم الصفايح",
+    "isTrue": true,
+    "fact": "صفايح الهند وآسيا لسه بيضغطوا على بعض."
+  },
+  {
+    "id": "truth-compass-magnetic-field",
+    "level": 2,
+    "category": "علوم",
+    "statement": "البوصلة بتشاور للشمال عشان الأرض ليها مجال مغناطيسي",
+    "isTrue": true,
+    "fact": "إبرتها بتتجه مع المجال المغناطيسي للأرض."
+  },
+  {
+    "id": "truth-rock-layers-age",
+    "level": 2,
+    "category": "علوم",
+    "statement": "طبقات الصخر اللي تحت غالبًا أقدم من اللي فوقها",
+    "isTrue": true,
+    "fact": "الطبقات بتتراكم فوق بعضها عبر الزمن."
+  },
+  {
+    "id": "truth-feathered-dinosaurs",
+    "level": 2,
+    "category": "علوم",
+    "statement": "بعض الديناصورات كان عندها ريش على جسمها",
+    "isTrue": true,
+    "fact": "حفريات كتير أثبتت وجود ريش عندها."
+  },
+  {
+    "id": "truth-earth-core-all-liquid",
+    "level": 2,
+    "category": "علوم",
+    "statement": "مركز الأرض سائل كله ومفيهوش أي جزء صلب",
+    "isTrue": false,
+    "fact": "النواة الداخلية صلبة والخارجية سائلة."
+  },
+  {
+    "id": "truth-fossils-form-in-days",
+    "level": 2,
+    "category": "علوم",
+    "statement": "الحفريات بتتكوّن في أيام قليلة بعد موت الحيوان",
+    "isTrue": false,
+    "fact": "التحجر بياخد آلاف وملايين السنين."
+  },
+  {
+    "id": "truth-magnetic-pole-fixed",
+    "level": 2,
+    "category": "علوم",
+    "statement": "القطب المغناطيسي الشمالي ثابت في مكانه ومبيتحركش أبدًا",
+    "isTrue": false,
+    "fact": "مكانه بيتحرك شوية كل سنة."
+  },
+  {
+    "id": "truth-birds-from-dinosaurs",
+    "level": 3,
+    "category": "علوم",
+    "statement": "الطيور الحديثة من نسل ديناصورات صغيرة آكلة لحوم",
+    "isTrue": true,
+    "fact": "هي أقرب أقارب الديناصورات العايشة النهاردة."
+  },
+  {
+    "id": "truth-seismic-waves-earth-layers",
+    "level": 3,
+    "category": "علوم",
+    "statement": "موجات الزلزال بتساعد العلماء يعرفوا طبقات باطن الأرض",
+    "isTrue": true,
+    "fact": "سرعتها بتتغير حسب الطبقة اللي بتعدي فيها."
+  },
+  {
+    "id": "truth-plates-float-on-lava",
+    "level": 3,
+    "category": "علوم",
+    "statement": "الصفايح القارية بتعوم على بحر من الحمم السايلة تحتها",
+    "isTrue": false,
+    "fact": "اللي تحتها صخر سخن لكنه صلب في معظمه."
+  },
+  {
+    "id": "truth-coins-before-paper-money",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "العملات المعدنية ظهرت قبل الفلوس الورق بقرون طويلة",
+    "isTrue": true,
+    "fact": "الناس استعملت عملات معدن من أكتر من ألفين سنة."
+  },
+  {
+    "id": "truth-early-airliners-hundreds",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "الطيارات التجارية الأولى كانت بتشيل مئات الركاب",
+    "isTrue": false,
+    "fact": "أول رحلات كانت بتشيل راكب واحد أو كام راكب."
+  },
+  {
+    "id": "truth-first-trains-electric",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "القطارات الأولى كانت بتمشي بالكهربا من أول ما ظهرت",
+    "isTrue": false,
+    "fact": "بدأت بالبخار، والكهربا جت بعدها بعقود."
+  },
+  {
+    "id": "truth-steamships-before-sailing",
+    "level": 1,
+    "category": "تاريخ",
+    "statement": "السفن البخارية ظهرت قبل السفن الشراعية بكتير",
+    "isTrue": false,
+    "fact": "الشراعية أقدم بآلاف السنين من البخارية."
+  },
+  {
+    "id": "truth-panama-canal-opened",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "قناة بنما اتفتحت للملاحة سنة ١٩١٤",
+    "isTrue": true,
+    "fact": "وصلت المحيط الأطلسي بالمحيط الهادي."
+  },
+  {
+    "id": "truth-london-first-underground",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "أول خط مترو أنفاق في العالم كان في لندن",
+    "isTrue": true,
+    "fact": "افتتح سنة ١٨٦٣ وكان بيشتغل بالبخار."
+  },
+  {
+    "id": "truth-first-scheduled-flight",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "أول رحلة طيران تجارية مجدولة كانت سنة ١٩١٤",
+    "isTrue": true,
+    "fact": "كانت بين مدينتين في ولاية فلوريدا."
+  },
+  {
+    "id": "truth-womens-world-cup-same-year",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "كأس العالم للستات بدأ في نفس سنة كأس العالم للرجالة",
+    "isTrue": false,
+    "fact": "للرجالة ١٩٣٠، وللستات بدأ سنة ١٩٩١."
+  },
+  {
+    "id": "truth-winter-summer-olympics-same-year",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "الأولمبياد الشتوية والصيفية لسه بيتلعبوا في نفس السنة",
+    "isTrue": false,
+    "fact": "اتفصلوا وبقوا بالتبادل من سنة ١٩٩٤."
+  },
+  {
+    "id": "truth-jet-airliner-before-ww2",
+    "level": 2,
+    "category": "تاريخ",
+    "statement": "أول طيارة ركاب نفاثة دخلت الخدمة في التلاتينات",
+    "isTrue": false,
+    "fact": "دخلت الخدمة سنة ١٩٥٢."
+  },
+  {
+    "id": "truth-womens-olympic-marathon",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "سباق الماراثون الأولمبي للستات بدأ سنة ١٩٨٤",
+    "isTrue": true,
+    "fact": "أول مرة كان في أولمبياد لوس أنجلوس."
+  },
+  {
+    "id": "truth-trans-siberian-railway",
+    "level": 3,
+    "category": "تاريخ",
+    "statement": "خط سكة حديد عبر سيبيريا بيربط موسكو بفلاديفوستوك",
+    "isTrue": true,
+    "fact": "من أطول خطوط السكة الحديد في العالم."
+  },
+  {
+    "id": "truth-nile-delta-silt",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "الدلتا أرض خصبة اتكوّنت من طمي النيل",
+    "isTrue": true,
+    "fact": "النيل رسب الطمي عند مصبه عبر آلاف السنين."
+  },
+  {
+    "id": "truth-egypt-two-seas",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "البحر الأحمر شرق مصر والبحر المتوسط شمالها",
+    "isTrue": true,
+    "fact": "عشان كده مصر ليها سواحل على البحرين."
+  },
+  {
+    "id": "truth-upper-egypt-south",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "الصعيد هو الجزء الجنوبي من وادي النيل في مصر",
+    "isTrue": true,
+    "fact": "واتسمى صعيد عشان أرضه أعلى في الجنوب."
+  },
+  {
+    "id": "truth-siwa-western-desert",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "واحة سيوة موجودة في الصحرا الغربية",
+    "isTrue": true,
+    "fact": "قريبة من حدود مصر مع ليبيا."
+  },
+  {
+    "id": "truth-delta-in-south",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "الدلتا موجودة في جنوب مصر جنب أسوان",
+    "isTrue": false,
+    "fact": "الدلتا في الشمال عند مصب النيل في المتوسط."
+  },
+  {
+    "id": "truth-eastern-desert-location",
+    "level": 1,
+    "category": "جغرافيا",
+    "statement": "الصحرا الشرقية موجودة بين النيل والبحر المتوسط",
+    "isTrue": false,
+    "fact": "هي بين وادي النيل والبحر الأحمر."
+  },
+  {
+    "id": "truth-delta-two-branches",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "فرعين النيل في الدلتا هما رشيد ودمياط",
+    "isTrue": true,
+    "fact": "النيل بيتفرع للفرعين دول قبل ما يصب في البحر."
+  },
+  {
+    "id": "truth-sinai-two-gulfs",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "خليج العقبة وخليج السويس بيحضنوا سينا من الناحيتين",
+    "isTrue": true,
+    "fact": "السويس غربها والعقبة شرقها."
+  },
+  {
+    "id": "truth-red-sea-hills-coast",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "جبال البحر الأحمر ماشية بمحاذاة الساحل الشرقي لمصر",
+    "isTrue": true,
+    "fact": "هي سلسلة جبال الصحرا الشرقية."
+  },
+  {
+    "id": "truth-red-sea-meets-mediterranean",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "البحر الأحمر والمتوسط بيقابلوا بعض طبيعيًا من غير قناة",
+    "isTrue": false,
+    "fact": "قناة السويس هي اللي وصلتهم ببعض."
+  },
+  {
+    "id": "truth-sinai-no-mountains",
+    "level": 2,
+    "category": "جغرافيا",
+    "statement": "سينا كلها سهل رملي ومفيهاش جبال خالص",
+    "isTrue": false,
+    "fact": "جنوب سينا فيه جبال عالية وصخرية."
+  },
+  {
+    "id": "truth-ras-muhammad-gulfs",
+    "level": 3,
+    "category": "جغرافيا",
+    "statement": "محمية رأس محمد عند التقاء خليجي السويس والعقبة",
+    "isTrue": true,
+    "fact": "في الطرف الجنوبي لشبه جزيرة سينا."
+  }
+]

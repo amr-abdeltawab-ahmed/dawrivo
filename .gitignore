@@ -1,0 +1,23 @@
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+*.local
+.env
+.idea/
+.vscode/
+.DS_Store
+*:Zone.Identifier
+
+# The original design prototype: a local reference, never published
+/*.html
+/design/
+!/index.html
+
+# Local project documents and content preparation
+/docs/
+/muse-content-reference/
+/dawrivo-muse-reference.zip
+/new-data/
