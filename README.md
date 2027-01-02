@@ -29,13 +29,13 @@ Dawrivo is for an evening at home: split into teams, pass one phone, laptop or T
 
 | Game | What you do | Content |
 |---|---|---|
-| سين وجيم | Answer a question from four choices, some by ear | 1,334 questions |
+| سين وجيم | Answer a question from four choices, some by ear | 8,339 questions |
 | خمّن الصورة | Name the picture while its tiles come off | 24 drawings |
-| كمّل الجملة | Finish a proverb or saying | 452 sayings |
-| صح ولا كدب؟ | Decide whether a strange fact is true | 627 facts |
-| ممنوع تقول | Explain a word without the banned words | 698 words |
-| دندنها | Hum a song until your team names it | 291 songs, names only |
-| على السريع | Beat a 15-second challenge | 544 challenges |
+| كمّل الجملة | Finish a proverb or saying | 899 sayings |
+| صح ولا كدب؟ | Decide whether a strange fact is true | 4,053 facts |
+| ممنوع تقول | Explain a word without the banned words | 3,352 words |
+| دندنها | Hum a song until your team names it | 1,112 songs, names only |
+| على السريع | Beat a 15-second challenge | 2,459 challenges |
 
 ## Run it
 
