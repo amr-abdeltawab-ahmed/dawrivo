@@ -142,3 +142,42 @@ test('Space on a focused button presses it once, and M mutes', async ({ page }) 
   await page.goto('/settings')
   await expect(page.getByRole('switch', { name: 'المؤثرات الصوتية' })).not.toBeChecked()
 })
+
+test('music plays on the menus, stops in a game and can be switched off', async ({ page }) => {
+  await page.addInitScript(() => {
+    // The loop is the only sound made this way that repeats.
+    const loops = new Set<AudioBufferSourceNode>()
+    const { start, stop } = AudioBufferSourceNode.prototype
+    AudioBufferSourceNode.prototype.start = function (...args) {
+      if (this.loop) loops.add(this)
+      start.apply(this, args)
+    }
+    AudioBufferSourceNode.prototype.stop = function (...args) {
+      loops.delete(this)
+      stop.apply(this, args)
+    }
+    Object.assign(window, { loops: () => loops.size })
+  })
+  const playing = () => page.evaluate(() => (window as unknown as { loops: () => number }).loops())
+  await open(page, '/settings')
+  expect(await playing()).toBe(0)
+  const music = page.getByRole('switch', { name: 'مزيكا القوايم' })
+  await music.click()
+  await expect(music).not.toBeChecked()
+  await music.click()
+  await expect.poll(playing).toBe(1)
+  await music.click()
+  await expect.poll(playing).toBe(0)
+  await music.click()
+  await expect.poll(playing).toBe(1)
+  await button(page, 'رجوع')
+    .or(page.getByRole('link', { name: 'رجوع' }))
+    .click()
+  await page
+    .getByRole('link', { name: /سين وجيم/ })
+    .first()
+    .click()
+  await expect.poll(playing).toBe(1)
+  await begin(page, '١')
+  await expect.poll(playing).toBe(0)
+})
