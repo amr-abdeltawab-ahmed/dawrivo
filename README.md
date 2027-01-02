@@ -16,6 +16,7 @@ Dawrivo is for an evening at home: split into teams, pass one phone, laptop or T
 - Seven games, played one at a time or mixed into a full party of 3, 5 or 7 rounds.
 - A double card, a speed bonus, hints, and scoring rules you can adjust.
 - Difficulty and category filters. Questions already played are kept for last.
+- A quiet music loop on the menus, which stops during games and can be switched off.
 - Pause at any time, and resume an unfinished game after a reload.
 - A deciding round when the top score is tied.
 - A history of finished games, kept on your device.

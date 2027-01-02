@@ -7,7 +7,9 @@ import Home from '@/pages/Home'
 import NotFound from '@/pages/NotFound'
 import { History, Play, Results, Settings, Setup } from '@/pages/routes'
 import { play } from '@/lib/audio'
+import { useMusic } from '@/lib/music'
 import { useSession } from '@/store/session'
+import { useSettings } from '@/store/settings'
 
 /* The component gallery exists in development only; a production build drops the import. */
 const DevUi = import.meta.env.DEV ? lazy(() => import('@/pages/DevUi')) : null
@@ -17,6 +19,9 @@ function Scene() {
   const { pathname, hash } = useLocation()
   const previous = useRef(pathname)
   useShortcuts()
+  // Menus only: during a game people need to hear each other. Muting the sound mutes the music too.
+  const { sound, music, volume } = useSettings()
+  useMusic(sound && music && volume > 0 && pathname !== '/play', volume)
   useEffect(() => {
     // Leaving /play by any route pauses.
     if (pathname !== '/play') useSession.getState().pause()

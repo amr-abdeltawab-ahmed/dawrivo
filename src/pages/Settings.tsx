@@ -89,7 +89,7 @@ function Keys() {
 }
 
 export default function Settings() {
-  const { sound, volume, motion, tv, update } = useSettings()
+  const { sound, music, volume, motion, tv, update } = useSettings()
   const navigate = useNavigate()
   // A page opened by its address has nowhere to go back to.
   const fresh = useLocation().key === 'default'
@@ -106,6 +106,12 @@ export default function Settings() {
             description="دقّات الوقت وصوت الصح والغلط"
             checked={sound}
             onChange={(value) => update({ sound: value })}
+          />
+          <Switch
+            name="مزيكا القوايم"
+            description="بتقف أول ما اللعب يبدأ"
+            checked={music}
+            onChange={(value) => update({ music: value })}
           />
           <Slider
             label="علو الصوت"
